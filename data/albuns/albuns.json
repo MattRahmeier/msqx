@@ -245605,6 +245605,110 @@
     }
   },
   {
+    "id": "radiohead-in-rainbows",
+    "titulo": "In Rainbows",
+    "artista": "Radiohead",
+    "lancamento": "2007-10-10",
+    "tipo": "Album",
+    "gravadora": "XL Recordings",
+    "duracao": "42:38",
+    "faixas": [
+      {
+        "n": 1,
+        "titulo": "15 Step",
+        "duracao": "3:57"
+      },
+      {
+        "n": 2,
+        "titulo": "Bodysnatchers",
+        "duracao": "4:02"
+      },
+      {
+        "n": 3,
+        "titulo": "Nude",
+        "duracao": "4:15"
+      },
+      {
+        "n": 4,
+        "titulo": "Weird Fishes/Arpeggi",
+        "duracao": "5:18"
+      },
+      {
+        "n": 5,
+        "titulo": "All I Need",
+        "duracao": "3:49"
+      },
+      {
+        "n": 6,
+        "titulo": "Faust Arp",
+        "duracao": "2:10"
+      },
+      {
+        "n": 7,
+        "titulo": "Reckoner",
+        "duracao": "4:50"
+      },
+      {
+        "n": 8,
+        "titulo": "House of Cards",
+        "duracao": "5:28"
+      },
+      {
+        "n": 9,
+        "titulo": "Jigsaw Falling Into Place",
+        "duracao": "4:09"
+      },
+      {
+        "n": 10,
+        "titulo": "Videotape",
+        "duracao": "4:40"
+      }
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/album/7eyQXxuf2nGj9d2367Gi5f",
+      "bandcamp": "https://radiohead.bandcamp.com/album/in-rainbows",
+      "qobuz": "https://www.qobuz.com/us-en/album/in-rainbows-radiohead/0634904032432",
+      "deezer": "https://www.deezer.com/album/14880659",
+      "appleMusic": "https://music.apple.com/br/album/in-rainbows/1109714933"
+    },
+    "capa": "assets/img/capas/radiohead-in-rainbows.jpg",
+    "musicbrainz": {
+      "releaseGroup": "6e335887-60ba-38f0-95af-fae7774336bf",
+      "release": "90cf3f7e-a93a-45e0-8391-8863635ae0d5"
+    },
+    "charts": [],
+    "generos": [],
+    "sobre": "In Rainbows é o sétimo álbum de estúdio da banda britânica de rock Radiohead. Foi lançado, inicialmente, de forma independente no dia 10 de outubro de 2007 em versão digital disponível para download, na qual os consumidores decidiam o quanto pagariam pelo disco. Em 3 de dezembro de 2007, a versão física foi lançada internacionalmente através da XL Recordings, enquanto que a América do Norte só recebeu o lançamento no dia 1º de janeiro de 2008 pela TBD Records.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/In_Rainbows",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "Pitchfork",
+        "nota": "9.3/10",
+        "estrelas": 5,
+        "url": "https://pitchfork.com/reviews/albums/10785-in-rainbows/",
+        "via": "https://en.wikipedia.org/wiki/In_Rainbows#Critical_reception"
+      },
+      {
+        "fonte": "The Guardian",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://www.theguardian.com/music/musicblog/2007/oct/10/radioheadsinrainbowsisita",
+        "via": "https://en.wikipedia.org/wiki/In_Rainbows#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-13",
+    "estilos": [
+      "alternative-rock"
+    ],
+    "estilosFonte": {
+      "alternative-rock": "musicbrainz"
+    }
+  },
+  {
     "id": "radiohead-kid-a",
     "titulo": "Kid A",
     "artista": "Radiohead",
@@ -278789,6 +278893,32 @@
     ],
     "estilosFonte": {
       "soul": "musicbrainz"
+    }
+  },
+  {
+    "id": "spencer-nilsen-ecco-the-dolphin",
+    "titulo": "Ecco the Dolphin",
+    "artista": "Spencer Nilsen",
+    "conferir": "não está no MusicBrainz (correcoes.json)",
+    "charts": [
+      "tracklore-selecao"
+    ],
+    "generos": [
+      "trilha-games"
+    ],
+    "capa": "assets/img/capas/spencer-nilsen-ecco-the-dolphin.jpg",
+    "lancamento": "1993",
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=nFqeNPz06P4",
+      "tipo": "album",
+      "titulo": "Ecco The Dolphin - Sega CD (Complete Full OST)",
+      "canal": "AlacrityBlue♪"
+    },
+    "sobreVerificado": "2026-12-13",
+    "sobre": "Ecco the Dolphin é um álbum de Spencer Nilsen, lançado em 1993.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": null
     }
   },
   {

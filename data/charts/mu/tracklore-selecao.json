@@ -929,6 +929,16 @@
       "titulo": "Beyond",
       "fonte": "https://musicbrainz.org/release-group/b0f0043f-326c-3336-8a00-0e75aa5bb04e",
       "album": "kiyotaka-sugiyama-beyond"
+    },
+    {
+      "pos": "trilha-games-ecco",
+      "generos": [
+        "trilha-games"
+      ],
+      "artista": "Spencer Nilsen",
+      "titulo": "Ecco the Dolphin",
+      "fonte": "https://mattrahmeier.github.io/msqx/#/curadoria/2026-12-13-albuns-para-dormir",
+      "album": "spencer-nilsen-ecco-the-dolphin"
     }
   ]
 }

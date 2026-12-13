@@ -172,6 +172,7 @@ export async function render(el, [edicaoId]) {
           ${edicao.introducao?.length ? `<div class="curadoria-texto curadoria-intro">${edicao.introducao.map((p) => `<p>${formatar(p, gen, porId)}</p>`).join("")}</div>` : ""}
           ${playlistHtml(edicao, porId)}
           ${edicao.faixas.map((t, i) => faixaHtml(t, i, porId.get(t.album), gen, porId, edicao.faixas)).join("")}
+          ${edicao.encerramento?.length ? `<div class="curadoria-texto curadoria-intro">${edicao.encerramento.map((p) => `<p>${formatar(p, gen, porId)}</p>`).join("")}</div>` : ""}
           ${autorHtml(edicao.autor)}
         </article>
         ${arquivoHtml(publicadas, edicao, porId)}
