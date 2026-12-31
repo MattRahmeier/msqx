@@ -200,7 +200,31 @@
     ],
     "generos": [
       "hyperpop"
-    ]
+    ],
+    "sobre": "10,000 Gecs é o segundo álbum de estúdio da dupla americana de hyperpop 100 Gecs e também seu primeiro lançamento por uma grande gravadora, a Atlantic Records. Foi lançado em 17 de março de 2023, pela Dog Show e pela Atlantic, depois de vários adiamentos e de uma turnê promocional em 2021. O álbum sucede o disco de estreia, 1000 Gecs (2019), e o álbum de remixes 1000 Gecs and the Tree of Clues (2020).",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/10%2C000_Gecs",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "NME",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://www.nme.com/reviews/album/100-gecs-10000-gecs-review-3413372",
+        "via": "https://en.wikipedia.org/wiki/10%2C000_Gecs#Critical_reception"
+      },
+      {
+        "fonte": "Pitchfork",
+        "nota": "8.2/10",
+        "estrelas": 4.5,
+        "url": "https://pitchfork.com/reviews/albums/100-gecs-10000-gecs/",
+        "via": "https://en.wikipedia.org/wiki/10%2C000_Gecs#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "13th-floor-elevators-easter-everywhere",
@@ -3013,7 +3037,30 @@
     ],
     "generos": [
       "contemporary-r-and-b"
-    ]
+    ],
+    "sobre": "Aaliyah é o terceiro e último álbum de estúdio da cantora norte-americana Aaliyah, lançado em 7 de julho de 2001 através da Blackground Records e Virgin Records. Devido sua arte de capa, também é conhecido como \"The Red Album\". Aaliyah começou a trabalhar no álbum em 1998, mas reagendou sua gravação devido ao desenvolvimento de sua carreira no cinema.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Aaliyah_(%C3%A1lbum)",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Aaliyah_(album)#Critical_reception"
+      },
+      {
+        "fonte": "Rolling Stone",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Aaliyah_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "above-and-beyond-anjunabeats-volume-ten",
@@ -4761,7 +4808,13 @@
     ],
     "generos": [
       "samba"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Adoniran Barbosa é um álbum de Adoniran Barbosa, lançado em 1975 pela Odeon, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/a2e7574a-4cbe-46b9-8cb9-4ac3f2765817"
+    }
   },
   {
     "id": "aeoga-coav",
@@ -8310,7 +8363,9 @@
         "duracao": "8:08"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/music-is-the-healing-force-of-the-universe/1443163845"
+    },
     "capa": "assets/img/capas/albert-ayler-music-is-the-healing-force-of-the-universe.jpg",
     "musicbrainz": {
       "releaseGroup": "f8e7f6ac-e02c-30b6-b433-0c456198d97e",
@@ -8321,7 +8376,24 @@
     ],
     "generos": [
       "spiritual-jazz"
-    ]
+    ],
+    "sobre": "Music Is the Healing Force of the Universe, de Albert Ayler, foi lançado em abril de 1970. As letras do álbum foram escritas pela companheira de Ayler, Mary Maria Parks. Tirando o álbum póstumo The Last Album, que reúne sobras das mesmas sessões, este viria a ser o último álbum de estúdio de Ayler gravado e lançado antes de sua morte, em novembro de 1970.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Music_Is_the_Healing_Force_of_the_Universe",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "The Penguin Guide to Jazz Recordings",
+        "nota": "3/4",
+        "estrelas": 4,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Music_Is_the_Healing_Force_of_the_Universe#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "albert-ayler-spiritual-unity",
@@ -8469,7 +8541,8 @@
     ],
     "links": {
       "spotify": "https://open.spotify.com/album/080FDFqSWKYgigOHyY6pvD",
-      "appleMusic": "https://music.apple.com/us/album/85118351"
+      "appleMusic": "https://music.apple.com/us/album/85118351",
+      "deezer": "https://www.deezer.com/album/929817091"
     },
     "capa": "assets/img/capas/albert-collins-ice-pickin.jpg",
     "musicbrainz": {
@@ -8481,7 +8554,31 @@
     ],
     "generos": [
       "texas-blues"
-    ]
+    ],
+    "sobre": "Ice Pickin' é um álbum de estúdio de Albert Collins, lançado em 1978. Foi o álbum que projetou Collins. Ice Pickin' foi indicado a um Grammy em 1979.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Ice_Pickin'",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://www.allmusic.com/album/ice-pickin-mw0000193331",
+        "via": "https://en.wikipedia.org/wiki/Ice_Pickin'#Critical_reception"
+      },
+      {
+        "fonte": "The Penguin Guide to Blues Recordings",
+        "nota": "4/4",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Ice_Pickin'#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "albert-king-born-under-a-bad-sign",
@@ -9528,7 +9625,9 @@
         "duracao": "2:20"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/r-b-from-the-marquee-remastered-2014/829858905"
+    },
     "capa": "assets/img/capas/alexis-korners-blues-incorporated-randb-from-the-marquee.jpg",
     "musicbrainz": {
       "releaseGroup": "63e0fb73-84fa-463d-9e8c-2497b0a27575",
@@ -9539,7 +9638,31 @@
     ],
     "generos": [
       "british-blues"
-    ]
+    ],
+    "sobre": "R&B from the Marquee é um álbum da Alexis Korner's Blues Incorporated lançado em novembro de 1962 pela Decca Records. A Blues Incorporated foi uma banda britânica de rhythm and blues do início dos anos 1960. Embora nunca tenha feito muito sucesso comercial, teve enorme influência no desenvolvimento do rock britânico nos anos 1960 e depois.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/R%26B_from_the_Marquee",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/R%26B_from_the_Marquee#Critical_reception"
+      },
+      {
+        "fonte": "The Penguin Guide to Blues Recordings",
+        "nota": "3.5/4",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/R%26B_from_the_Marquee#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "algernon-cadwallader-some-kind-of-cadwallader",
@@ -10329,7 +10452,30 @@
     ],
     "generos": [
       "neo-soul"
-    ]
+    ],
+    "sobre": "Songs in A Minor (em português Canções em Lá Menor), é o álbum de estúdio de estréia da cantora, compositora e produtora americana Alicia Keys. Foi lançado em 5 de junho de 2001 pela J Records. Keys começou a escrever canções para o álbum em 1995 aos 14 anos e grava-lo em 1998 pela Columbia Records, mas depois que eles rejeitaram, ela assinou um contrato com a gravadora Arista Records de Clive Davis e, eventualmente, Keys atuou como pianista, compostora, arranjadora e produtora na maior parte do álbum.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Songs_in_A_Minor",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "E! Online",
+        "nota": "A",
+        "estrelas": 5,
+        "url": "https://www.eonline.com/reviews/facts/music/revid/0%2C1107%2C2359%2C00.html",
+        "via": "https://en.wikipedia.org/wiki/Songs_in_A_Minor#Critical_reception"
+      },
+      {
+        "fonte": "NME",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "http://www.nme.com/reviews/alicia-keys/5498",
+        "via": "https://en.wikipedia.org/wiki/Songs_in_A_Minor#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "all-good-funk-alliance-on-the-one",
@@ -12468,7 +12614,19 @@
     ],
     "generos": [
       "jump-blues"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "The Best of Amos Milburn: Down the Road Apiece é uma coletânea de Amos Milburn que reúne gravações já lançadas do artista, publicada em 1993 pela EMI, com 26 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/e5762dfa-d9f4-3d11-be48-946259b91ca3"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=ltBVVHS_jRQ",
+      "tipo": "faixa",
+      "titulo": "Down The Road Apiece - Piano Sheet Music - Amos Milburn - Blues & Boogie",
+      "canal": "Blues Piano Sheets"
+    }
   },
   {
     "id": "anamanaguchi-dawn-metropolis",
@@ -13714,7 +13872,31 @@
     ],
     "generos": [
       "neo-soul"
-    ]
+    ],
+    "sobre": "Black Diamond é o álbum solo de estreia da cantora americana Angie Stone. Foi lançado em 28 de setembro de 1999 pela Arista Records. O nome do álbum é uma homenagem à filha de Stone, Diamond Ti'ara.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Black_Diamond_(Angie_Stone_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "The Independent",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Black_Diamond_(Angie_Stone_album)#Critical_reception"
+      },
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "https://www.allmusic.com/album/black-diamond-mw0000246747",
+        "via": "https://en.wikipedia.org/wiki/Black_Diamond_(Angie_Stone_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "angra-temple-of-shadows",
@@ -14630,7 +14812,30 @@
     ],
     "generos": [
       "funk-carioca"
-    ]
+    ],
+    "sobre": "Anitta é o álbum de estreia da artista musical brasileira de mesmo nome, lançado em 6 de julho de 2013 pela Warner Music. Produzido por Umberto Tavares e Mãozinha, o projeto possui uma sonoridade inspirada por gêneros como o pop e dance-pop com algumas canções específicas que transitam pelo electropop, R&B, dancehall, reggae e o funk melody. Liricamente, é focado em temas como relacionamentos amorosos e autoconfiança.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Anitta_(%C3%A1lbum)",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "Que Delícia Né, Gente?",
+        "nota": "6.5/10",
+        "estrelas": 3.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Anitta_(album)#Critical_reception"
+      },
+      {
+        "fonte": "Verbloose",
+        "nota": "6.5/10",
+        "estrelas": 3.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Anitta_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "ann-peebles-straight-from-the-heart",
@@ -15759,7 +15964,13 @@
     ],
     "generos": [
       "afrobeat"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Who Is This America? é um álbum de Antibalas, lançado em 2004 pela Ropeadope, com 7 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/2bca5c92-a899-3434-bbde-211c80934d4d"
+    }
   },
   {
     "id": "anton-bruckner-symphony-no-7",
@@ -18771,7 +18982,21 @@
     ],
     "generos": [
       "nordic-jazz"
-    ]
+    ],
+    "sobre": "Clouds in My Head é o álbum de estreia do baixista e compositor norueguês de jazz Arild Andersen, gravado em fevereiro de 1975 e lançado pela ECM no mesmo ano. O quarteto conta com o saxofonista Knut Riisnæs, o pianista Jon Balke e o baterista Pål Thowsen.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Clouds_in_My_Head",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31",
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=ExznZ5rnyTA",
+      "tipo": "faixa",
+      "titulo": "Arild Andersen - Song For a Sad Day",
+      "canal": "susoaya"
+    }
   },
   {
     "id": "armin-van-buuren-mirage",
@@ -20395,7 +20620,9 @@
         "duracao": "2:27"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/chiaroscuro/296020052"
+    },
     "capa": "assets/img/capas/arve-henriksen-chiaroscuro.jpg",
     "musicbrainz": {
       "releaseGroup": "c490aa47-c277-3ce3-bd13-d13b94a750f3",
@@ -20406,7 +20633,13 @@
     ],
     "generos": [
       "nordic-jazz"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Chiaroscuro é um álbum de Arve Henriksen, lançado em 2004 pela Rune Grammofon, com 10 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/c490aa47-c277-3ce3-bd13-d13b94a750f3"
+    }
   },
   {
     "id": "as-blood-runs-black-allegiance",
@@ -22549,7 +22782,10 @@
         "duracao": null
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/175764852",
+      "appleMusic": "https://music.apple.com/br/album/king-tubbys-meets-rockers-uptown/1533707240"
+    },
     "capa": "assets/img/capas/augustus-pablo-king-tubbys-meets-rockers-uptown.jpg",
     "musicbrainz": {
       "releaseGroup": "8426fa46-01c5-3343-97f5-0551822542ed",
@@ -22560,7 +22796,31 @@
     ],
     "generos": [
       "dub"
-    ]
+    ],
+    "sobre": "King Tubbys Meets Rockers Uptown é um álbum de estúdio de dub de Augustus Pablo e King Tubby, lançado em 1976. Tem Carlton Barrett na bateria, Robbie Shakespeare e Aston Barrett no baixo e Earl \"Chinna\" Smith na guitarra. Pablo produziu o álbum e tocou melódica, piano, órgão e clavinete.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/King_Tubbys_Meets_Rockers_Uptown",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/King_Tubbys_Meets_Rockers_Uptown#Critical_reception"
+      },
+      {
+        "fonte": "The New Rolling Stone Record Guide",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/King_Tubbys_Meets_Rockers_Uptown#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "austere-to-lay-like-old-ashes",
@@ -25903,7 +26163,15 @@
     ],
     "generos": [
       "tango"
-    ]
+    ],
+    "sobre": "Bajofondo é uma banda do Río de la Plata formada por oito músicos da Argentina e do Uruguai, que busca criar uma versão mais contemporânea do tango e de outros estilos musicais da região do Río de la Plata. Foi fundada no início dos anos 2000 como um experimento de estúdio, que resultou no bem-sucedido álbum Bajofondo Tango Club. Isso levou a turnês e, por fim, à formação atual.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Bajofondo",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "bakerloo-bakerloo",
@@ -26414,7 +26682,19 @@
     ],
     "generos": [
       "forro"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Banda de Pífanos de Caruaru é um álbum de Banda de Pífanos de Caruaru, lançado em 1976 pela Continental, com 11 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/33af98b1-5b4b-3571-8d92-0c61eee1e830"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=tEF5AD2bg5E",
+      "tipo": "faixa",
+      "titulo": "Aluga-se uma casa - Banda de Pífanos de Caruaru - Sebastião Biano, Benedito Biano e Gilberto Biano",
+      "canal": "DJ Vilas - Vitrola na Praia"
+    }
   },
   {
     "id": "bang-bang",
@@ -29537,7 +29817,31 @@
     ],
     "generos": [
       "dancehall"
-    ]
+    ],
+    "sobre": "Art and Life é o décimo segundo álbum de estúdio do deejay jamaicano Beenie Man. Foi lançado em 11 de julho de 2000 pela Virgin Records. As sessões de gravação aconteceram nos estúdios The Boxx, Penthouse Recording Studio, Studio 2000, The Idea Lounge, Grove Music Studio e Shocking Vibes Production Studio, na Jamaica, e nos estúdios Right Track Studios, Soundtrack Studios, Electric Lady Studios e The Crib Recording Studio, em Nova York.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Art_and_Life",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "All About Jazz",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "https://www.allaboutjazz.com/art-and-life-beenie-man-virgin-records-review-by-rob-evanoff/",
+        "via": "https://en.wikipedia.org/wiki/Art_and_Life#Critical_reception"
+      },
+      {
+        "fonte": "RapReviews",
+        "nota": "8/10",
+        "estrelas": 4,
+        "url": "https://www.rapreviews.com/2000/09/beenie-man-art-and-life/",
+        "via": "https://en.wikipedia.org/wiki/Art_and_Life#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "beirut-the-flying-club-cup",
@@ -29867,7 +30171,15 @@
     ],
     "generos": [
       "bluegrass"
-    ]
+    ],
+    "sobre": "Drive é um álbum do banjoísta americano Béla Fleck. O álbum foi produzido perto do fim da passagem de Fleck pelo New Grass Revival, antes da formação dos Flecktones, e reuniu uma lista de estrelas do bluegrass.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Drive_(B%C3%A9la_Fleck_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "belakor-stones-reach",
@@ -31121,7 +31433,13 @@
     ],
     "generos": [
       "samba"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "De Pé No Chão é um álbum de Beth Carvalho, lançado em 1978 pela RCA, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/715be1c3-c8c1-44f7-91ec-bede71cd76da"
+    }
   },
   {
     "id": "bethlehem-bethlehem",
@@ -31655,7 +31973,31 @@
     ],
     "generos": [
       "contemporary-r-and-b"
-    ]
+    ],
+    "sobre": "Dangerously in Love é o álbum solo de estúdio de estreia da cantora e compositora americana Beyoncé. Foi lançado em 20 de junho de 2003 pela Columbia Records e pela Music World Entertainment. O álbum tem participações do então namorado de Beyoncé, Jay-Z, além de Missy Elliott, Sean Paul, Big Boi, do Outkast, Sleepy Brown e Luther Vandross, e as edições internacionais incluem vocais de Vanness Wu e do IAM.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Dangerously_in_Love",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "Entertainment Weekly",
+        "nota": "A−",
+        "estrelas": 4.5,
+        "url": "https://ew.com/article/2003/06/27/dangerously-love/",
+        "via": "https://en.wikipedia.org/wiki/Dangerously_in_Love#Critical_reception"
+      },
+      {
+        "fonte": "USA Today",
+        "nota": "3.5/4",
+        "estrelas": 4.5,
+        "url": "https://pqasb.pqarchiver.com/USAToday/access/350801311.html?dids=350801311:350801311&FMT=ABS&FMTS=ABS:FT&type=current&date=Jun+24%2C+2003&author=Steve+Jones&pub=USA+TODAY&desc=Beyonce+'Dangerously'+solo&pqatl=google",
+        "via": "https://en.wikipedia.org/wiki/Dangerously_in_Love#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "bg-chopper-city-in-the-ghetto",
@@ -32875,7 +33217,9 @@
         "duracao": "4:51"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/the-boss-of-the-blues-sings-kansas-city-jazz/1834652998"
+    },
     "capa": "assets/img/capas/big-joe-turner-the-boss-of-the-blues.jpg",
     "musicbrainz": {
       "releaseGroup": "6b5f2df7-4753-3b00-9a8b-c5e095cb439b",
@@ -32887,7 +33231,24 @@
     ],
     "generos": [
       "jump-blues"
-    ]
+    ],
+    "sobre": "The Boss of the Blues é um álbum de 1956 do cantor americano Big Joe Turner. Lançado originalmente pelo selo Atlantic, o álbum foi reeditado muitas vezes em fita cassete e CD pela Atlantic, pela Rhino e pela Collectables.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/The_Boss_of_the_Blues",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "http://www.allmusic.com/album/the-boss-of-the-blues-mw0000650907",
+        "via": "https://en.wikipedia.org/wiki/The_Boss_of_the_Blues#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "big-krit-krit-wuz-here",
@@ -34493,7 +34854,15 @@
     ],
     "generos": [
       "bluegrass"
-    ]
+    ],
+    "sobre": "Home é o segundo álbum solo de estúdio do músico americano de bluegrass Billy Strings, lançado em 27 de setembro de 2019 pela Rounder Records. O álbum ficou 77 semanas na parada Bluegrass Albums da Billboard, chegando ao primeiro lugar, o primeiro álbum de estúdio de Billy Strings a conseguir isso. O álbum se chama Home porque Strings estava começando a \"se sentir em casa\" em sua residência em Nashville e na indústria da música na época do lançamento.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Home_(Billy_Strings_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "bim-sherman-ghetto-dub",
@@ -34555,7 +34924,10 @@
         "duracao": null
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/892638422",
+      "appleMusic": "https://music.apple.com/br/album/ghetto-dub/1867181167"
+    },
     "capa": "assets/img/capas/bim-sherman-ghetto-dub.jpg",
     "musicbrainz": {
       "releaseGroup": "8b139724-d974-4aa6-91ac-9e62399fc891",
@@ -34566,7 +34938,13 @@
     ],
     "generos": [
       "dub"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Ghetto Dub é um álbum de Bim Sherman, lançado em 1988 pela RDL Records, com 10 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/8b139724-d974-4aa6-91ac-9e62399fc891"
+    }
   },
   {
     "id": "biosphere-microgravity",
@@ -39056,7 +39434,10 @@
         "duracao": "3:01"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/232587022",
+      "appleMusic": "https://music.apple.com/br/album/ragtime-guitars-foremost-fingerpicker/1569161877"
+    },
     "capa": "assets/img/capas/blind-blake-ragtime-guitars-foremost-fingerpicker.jpg",
     "musicbrainz": {
       "releaseGroup": "a2cd59e0-61dd-3e1c-9196-035b49d91cb3",
@@ -39067,7 +39448,13 @@
     ],
     "generos": [
       "piedmont-blues"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Ragtime Guitar's Foremost Fingerpicker é uma coletânea de Blind Blake que reúne gravações já lançadas do artista, publicada em 1987 pela Yazoo Records, com 23 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/a2cd59e0-61dd-3e1c-9196-035b49d91cb3"
+    }
   },
   {
     "id": "blind-boy-fuller-truckin-my-blues-away",
@@ -39160,7 +39547,19 @@
     ],
     "generos": [
       "piedmont-blues"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Truckin' My Blues Away é uma coletânea de Blind Boy Fuller que reúne gravações já lançadas do artista, publicada em 1991 pela Yazoo Records, com 14 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/c5721500-2b39-3700-87d5-43d835dc17e1"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=odORxlw4U58",
+      "tipo": "faixa",
+      "titulo": "Oscar Wolf & Washboard Quico - Untrue Blues (Blind Boy Fuller)",
+      "canal": "Oscar Wolf"
+    }
   },
   {
     "id": "blind-faith-blind-faith",
@@ -43681,7 +44080,9 @@
         "duracao": "6:10"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/underwear/1443930828"
+    },
     "capa": "assets/img/capas/bobo-stenson-underwear.jpg",
     "musicbrainz": {
       "releaseGroup": "5f8072bd-7f6f-4566-9e25-2697588c0c2e",
@@ -43692,7 +44093,15 @@
     ],
     "generos": [
       "nordic-jazz"
-    ]
+    ],
+    "sobre": "Underwear é o álbum de estreia do pianista sueco de jazz Bobo Stenson, gravado em dois dias em maio de 1971 e lançado pela ECM no mesmo ano. O trio de Stenson tem a seção rítmica formada por Arild Andersen e Jon Christensen.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Underwear_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "bolt-thrower-realm-of-chaos",
@@ -46990,7 +47399,8 @@
     "links": {
       "spotify": "https://open.spotify.com/album/6G1kayusfMD3mcRXtPty2k",
       "bandcamp": "https://boyharsher.bandcamp.com/album/careful",
-      "appleMusic": "https://itunes.apple.com/us/album/id1438229963"
+      "appleMusic": "https://itunes.apple.com/us/album/id1438229963",
+      "deezer": "https://www.deezer.com/album/523202842"
     },
     "capa": "assets/img/capas/boy-harsher-careful.jpg",
     "musicbrainz": {
@@ -47002,7 +47412,31 @@
     ],
     "generos": [
       "darkwave"
-    ]
+    ],
+    "sobre": "Careful é o segundo álbum de estúdio do grupo americano de música eletrônica Boy Harsher. Foi lançado em 1º de fevereiro de 2019 pelo selo da própria banda, Nude Club. O primeiro single do disco, \"Face the Fire\", foi lançado em 30 de outubro de 2018, com um videoclipe.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Careful_(Boy_Harsher_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "Pitchfork",
+        "nota": "7.2/10",
+        "estrelas": 4,
+        "url": "https://pitchfork.com/reviews/albums/boy-harsher-careful/",
+        "via": "https://en.wikipedia.org/wiki/Careful_(Boy_Harsher_album)#Critical_reception"
+      },
+      {
+        "fonte": "NME",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "https://www.nme.com/reviews/boy-harsher-careful-review-2442568",
+        "via": "https://en.wikipedia.org/wiki/Careful_(Boy_Harsher_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "boys-life-departures-and-landfalls",
@@ -47336,7 +47770,30 @@
     ],
     "generos": [
       "contemporary-r-and-b"
-    ]
+    ],
+    "sobre": "II é o segundo álbum de estúdio do grupo de R&B americano Boyz II Men, lançado em 30 de agosto de 1994 pela Motown Records. Contém os singles número um \"I'll Make Love to You\" e \"On Bended Knee\", sendo que o último substituiu o primeiro na liderança da Billboard Hot 100, fazendo do grupo o terceiro artista a substituir a ele mesmo no primeiro lugar da parada depois de Elvis Presley e The Beatles e o primeiro a conseguir tal feito em trinta anos.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/II_(%C3%A1lbum_de_Boyz_II_Men)",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "Entertainment Weekly",
+        "nota": "A",
+        "estrelas": 5,
+        "url": "http://www.ew.com/ew/article/0,,303576,00.html",
+        "via": "https://en.wikipedia.org/wiki/II_(Boyz_II_Men_album)#Critical_reception"
+      },
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/II_(Boyz_II_Men_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "boz-scaggs-silk-degrees",
@@ -49946,7 +50403,8 @@
       }
     ],
     "links": {
-      "qobuz": "https://www.qobuz.com/fr-fr/album/brownie-mcghee-and-sonny-terry-sing-brownie-mcghee/0829410385855"
+      "qobuz": "https://www.qobuz.com/fr-fr/album/brownie-mcghee-and-sonny-terry-sing-brownie-mcghee/0829410385855",
+      "appleMusic": "https://music.apple.com/br/album/brownie-mcghee-and-sonny-terry-sing/85159512"
     },
     "capa": "assets/img/capas/brownie-mcghee-and-sonny-terry-brownie-mcghee-and-sonny-terry-sing.jpg",
     "musicbrainz": {
@@ -49958,7 +50416,13 @@
     ],
     "generos": [
       "piedmont-blues"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Brownie McGhee and Sonny Terry Sing é um álbum de Brownie McGhee & Sonny Terry, lançado em 1958 pela Folkways Records, com 13 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/068d0035-7a81-34f7-a201-3201657aad99"
+    }
   },
   {
     "id": "brownout-homenaje",
@@ -52882,7 +53346,10 @@
         "duracao": "3:41"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/80674192",
+      "appleMusic": "https://music.apple.com/br/album/garveys-ghost/1469578268"
+    },
     "capa": "assets/img/capas/burning-spear-garveys-ghost.jpg",
     "musicbrainz": {
       "releaseGroup": "cd4f4111-1e48-427b-b967-376c04bd5729",
@@ -52893,7 +53360,31 @@
     ],
     "generos": [
       "dub"
-    ]
+    ],
+    "sobre": "Garvey's Ghost é o quarto álbum de estúdio do artista jamaicano de reggae Burning Spear, lançado em 1976 pela Island Records, ILPS 9382. Cada faixa é uma versão dub da canção correspondente de seu terceiro álbum, Marcus Garvey.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Garvey's_Ghost",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "The Rolling Stone Record Guide",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Garvey's_Ghost#Critical_reception"
+      },
+      {
+        "fonte": "Christgau's Record Guide",
+        "nota": "B+",
+        "estrelas": 4,
+        "url": "https://www.robertchristgau.com/get_chap.php?k=B&bk=70",
+        "via": "https://en.wikipedia.org/wiki/Garvey's_Ghost#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "burning-spear-marcus-garvey",
@@ -53487,7 +53978,9 @@
         "duracao": "3:42"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/dub-outernational/77065638"
+    },
     "capa": "assets/img/capas/bush-chemists-dub-outernational.jpg",
     "musicbrainz": {
       "releaseGroup": "20f739d9-dbea-3e00-97b0-431e5f168091",
@@ -53498,7 +53991,13 @@
     ],
     "generos": [
       "dub"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Dub Outernational é um álbum de Bush Chemists, lançado em 1996 pela ROIR, com 15 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/20f739d9-dbea-3e00-97b0-431e5f168091"
+    }
   },
   {
     "id": "busta-rhymes-extinction-level-event-the-final-world-front",
@@ -54279,7 +54778,8 @@
       }
     ],
     "links": {
-      "bandcamp": "https://cabaretvoltaire.bandcamp.com/album/micro-phonies"
+      "bandcamp": "https://cabaretvoltaire.bandcamp.com/album/micro-phonies",
+      "appleMusic": "https://music.apple.com/br/album/micro-phonies-remastered/717231637"
     },
     "capa": "assets/img/capas/cabaret-voltaire-micro-phonies.jpg",
     "musicbrainz": {
@@ -54291,7 +54791,31 @@
     ],
     "generos": [
       "industrial"
-    ]
+    ],
+    "sobre": "Micro-Phonies é o sexto álbum de estúdio completo da banda britânica de música eletrônica Cabaret Voltaire. Lançado em 29 de outubro de 1984, foi o lançamento mais comercial do grupo até então, com os singles \"Sensoria\" e \"James Brown\" ganhando popularidade, sobretudo o primeiro, graças ao videoclipe que passou na MTV. No álbum, o Cabaret Voltaire continua mudando, seguindo a direção mais voltada ao electro e ao synthpop que tinha começado a tomar em The Crackdown.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Micro-Phonies_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "https://www.allmusic.com/album/micro-phonies-mw0000535118",
+        "via": "https://en.wikipedia.org/wiki/Micro-Phonies_(album)#Critical_reception"
+      },
+      {
+        "fonte": "The Rolling Stone Album Guide",
+        "nota": "3.5/5",
+        "estrelas": 3.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Micro-Phonies_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "cactus-cactus",
@@ -55400,7 +55924,13 @@
     ],
     "generos": [
       "samba"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Axé! Gente Amiga do Samba é um álbum de Candeia, lançado em 1978 pela Warner Music Brazil, com 7 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/340dcc60-f7f1-4f5d-986a-6558702f0886"
+    }
   },
   {
     "id": "candido-dancin-and-prancin",
@@ -56059,7 +56589,13 @@
     ],
     "generos": [
       "soul-jazz"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Mercy, Mercy, Mercy! Live at “The Club” é um álbum ao vivo de The Cannonball Adderley Quintet, lançado em 1966 pela Capitol Records, com 7 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/28ea51ba-f497-3bc1-9290-dc9d476c21ea"
+    }
   },
   {
     "id": "cannonball-adderley-somethin-else",
@@ -58785,7 +59321,19 @@
     ],
     "generos": [
       "tango"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Su obra integral, volumen 1: Su Buenos Aires querido é uma coletânea de Carlos Gardel que reúne gravações já lançadas do artista, publicada em 1990 pela El Bandoneón, com 20 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/e49a478b-8cff-3054-bac0-2574a2b1c14b"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=Pb9Hv9lw5Tw",
+      "tipo": "faixa",
+      "titulo": "Mi Buenos Aires Querido",
+      "canal": "Carlos Gardel"
+    }
   },
   {
     "id": "carnifex-the-diseased-and-the-poisoned",
@@ -59021,7 +59569,31 @@
     ],
     "generos": [
       "electro-swing"
-    ]
+    ],
+    "sobre": "Deleted Scenes from the Cutting Room Floor é o álbum de estreia da cantora holandesa Caro Emerald. O álbum foi concebido, composto e produzido como um projeto de estúdio por David Schreurs, Vincent Degiorgio, Jan van Wieringen e Caroline van der Leeuw, e lançado na Holanda, com Emerald como artista principal, em 29 de janeiro de 2010, pelo selo próprio deles, Grandmono. O álbum foi precedido pelos singles de sucesso \"Back It Up\", lançado oficialmente na Holanda em 6 de julho de 2009, e \"A Night Like This\", lançado em 11 de dezembro de 2009.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Deleted_Scenes_from_the_Cutting_Room_Floor",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "MusicOMH",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "http://www.musicomh.com/albums/caro-emerald_1010.htm",
+        "via": "https://en.wikipedia.org/wiki/Deleted_Scenes_from_the_Cutting_Room_Floor#Critical_reception"
+      },
+      {
+        "fonte": "AllMusic",
+        "nota": "3.5/5",
+        "estrelas": 3.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Deleted_Scenes_from_the_Cutting_Room_Floor#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "carolyn-hester-scarlet-ribbons",
@@ -64900,7 +65472,10 @@
         "duracao": "2:47"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/70744892",
+      "appleMusic": "https://music.apple.com/br/album/charlie-parker-with-strings-deluxe-edition/1427709406"
+    },
     "capa": "assets/img/capas/charlie-parker-charlie-parker-with-strings.jpg",
     "musicbrainz": {
       "releaseGroup": "a62849c1-252f-4044-a6f8-3b72aa3057ee",
@@ -64911,7 +65486,31 @@
     ],
     "generos": [
       "bebop"
-    ]
+    ],
+    "sobre": "Charlie Parker with Strings é uma coletânea de 1955 do saxofonista americano de jazz Charlie Parker, lançada pela Clef em 1955. O álbum reúne dois discos de 10 polegadas, Charlie Parker with Strings e Charlie Parker with Strings #2, lançados originalmente em 1950 pela Mercury. Foi reeditado em 1956 pela Columbia como April in Paris, creditado a Charlie Parker with Strings, e pela Verve em 1957 como April in Paris: The Genius of Charlie Parker #2.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Charlie_Parker_with_Strings",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Charlie_Parker_with_Strings#Critical_reception"
+      },
+      {
+        "fonte": "The Penguin Guide to Jazz Recordings",
+        "nota": "3/4",
+        "estrelas": 4,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Charlie_Parker_with_Strings#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "charlotte-gainsbourg-irm",
@@ -65924,7 +66523,8 @@
       "qobuz": "https://www.qobuz.com/us-en/album/cest-chic-chic/0603497905126",
       "spotify": "https://open.spotify.com/album/4a1EmaXGBiQ61Y4m6SNcYi",
       "deezer": "https://www.deezer.com/album/79342512",
-      "tidal": "https://tidal.com/album/98886383"
+      "tidal": "https://tidal.com/album/98886383",
+      "appleMusic": "https://music.apple.com/br/album/cest-chic-2018-remaster/1442990558"
     },
     "capa": "assets/img/capas/chic-cest-chic.jpg",
     "musicbrainz": {
@@ -65936,7 +66536,31 @@
     ],
     "generos": [
       "disco"
-    ]
+    ],
+    "sobre": "C'est Chic é o segundo álbum de estúdio da banda americana Chic, lançado pela Atlantic Records em 1978.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/C'est_Chic",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "https://www.allmusic.com/album/cest-chic-mw0000615011",
+        "via": "https://en.wikipedia.org/wiki/C'est_Chic#Critical_reception"
+      },
+      {
+        "fonte": "Pitchfork",
+        "nota": "8.4/10",
+        "estrelas": 4.5,
+        "url": "https://pitchfork.com/reviews/albums/chic-sister-sledge-the-chic-organization-1977-1979/",
+        "via": "https://en.wikipedia.org/wiki/C'est_Chic#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "chic-risque",
@@ -66000,7 +66624,31 @@
     ],
     "generos": [
       "disco"
-    ]
+    ],
+    "sobre": "Risqué é o terceiro álbum de estúdio da banda americana de disco Chic, lançado pela Atlantic Records em 30 de julho de 1979. Um dos discos que definiram a era disco, o álbum teve grande influência não só dentro do movimento, mas também em outros estilos, como o hip hop, o art rock e a new wave. Em 2020, a Rolling Stone colocou o álbum em 414º lugar em sua lista dos 500 Melhores Álbuns de Todos os Tempos.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Risqu%C3%A9_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "Pitchfork",
+        "nota": "9.4/10",
+        "estrelas": 5,
+        "url": "https://pitchfork.com/reviews/albums/chic-sister-sledge-the-chic-organization-1977-1979/",
+        "via": "https://en.wikipedia.org/wiki/Risqu%C3%A9_(album)#Critical_reception"
+      },
+      {
+        "fonte": "Mojo",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Risqu%C3%A9_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "chicane-far-from-the-maddening-crowds",
@@ -68061,7 +68709,8 @@
     ],
     "links": {
       "qobuz": "https://www.qobuz.com/gb-en/album/feels-so-good-chuck-mangione/cs3utlv88a5cc",
-      "deezer": "https://www.deezer.com/album/39600571"
+      "deezer": "https://www.deezer.com/album/39600571",
+      "appleMusic": "https://music.apple.com/br/album/feels-so-good/1434888809"
     },
     "capa": "assets/img/capas/chuck-mangione-feels-so-good.jpg",
     "musicbrainz": {
@@ -68073,7 +68722,24 @@
     ],
     "generos": [
       "smooth-jazz"
-    ]
+    ],
+    "sobre": "Feels So Good é um álbum de jazz de 1977 lançado por Chuck Mangione. Traz seu single de sucesso, a faixa-título \"Feels So Good\", cuja versão editada chegou ao 4º lugar nas paradas dos Estados Unidos. A faixa também chegou ao topo da parada adult contemporary da Billboard.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Feels_So_Good_(Chuck_Mangione_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "http://www.allmusic.com/album/feels-so-good-mw0000649624",
+        "via": "https://en.wikipedia.org/wiki/Feels_So_Good_(Chuck_Mangione_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "chuck-person-chuck-persons-eccojams-vol-1",
@@ -69587,7 +70253,9 @@
       }
     ],
     "links": {
-      "qobuz": "http://www.qobuz.com/album/clan-of-xymox-clan-of-xymox/0652637050387"
+      "qobuz": "http://www.qobuz.com/album/clan-of-xymox-clan-of-xymox/0652637050387",
+      "deezer": "https://www.deezer.com/album/106725",
+      "appleMusic": "https://music.apple.com/br/album/clan-of-xymox/251637455"
     },
     "capa": "assets/img/capas/clan-of-xymox-clan-of-xymox.jpg",
     "musicbrainz": {
@@ -69599,7 +70267,15 @@
     ],
     "generos": [
       "darkwave"
-    ]
+    ],
+    "sobre": "Clan of Xymox é o álbum de estúdio de estreia da banda holandesa de dark wave Clan of Xymox. Foi lançado pela 4AD em 1º de julho de 1985. O álbum foi produzido pelo cofundador da 4AD, Ivo Watts-Russell, e gravado no Palladium Studios, em Edimburgo.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Clan_of_Xymox_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "clara-nunes-claridade",
@@ -69687,7 +70363,13 @@
     ],
     "generos": [
       "samba"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Claridade é um álbum de Clara Nunes, lançado em 1975 pela Odeon, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/05237569-b77f-340d-8b1d-b90466a65a71"
+    }
   },
   {
     "id": "clark-body-riddle",
@@ -70303,7 +70985,13 @@
     ],
     "generos": [
       "funk-carioca"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Claudinho & Buchecha é um álbum de Claudinho & Buchecha, lançado em 1996 pela MCA Records, com 13 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/a269c1d0-1aa9-3dda-9898-2a5dbd569bce"
+    }
   },
   {
     "id": "clifford-brown-and-max-roach-brown-and-roach-incorporated",
@@ -72886,7 +73574,24 @@
     ],
     "generos": [
       "industrial"
-    ]
+    ],
+    "sobre": "Love's Secret Domain é o quarto álbum de estúdio da banda experimental britânica Coil, lançado em 1991. Os singles do álbum foram \"Windowpane\" e \"The Snow\". Entre os vocalistas convidados estão Marc Almond, na canção \"Titan Arch\", e Annie Anxiety, na canção \"Things Happen\".",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Love's_Secret_Domain",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "https://www.allmusic.com/album/loves-secret-domain-mw0000710785",
+        "via": "https://en.wikipedia.org/wiki/Love's_Secret_Domain#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "coil-time-machines",
@@ -75140,7 +75845,13 @@
     ],
     "generos": [
       "manguebeat"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Cordel do fogo encantado é um álbum de Cordel do Fogo Encantado, lançado em 2001 pela Fábrica Estúdios, com 18 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/3d1594c8-7f2a-3cf2-adac-f4e851201a61"
+    }
   },
   {
     "id": "cormega-the-realness",
@@ -80600,7 +81311,30 @@
     ],
     "generos": [
       "neo-soul"
-    ]
+    ],
+    "sobre": "Voodoo é o segundo álbum de estúdio do cantor norte-americano D'Angelo, lançado em 25 de janeiro de 2000 através da Virgin Records. D'Angelo gravou o álbum entre 1997 e 1999 no Electric Lady Studios, em Nova York, com um extenso repertório de músicos associados ao coletivo musical Soulquarians. Produzido principalmente pelo cantor, Voodoo apresenta um som funk solto e baseado em groove, rompendo com a estrutura mais convencional das canções de seu álbum de estreia, Brown Sugar (1995).",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Voodoo_(%C3%A1lbum_de_D'Angelo)",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://www.allmusic.com/album/voodoo-mw0000255244",
+        "via": "https://en.wikipedia.org/wiki/Voodoo_(D'Angelo_album)#Critical_reception"
+      },
+      {
+        "fonte": "Pitchfork",
+        "nota": "10/10",
+        "estrelas": 5,
+        "url": "http://pitchfork.com/reviews/albums/17407-voodoo/",
+        "via": "https://en.wikipedia.org/wiki/Voodoo_(D'Angelo_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "daniel-johnston-1990",
@@ -87317,7 +88051,19 @@
     ],
     "generos": [
       "darkwave"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Dark Star é um álbum de Deine Lakaien, lançado em 1991 pela Gymnastic classX Records, com 9 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/dad51597-aa99-3d81-a4c9-6b7cebc6a49f"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=4gMXP453kBQ",
+      "tipo": "faixa",
+      "titulo": "Dark Star",
+      "canal": "Deine Lakaien"
+    }
   },
   {
     "id": "deltron-3030-deltron-3030",
@@ -92957,7 +93703,10 @@
         "duracao": null
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/72080672",
+      "appleMusic": "https://music.apple.com/br/album/afro/1434895578"
+    },
     "capa": "assets/img/capas/dizzy-gillespie-afro.jpg",
     "musicbrainz": {
       "releaseGroup": "30c0d7cb-789f-3e21-a07c-eba2de2d03ac",
@@ -92968,7 +93717,31 @@
     ],
     "generos": [
       "latin-jazz"
-    ]
+    ],
+    "sobre": "Afro é um álbum de estúdio do trompetista de jazz Dizzy Gillespie. Foi lançado em novembro de 1954 pela Norgran Records. Gillespie trabalhou com muitos músicos cubanos no álbum.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Afro_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "The Penguin Guide to Jazz Recordings",
+        "nota": "3.5/4",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Afro_(album)#Critical_reception"
+      },
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "http://www.allmusic.com/album/afro-r139327/review",
+        "via": "https://en.wikipedia.org/wiki/Afro_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "dizzy-gillespie-and-roy-eldridge-roy-and-diz",
@@ -94122,7 +94895,13 @@
     ],
     "generos": [
       "funk-carioca"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "PANICO NO SUBMUNDO é um álbum de DJ K, lançado em 2023 pela Nyege Nyege Tapes, com 15 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/5c967574-425a-4345-a0ac-849679344149"
+    }
   },
   {
     "id": "dj-marky-the-brazilian-job",
@@ -94345,7 +95124,13 @@
     ],
     "generos": [
       "funk-carioca"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Funk Brasil 01 é um álbum de DJ Marlboro, lançado em 1989 pela Universal Music Ltda., com 8 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/22ab5c85-d846-4ba4-8d75-ebbe48bde0af"
+    }
   },
   {
     "id": "dj-paul-volume-16-da-summa-of-94",
@@ -95427,7 +96212,19 @@
     ],
     "generos": [
       "phonk"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Evil Wayz é um álbum de DJ Smokey, lançado em 2013, com 20 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/67c0cc2f-15be-47f8-8d93-95460c9ccaa4"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=jwdJnvF_HaE",
+      "tipo": "album",
+      "titulo": "Mystic Wayz (Evil Wayz)",
+      "canal": "DJ Smokey"
+    }
   },
   {
     "id": "dj-sound-volume-10-hatred",
@@ -97466,7 +98263,19 @@
     ],
     "generos": [
       "samba-jazz"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Dom Um é um álbum de Dom Um Romão, lançado em 1965 pela Philips, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/83a80a65-5f00-38da-8bac-0b5d11fe1c67"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=ACusKs9uSko",
+      "tipo": "faixa",
+      "titulo": "Dom Um Romão - Amor em Jacumã",
+      "canal": "barbax123"
+    }
   },
   {
     "id": "dome-dome",
@@ -97642,7 +98451,9 @@
         "duracao": "3:55"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/domingo-menino-dominguinhos/1442319385"
+    },
     "capa": "assets/img/capas/dominguinhos-domingo-menino-dominguinhos.jpg",
     "musicbrainz": {
       "releaseGroup": "0e2663b5-9320-4ebb-aeab-543a0528cb18",
@@ -97653,7 +98464,13 @@
     ],
     "generos": [
       "forro"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Domingo Menino Dominguinhos é um álbum de Dominguinhos, lançado em 1976, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/0e2663b5-9320-4ebb-aeab-543a0528cb18"
+    }
   },
   {
     "id": "don-caballero-what-burns-never-returns",
@@ -98111,7 +98928,13 @@
     ],
     "generos": [
       "samba"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Sorriso negro é um álbum de Dona Ivone Lara, lançado em 1981 pela Atlantic, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/c8d6fc96-9d14-42f5-aa12-ed1e6b2af32c"
+    }
   },
   {
     "id": "donna-summer-bad-girls",
@@ -98214,7 +99037,30 @@
     ],
     "generos": [
       "disco"
-    ]
+    ],
+    "sobre": "Bad Girls é o sétimo álbum de estúdio de Donna Summer e seu terceiro álbum consecutivo duplo. Foi lançado em 1979 pela Casablanca Records, que havia sido seu trabalho em distribuir nos Estados Unidos desde 1975, e tinha mais ou menos tinha o controle total sobre a distribuição de seu trabalho em todo o mundo desde 1977.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Bad_Girls_(%C3%A1lbum)",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "Rolling Stone",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://www.rollingstone.com/artists/donnasummer/albums/album/233978/review/5946164/bad_girls",
+        "via": "https://en.wikipedia.org/wiki/Bad_Girls_(Donna_Summer_album)#Critical_reception"
+      },
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Bad_Girls_(Donna_Summer_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "donny-hathaway-everything-is-everything",
@@ -98931,7 +99777,24 @@
     ],
     "generos": [
       "old-school-hip-hop"
-    ]
+    ],
+    "sobre": "Oh, My God! é o álbum de estreia do rapper Doug E. Fresh. Foi lançado em 1986 pela Reality Records, uma subsidiária de vida curta da Fantasy Records. O álbum foi produzido por Dennis Bell e Ollie Cotton.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Oh%2C_My_God!_(Doug_E._Fresh_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Oh%2C_My_God!_(Doug_E._Fresh_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "down-nola",
@@ -99750,7 +100613,9 @@
       }
     ],
     "links": {
-      "bandcamp": "https://drabmajesty.bandcamp.com/album/the-demonstration"
+      "bandcamp": "https://drabmajesty.bandcamp.com/album/the-demonstration",
+      "deezer": "https://www.deezer.com/album/104631132",
+      "appleMusic": "https://music.apple.com/br/album/the-demonstration/1474112007"
     },
     "capa": "assets/img/capas/drab-majesty-the-demonstration.jpg",
     "musicbrainz": {
@@ -99762,7 +100627,13 @@
     ],
     "generos": [
       "darkwave"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "The Demonstration é um álbum de Drab Majesty, lançado em 2017 pela Dais Records, com 15 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/7685c5f2-9592-4aca-8308-907dc93c6b43"
+    }
   },
   {
     "id": "draconian-turning-season-within",
@@ -103486,7 +104357,8 @@
       "spotify": "https://open.spotify.com/album/7llmJ2ic5oNai8FDVnhcBo",
       "deezer": "https://www.deezer.com/album/878032772",
       "qobuz": "https://www.qobuz.com/gb-en/album/the-sun-of-latin-music-eddie-palmieri-lalo-rodriguez/ga7p8d16pz35g",
-      "tidal": "https://tidal.com/album/482026270"
+      "tidal": "https://tidal.com/album/482026270",
+      "appleMusic": "https://music.apple.com/br/album/the-sun-of-latin-music/1630262568"
     },
     "capa": "assets/img/capas/eddie-palmieri-the-sun-of-latin-music.jpg",
     "musicbrainz": {
@@ -103498,7 +104370,13 @@
     ],
     "generos": [
       "salsa"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "The Sun of Latin Music é um álbum de Eddie Palmieri, lançado em 1974 pela Coco Records, com 6 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/97d7bfac-cdfc-37bd-a99d-ff22661d05e0"
+    }
   },
   {
     "id": "edgar-froese-epsilon-in-malaysian-pale",
@@ -109675,7 +110553,30 @@
     ],
     "generos": [
       "neo-soul"
-    ]
+    ],
+    "sobre": "Baduizm é o primeiro álbum de estúdio da cantora americana de R&B e neo soul Erykah Badu, lançado em 11 de Fevereiro de 1997 pelo selo musical Kedar Records. As seções de gravação ocorreram durante Janeiro e Outubro de 1996 no Battery Studios em New York City, Sigma Sounds & Ivory Studios em Philadelphia, e Dallas Sound Lab em Dallas. A produção foi tratada por Badu, Madukwu Chinwah, John Meredith, James Poyser, e The Roots.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Baduizm",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "Pitchfork",
+        "nota": "9.5/10",
+        "estrelas": 5,
+        "url": "https://pitchfork.com/reviews/albums/erykah-badu-baduizm/",
+        "via": "https://en.wikipedia.org/wiki/Baduizm#Critical_reception"
+      },
+      {
+        "fonte": "Entertainment Weekly",
+        "nota": "A",
+        "estrelas": 5,
+        "url": "https://www.ew.com/article/1997/02/14/baduizm",
+        "via": "https://en.wikipedia.org/wiki/Baduizm#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "erykah-badu-mamas-gun",
@@ -109773,7 +110674,30 @@
     ],
     "generos": [
       "neo-soul"
-    ]
+    ],
+    "sobre": "Mama's Gun é o segundo álbum de estúdio da artista americana Erykah Badu, lançado em 11 de Novembro de 2000, pelo selo Motown Records. As seções de gravação para o álbum ocorreram entre 1999 e 2000 no Electric Lady Studios em New York City. Mama's Gun engloba estilos musicais como jazz e soul, e contém letras confessionais de Badu, que cobrem temas de insegurança, problemas sociais e relacionamentos pessoais.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Mama's_Gun",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "The Guardian",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://www.theguardian.com/friday_review/story/0,3605,404965,00.html",
+        "via": "https://en.wikipedia.org/wiki/Mama's_Gun#Critical_reception"
+      },
+      {
+        "fonte": "The Village Voice",
+        "nota": "A",
+        "estrelas": 5,
+        "url": "http://www.villagevoice.com/music/dub-for-dummies-6416759",
+        "via": "https://en.wikipedia.org/wiki/Mama's_Gun#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "esbjorn-svensson-trio-from-gagarins-point-of-view",
@@ -109855,7 +110779,13 @@
     ],
     "generos": [
       "nordic-jazz"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "From Gagarin’s Point of View é um álbum de Esbjörn Svensson Trio, lançado em 1999 pela ACT, com 11 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/4c098de5-eb52-3fdf-b118-46880bb26bf7"
+    }
   },
   {
     "id": "esc-midi-dungeon",
@@ -113461,7 +114391,10 @@
         "duracao": "2:54"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/9763442",
+      "appleMusic": "https://music.apple.com/br/album/deixa-entrar/980072321"
+    },
     "capa": "assets/img/capas/falamansa-deixa-entrar.jpg",
     "musicbrainz": {
       "releaseGroup": "78aa28dc-d2a9-3a26-bc73-16f6538d381f",
@@ -113472,7 +114405,13 @@
     ],
     "generos": [
       "forro"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Deixa Entrar... é um álbum de Falamansa, lançado em 2000 pela DeckDisc, com 14 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/78aa28dc-d2a9-3a26-bc73-16f6538d381f"
+    }
   },
   {
     "id": "falloch-this-island-our-funeral",
@@ -113949,7 +114888,30 @@
     ],
     "generos": [
       "shibuya-kei"
-    ]
+    ],
+    "sobre": "The Fantastic Plastic Machine é o álbum de estúdio de estreia do músico japonês Fantastic Plastic Machine. Foi lançado em 10 de outubro de 1997 pela Readymade Records. O álbum foi lançado depois na Alemanha, em 24 de abril de 1998, pela Bungalow Records, e nos Estados Unidos, em 15 de setembro de 1998, pela Emperor Norton Records.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/The_Fantastic_Plastic_Machine_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "https://www.allmusic.com/album/fantastic-plastic-machine-mw0000599682",
+        "via": "https://en.wikipedia.org/wiki/The_Fantastic_Plastic_Machine_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31",
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=gd9J7DZQBPE",
+      "tipo": "album",
+      "titulo": "💿 Fantastic Plastic Machine – [The Fantastic Plastic Machine] Album (1997, 1998 US Edition) HQ",
+      "canal": "Hi-Fi Radio"
+    }
   },
   {
     "id": "fapardokly-fapardokly",
@@ -114807,7 +115769,19 @@
     ],
     "generos": [
       "bebop"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "The Fabulous Fats Navarro, Volume 1 é um álbum de Fats Navarro, lançado em 1957 pela Blue Note, com 11 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/0d37e500-22b8-4190-9a13-dd42e8c572e7"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=JApikPx-V3s",
+      "tipo": "faixa",
+      "titulo": "Fats Navarro - Our Delight",
+      "canal": "Lennart Länk aka helluvagun"
+    }
   },
   {
     "id": "fatso-jetson-flames-for-all",
@@ -116201,7 +117175,8 @@
       }
     ],
     "links": {
-      "appleMusic": "https://music.apple.com/ng/album/1817151873"
+      "appleMusic": "https://music.apple.com/ng/album/1817151873",
+      "deezer": "https://www.deezer.com/album/763745491"
     },
     "capa": "assets/img/capas/femi-kuti-shoki-shoki.jpg",
     "musicbrainz": {
@@ -116213,7 +117188,31 @@
     ],
     "generos": [
       "afrobeat"
-    ]
+    ],
+    "sobre": "Shoki Shoki é um álbum do músico nigeriano Femi Kuti, lançado em 1998. O álbum foi lançado nos Estados Unidos pela MCA Records em 2000. Um álbum de remixes, Shoki Remixed, saiu no mesmo ano.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Shoki_Shoki",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "Entertainment Weekly",
+        "nota": "A−",
+        "estrelas": 4.5,
+        "url": "https://ew.com/article/2000/02/14/shoki-shoki/",
+        "via": "https://en.wikipedia.org/wiki/Shoki_Shoki#Critical_reception"
+      },
+      {
+        "fonte": "NME",
+        "nota": "3.5/5",
+        "estrelas": 3.5,
+        "url": "https://www.nme.com/reviews/reviews-nme-1207-328573",
+        "via": "https://en.wikipedia.org/wiki/Shoki_Shoki#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "fennesz-endless-summer",
@@ -118050,7 +119049,24 @@
     ],
     "generos": [
       "bluegrass"
-    ]
+    ],
+    "sobre": "Foggy Mountain Jamboree é um álbum de Flatt & Scruggs, lançado pela Columbia Records em 1957. Foi reeditado em CD pela Columbia Records e pela Legacy Records em 2005. Entrou para o Grammy Hall of Fame em 2012.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Foggy_Mountain_Jamboree",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Foggy_Mountain_Jamboree#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "flaviola-e-o-bando-do-sol-flaviola-e-o-bando-do-sol",
@@ -118414,7 +119430,31 @@
     ],
     "generos": [
       "british-blues"
-    ]
+    ],
+    "sobre": "Fleetwood Mac é o décimo álbum de estúdio da banda de rock britânico-americana Fleetwood Mac, lançado em 11 de julho de 1975 nos Estados Unidos e em 1º de agosto de 1975 no Reino Unido pela Reprise Records. É o segundo álbum homônimo da banda (o primeiro foi a estreia, em 1968) e às vezes é chamado pelos fãs de White Album. É o primeiro álbum do Fleetwood Mac com Lindsey Buckingham na guitarra e Stevie Nicks nos vocais, depois que Bob Welch deixou a banda no fim de 1974.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Fleetwood_Mac_(1975_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "http://www.allmusic.com/album/fleetwood-mac-mw0000049075",
+        "via": "https://en.wikipedia.org/wiki/Fleetwood_Mac_(1975_album)#Critical_reception"
+      },
+      {
+        "fonte": "Entertainment Weekly",
+        "nota": "A",
+        "estrelas": 5,
+        "url": "https://ew.com/article/2003/04/18/then-play-bare-trees-fleetwood-mac-rumours-tusk-time/",
+        "via": "https://en.wikipedia.org/wiki/Fleetwood_Mac_(1975_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "fleetwood-mac-rumours",
@@ -118625,7 +119665,9 @@
         "duracao": "4:44"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/camera-talk-remastered-2006/290714279"
+    },
     "capa": "assets/img/capas/flippers-guitar-camera-talk.jpg",
     "musicbrainz": {
       "releaseGroup": "5f6c5791-07ca-30c1-945f-9430d250ee55",
@@ -118636,7 +119678,14 @@
     ],
     "generos": [
       "shibuya-kei"
-    ]
+    ],
+    "sobre": "『CAMERA TALK』（カメラ・トーク）は1990年6月6日に発売されたフリッパーズ・ギター通算2作目のスタジオ・アルバム。",
+    "sobreFonte": {
+      "url": "https://ja.wikipedia.org/wiki/CAMERA_TALK",
+      "idioma": "ja",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "flippers-guitar-doctor-heads-world-tower",
@@ -118704,7 +119753,19 @@
     ],
     "generos": [
       "shibuya-kei"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Doctor Head's World Tower é um álbum de Flipper’s Guitar, lançado em 1991 pela Polystar, com 9 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/a99f766f-929f-305a-aa19-8007bbfeffa6"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=Nq6oeTsuofs",
+      "tipo": "album",
+      "titulo": "💿 Flipper's Guitar – [Doctor Head's World Tower] Album (1991, 1993 Reissue) HQ",
+      "canal": "Hi-Fi Radio"
+    }
   },
   {
     "id": "flippers-guitar-three-cheers-for-our-side",
@@ -119710,7 +120771,9 @@
         "duracao": "1:14"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/hole/1218374119"
+    },
     "capa": "assets/img/capas/foetus-hole.jpg",
     "musicbrainz": {
       "releaseGroup": "4029a783-98cd-3dd4-8365-2829686b6c55",
@@ -119721,7 +120784,24 @@
     ],
     "generos": [
       "industrial"
-    ]
+    ],
+    "sobre": "Hole é o terceiro álbum de estúdio de Scraping Foetus Off the Wheel, lançado em setembro de 1984. Foi o primeiro material do Foetus lançado pela Self Immolation Records por meio da Some Bizzare. Em 1995, Hole ganhou um relançamento nos Estados Unidos pela Thirsty Ear.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Hole_(Foetus_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "Sounds",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "http://foetus.org/text/sounds8.html",
+        "via": "https://en.wikipedia.org/wiki/Hole_(Foetus_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "fog-lake-inference-iii",
@@ -122888,7 +123968,8 @@
       }
     ],
     "links": {
-      "appleMusic": "https://itunes.apple.com/fr/album/id759069092"
+      "appleMusic": "https://itunes.apple.com/fr/album/id759069092",
+      "deezer": "https://www.deezer.com/album/13044050"
     },
     "capa": "assets/img/capas/fredo-santana-trappin-aint-dead.jpg",
     "musicbrainz": {
@@ -122900,7 +123981,13 @@
     ],
     "generos": [
       "drill"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Trappin Ain’t Dead é um álbum de Fredo Santana, lançado em 2013 pela Savage, com 17 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/a16d5d25-83b5-4c63-bfb5-489fccb110e0"
+    }
   },
   {
     "id": "free-loan-investments-ever-been-to-mexico",
@@ -123057,7 +124144,10 @@
         "duracao": "2:00"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/13994680",
+      "appleMusic": "https://music.apple.com/br/album/tons-of-sobs-bonus-track-version/1442918416"
+    },
     "capa": "assets/img/capas/free-tons-of-sobs.jpg",
     "musicbrainz": {
       "releaseGroup": "1e7a6215-85ec-3611-bfbb-9749c72b76b7",
@@ -123068,7 +124158,24 @@
     ],
     "generos": [
       "british-blues"
-    ]
+    ],
+    "sobre": "Tons of Sobs é o álbum de estúdio de estreia da banda inglesa de rock Free, lançado no Reino Unido em 14 de março de 1969. Embora não tenha entrado nas paradas britânicas, chegou ao 197º lugar nos Estados Unidos. O Free é citado como uma das bandas definitivas do boom do blues britânico do fim dos anos 1960, embora este seja o único álbum de sua obra que pode ser chamado, a rigor, de blues rock.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Tons_of_Sobs",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "https://www.allmusic.com/album/tons-of-sobs-mw0000454393",
+        "via": "https://en.wikipedia.org/wiki/Tons_of_Sobs#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "freedom-hawk-freedom-hawk",
@@ -123398,7 +124505,30 @@
     ],
     "generos": [
       "industrial"
-    ]
+    ],
+    "sobre": "Front By Front é o quinto álbum de estúdio da banda belga Front 242, lançado em 1988, e tem sido rotulado como \"Um dos melhores álbuns facilmente já feitos no industrial\". O álbum foi relançado em 1992 pela Sony Music Entertainment. A canção \"Headhunter\" se tornou um hit industrial, acompanhado por um vídeo da música de Anton Corbijn, e desde então tem sido objecto de mais de vinte remixes.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Front_by_Front",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "Select",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://selectmagazinescans.monkeon.co.uk/showpage.php?file=wp-content/uploads/2013/04/albums42.jpg",
+        "via": "https://en.wikipedia.org/wiki/Front_by_Front#Critical_reception"
+      },
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "https://www.allmusic.com/album/front-by-front-mw0000653128",
+        "via": "https://en.wikipedia.org/wiki/Front_by_Front#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "fu-manchu-eatin-dust",
@@ -129279,7 +130409,8 @@
     "links": {
       "spotify": "https://open.spotify.com/album/6lE5ickVjJ90hRAFdNCpjv",
       "deezer": "https://www.deezer.com/album/6577948",
-      "tidal": "https://tidal.com/album/30686453"
+      "tidal": "https://tidal.com/album/30686453",
+      "appleMusic": "https://music.apple.com/br/album/from-here-to-eternity-cambis-wenzel-oliver-deuerling/1455848133"
     },
     "capa": "assets/img/capas/giorgio-moroder-from-here-to-eternity.jpg",
     "musicbrainz": {
@@ -129291,7 +130422,31 @@
     ],
     "generos": [
       "disco"
-    ]
+    ],
+    "sobre": "From Here to Eternity é um álbum de estúdio de 1977 do produtor italiano Giorgio Moroder. Chegou ao 130º lugar na parada Billboard 200. A faixa-título chegou ao 16º lugar na parada de singles do Reino Unido.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/From_Here_to_Eternity_(Giorgio_Moroder_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "https://www.allmusic.com/album/from-here-to-eternity-mw0000084304",
+        "via": "https://en.wikipedia.org/wiki/From_Here_to_Eternity_(Giorgio_Moroder_album)#Critical_reception"
+      },
+      {
+        "fonte": "Pitchfork",
+        "nota": "8.6/10",
+        "estrelas": 4.5,
+        "url": "https://pitchfork.com/reviews/albums/5639-from-here-to-eternity/",
+        "via": "https://en.wikipedia.org/wiki/From_Here_to_Eternity_(Giorgio_Moroder_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "giraffage-comfort",
@@ -132082,7 +133237,30 @@
     ],
     "generos": [
       "tango"
-    ]
+    ],
+    "sobre": "O Gotan Project é um grupo musical formado em Paris, constituído pelos músicos: Philippe Cohen Solal (francês), Eduardo Makaroff (argentino) e Christoph H. Müller (suíço). O grupo juntou-se em 1999. O primeiro single a ser lançado foi Vuelvo Al Sur/El Capitalismo Foraneo em 2000, seguido do álbum La Revancha del Tango em 2001.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Gotan_Project",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "San Francisco Chronicle",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://www.sfgate.com/music/article/Reviews-of-Funki-Porcini-Kaskade-Aphex-Twin-and-2649545.php",
+        "via": "https://en.wikipedia.org/wiki/La_Revancha_del_Tango#Critical_reception"
+      },
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "https://www.allmusic.com/album/la-revancha-del-tango-mw0000594971",
+        "via": "https://en.wikipedia.org/wiki/La_Revancha_del_Tango#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "graham-coxon-the-sky-is-too-high",
@@ -134762,7 +135940,9 @@
         "duracao": "4:37"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/879583822"
+    },
     "capa": "assets/img/capas/grupo-niche-cielo-de-tambores.jpg",
     "musicbrainz": {
       "releaseGroup": "7322651d-6d7f-33a3-8bc4-a3d26015dc3b",
@@ -134773,7 +135953,24 @@
     ],
     "generos": [
       "salsa"
-    ]
+    ],
+    "sobre": "Cielo de Tambores é o décimo segundo álbum da banda colombiana de salsa Grupo Niche, lançado em 20 de dezembro de 1990. O álbum se tornou a produção de maior sucesso do grupo, impulsionado por composições muito tocadas nas rádios do país e no resto da América Latina, como Una Aventura, Cali Ají, Busca Por Dentro e Sin Sentimiento. No mesmo ano do lançamento, ficou em terceiro lugar na parada de música tropical da revista Billboard nos Estados Unidos.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Cielo_de_Tambores",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Cielo_de_Tambores#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "guapo-elixirs",
@@ -136896,7 +138093,31 @@
     ],
     "generos": [
       "hyperpop"
-    ]
+    ],
+    "sobre": "Reflections é o álbum de estúdio de estreia da cantora e artista visual inglesa Hannah Diamond. Foi lançado em 22 de novembro de 2019 pela PC Music.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Reflections_(Hannah_Diamond_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "The Line of Best Fit",
+        "nota": "9/10",
+        "estrelas": 4.5,
+        "url": "https://www.thelineofbestfit.com/reviews/albums/hannah-diamond-transcends-pop-music-on-reflections",
+        "via": "https://en.wikipedia.org/wiki/Reflections_(Hannah_Diamond_album)#Critical_reception"
+      },
+      {
+        "fonte": "The Guardian",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "https://www.theguardian.com/music/2019/nov/22/hannah-diamond-reflections-review-pc-music",
+        "via": "https://en.wikipedia.org/wiki/Reflections_(Hannah_Diamond_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "happy-family-toscco",
@@ -137668,7 +138889,13 @@
     ],
     "generos": [
       "sunshine-pop"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Feelin’ Groovy é um álbum de Harpers Bizarre, lançado em 1967 pela Warner Bros. Records, com 10 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/a651437d-485f-367b-be0b-5b64b5553e8c"
+    }
   },
   {
     "id": "harry-belafonte-calypso",
@@ -139223,7 +140450,9 @@
         "duracao": "5:27"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/la-voz/1691096142"
+    },
     "capa": "assets/img/capas/hector-lavoe-la-voz.jpg",
     "musicbrainz": {
       "releaseGroup": "35dee68f-a1ad-3090-b055-6a6033178782",
@@ -139234,7 +140463,31 @@
     ],
     "generos": [
       "salsa"
-    ]
+    ],
+    "sobre": "La Voz é o álbum solo de estreia de Héctor Lavoe. Foi lançado em 1975 pelo selo Fania Records. Teve dois grandes sucessos na América Latina e nos Estados Unidos: \"El Todopoderoso\" e \"Mi Gente\".",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/La_Voz_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "Jazzwise",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://www.jazzwise.com/reviews/hector-lavoe-la-voz#:~:text=It's%20Lavoe%20wrapped%20up%20in,and%20Afro%2DLatin%20music%20alike.",
+        "via": "https://en.wikipedia.org/wiki/La_Voz_(album)#Critical_reception"
+      },
+      {
+        "fonte": "Rate Your Music",
+        "nota": "4.05/5",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/La_Voz_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "helios-eingya",
@@ -147026,7 +148279,8 @@
       }
     ],
     "links": {
-      "deezer": "https://www.deezer.com/album/394980"
+      "deezer": "https://www.deezer.com/album/394980",
+      "appleMusic": "https://music.apple.com/br/album/acoustic-soul-special-edition/1452804239"
     },
     "capa": "assets/img/capas/indiaarie-acoustic-soul.jpg",
     "musicbrainz": {
@@ -147038,7 +148292,31 @@
     ],
     "generos": [
       "neo-soul"
-    ]
+    ],
+    "sobre": "Acoustic Soul é o álbum de estúdio de estreia da cantora americana India Arie. Foi lançado em 27 de março de 2001 pela Motown. O álbum recebeu sete indicações na 44ª edição do Grammy, entre elas Álbum do Ano e Melhor Álbum de R&B.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Acoustic_Soul",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "Entertainment Weekly",
+        "nota": "A",
+        "estrelas": 5,
+        "url": "https://www.ew.com/ew/article/0,,280582,00.html",
+        "via": "https://en.wikipedia.org/wiki/Acoustic_Soul#Critical_reception"
+      },
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "https://www.allmusic.com/album/acoustic-soul-mw0000001036",
+        "via": "https://en.wikipedia.org/wiki/Acoustic_Soul#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "indian-summer-science-1994",
@@ -153564,7 +154842,30 @@
     ],
     "generos": [
       "contemporary-r-and-b"
-    ]
+    ],
+    "sobre": "Control é o terceiro álbum de estúdio da cantora estadunidense Janet Jackson, lançado em 4 de fevereiro de 1986 através da A&M Records. Suas colaborações com os compositores e produtores musicais Jimmy Jam e Terry Lewis resultaram em um som não convencional: uma fusão de rhythm and blues, vocais de rap, funk, disco e percussão sintetizada que estabeleceu Jackson, Jam e Lewis como os principais inovadores do R&B contemporâneo. A distinta batida de swing em tercinas utilizada no disco é precursora do gênero new jack swing.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Control_(%C3%A1lbum_de_Janet_Jackson)",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://www.allmusic.com/album/control-mw0000650289",
+        "via": "https://en.wikipedia.org/wiki/Control_(Janet_Jackson_album)#Critical_reception"
+      },
+      {
+        "fonte": "The Guardian",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://www.theguardian.com/music/2019/jul/25/janet-jacksons-classic-albums-reissued-review",
+        "via": "https://en.wikipedia.org/wiki/Control_(Janet_Jackson_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "janitor-joe-big-metal-birds",
@@ -155553,7 +156854,24 @@
     ],
     "generos": [
       "outlaw-country"
-    ]
+    ],
+    "sobre": "¡Viva Terlingua! é um álbum do cantor e compositor de country Jerry Jeff Walker e da The Lost Gonzo Band. Foi gravado em agosto de 1973 no Luckenbach Dancehall, em Luckenbach, no Texas, e lançado três meses depois, em novembro de 1973, pela MCA Nashville Records. O álbum captura o som de \"gonzo country\" que Walker buscava: uma base country descontraída com toques de rock \"outlaw\", blues e dos estilos tradicionais mexicanos norteño e tejano.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Viva_Terlingua",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Viva_Terlingua#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "jerry-lee-lewis-jerry-lee-lewis",
@@ -156435,7 +157753,30 @@
     ],
     "generos": [
       "neo-soul"
-    ]
+    ],
+    "sobre": "Who Is Jill Scott?: Words and Sounds Vol. 1 é o álbum de estreia da cantora-compositora americana de R&B contemporâneo-soul Jill Scott, lançado nos Estados Unidos em 18 de Julho de 2000 pela Hidden Beach Recordings para aclamação da crítica. O álbum foi nomeado para o Melhor Álbum de R&B na edição de 2001 dos Grammy Awards, onde \"Gettin' in the Way\", \"A Long Walk\", e \"He Loves Me (Lyzel in E Flat)\" foram nomeadas para Melhor Performance Vocal Feminina de R&B em 2001, 2002 e 2003, respectivamente.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Who_Is_Jill_Scott%3F%3A_Words_and_Sounds_Vol._1",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://www.allmusic.com/album/who-is-jill-scott-words-and-sounds-vol-1-mw0000068792",
+        "via": "https://en.wikipedia.org/wiki/Who_Is_Jill_Scott%3F%3A_Words_and_Sounds_Vol._1#Critical_reception"
+      },
+      {
+        "fonte": "Entertainment Weekly",
+        "nota": "A",
+        "estrelas": 5,
+        "url": "http://www.ew.com/article/2001/02/12/who-jill-scott-words-and-sounds-vol-1",
+        "via": "https://en.wikipedia.org/wiki/Who_Is_Jill_Scott%3F%3A_Words_and_Sounds_Vol._1#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "jim-orourke-eureka",
@@ -157632,7 +158973,13 @@
     ],
     "generos": [
       "forro"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "João do Vale é um álbum de João do Vale, lançado em 1981 pela Discos CBS, com 13 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/ad9f7e84-9bd4-4921-8fd2-9084e50bb3c4"
+    }
   },
   {
     "id": "joao-gilberto-chega-de-saudade",
@@ -158298,7 +159645,19 @@
     ],
     "generos": [
       "jump-blues"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Joe Liggins And The Honeydrippers é uma coletânea de Joe Liggins que reúne gravações já lançadas do artista, publicada em 1990 pela Ace, com 25 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/6bf5e618-e6b8-44fe-bae8-7c7d8abf1012"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=8gwg22TlAGc",
+      "tipo": "faixa",
+      "titulo": "Joe Liggins and the Honeydrippers \"Lover's Lament\" written by Joe Liggins",
+      "canal": "Mark V. and Victoria Macham"
+    }
   },
   {
     "id": "joe-turner-the-boss-of-the-blues-sings-kansas-city-jazz",
@@ -160679,7 +162038,8 @@
       }
     ],
     "links": {
-      "bandcamp": "https://blacksmokerrecords.bandcamp.com/album/jazz-abstractions"
+      "bandcamp": "https://blacksmokerrecords.bandcamp.com/album/jazz-abstractions",
+      "appleMusic": "https://music.apple.com/br/album/jazz-abstractions/1094304451"
     },
     "capa": "assets/img/capas/john-lewis-jazz-abstractions.jpg",
     "musicbrainz": {
@@ -160691,7 +162051,24 @@
     ],
     "generos": [
       "third-stream"
-    ]
+    ],
+    "sobre": "Jazz Abstractions (com o subtítulo John Lewis Presents Contemporary Music: Compositions by Gunther Schuller and Jim Hall) é um álbum de third stream que combina elementos de jazz e de música clássica, gravado no fim de 1960 para o selo Atlantic.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Jazz_Abstractions",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Jazz_Abstractions#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "john-martyn-bless-the-weather",
@@ -161670,7 +163047,10 @@
         "duracao": null
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/51431972",
+      "appleMusic": "https://music.apple.com/br/album/johnny-burnette-and-the-rock-n-roll-trio/1443810302"
+    },
     "capa": "assets/img/capas/johnny-burnette-and-the-rock-n-roll-trio-johnny-burnette-and-the-rock-n-roll-trio.jpg",
     "musicbrainz": {
       "releaseGroup": "c962b63f-683d-3966-aac8-8c60d56f30c3",
@@ -161681,7 +163061,13 @@
     ],
     "generos": [
       "rockabilly"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Johnny Burnette and the Rock ’n’ Roll Trio é um álbum de Johnny Burnette and the Rock ’n’ Roll Trio, lançado em 1956 pela Coral Records, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/c962b63f-683d-3966-aac8-8c60d56f30c3"
+    }
   },
   {
     "id": "johnny-cash-at-folsom-prison",
@@ -161921,7 +163307,31 @@
     ],
     "generos": [
       "texas-blues"
-    ]
+    ],
+    "sobre": "The Progressive Blues Experiment é o álbum de estreia, não autorizado, do músico americano de blues rock Johnny Winter. Ele o gravou em agosto de 1968 no Vulcan Gas Company, um clube de música de Austin, com seu trio original, Tommy Shannon no baixo e John \"Red\" Turner na bateria. O álbum mistura composições de Winter e blues mais antigos, entre eles os clássicos \"Rollin' and Tumblin'\", \"Help Me\" e \"Forty-Four\".",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/The_Progressive_Blues_Experiment",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "The Penguin Guide to Blues Recordings",
+        "nota": "3.5/4",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/The_Progressive_Blues_Experiment#Critical_reception"
+      },
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "https://www.allmusic.com/album/the-progressive-blues-experiment-mw0000272912",
+        "via": "https://en.wikipedia.org/wiki/The_Progressive_Blues_Experiment#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "jolin-tsai-butterfly",
@@ -163731,7 +165141,9 @@
         "duracao": null
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/josh-at-midnight/160974583"
+    },
     "capa": "assets/img/capas/josh-white-josh-at-midnight.jpg",
     "musicbrainz": {
       "releaseGroup": "35a80807-ba6f-4eeb-adcb-0cdc8ae996e0",
@@ -163742,7 +165154,13 @@
     ],
     "generos": [
       "piedmont-blues"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Josh at Midnight é um álbum de Josh White, lançado em 1956 pela Elektra, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/35a80807-ba6f-4eeb-adcb-0cdc8ae996e0"
+    }
   },
   {
     "id": "joshua-fit-for-battle-to-bring-our-own-end",
@@ -167014,7 +168432,21 @@
     ],
     "generos": [
       "shibuya-kei"
-    ]
+    ],
+    "sobre": "Larme de Crocodile (クロコダイルの涙; trad. Lágrimas de Crocodilo) é o álbum de estúdio de estreia da musicista japonesa Kahimi Karie. Foi lançado em 25 de março de 1997 pela Crue-L Records.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Larme_de_Crocodile",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31",
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=pylMW-OJd7Y",
+      "tipo": "album",
+      "titulo": "Kahimi Karie ／ larme de crocodile",
+      "canal": "睦月 (Muzuki)"
+    }
   },
   {
     "id": "kaito-special-life",
@@ -167504,7 +168936,31 @@
     ],
     "generos": [
       "spiritual-jazz"
-    ]
+    ],
+    "sobre": "The Epic é o terceiro álbum de estúdio do saxofonista americano de jazz Kamasi Washington e o primeiro lançado por uma gravadora. Foi lançado em 5 de maio de 2015 pelo selo Brainfeeder.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/The_Epic_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "http://www.allmusic.com/album/the-epic-mw0002838338",
+        "via": "https://en.wikipedia.org/wiki/The_Epic_(album)#Critical_reception"
+      },
+      {
+        "fonte": "The Irish Times",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://www.irishtimes.com/culture/music/kamasi-washington-the-epic-album-review-1.2229580",
+        "via": "https://en.wikipedia.org/wiki/The_Epic_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "kamelot-the-black-halo",
@@ -172677,7 +174133,10 @@
         "duracao": null
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/7423211",
+      "appleMusic": "https://music.apple.com/br/album/the-roots-of-dub/818732583"
+    },
     "capa": "assets/img/capas/king-tubby-the-roots-of-dub.jpg",
     "musicbrainz": {
       "releaseGroup": "807ce802-0266-32f2-b978-b3ad76fdd903",
@@ -172688,7 +174147,13 @@
     ],
     "generos": [
       "dub"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "The Roots of Dub é um álbum de King Tubby, lançado em 1975 pela Grounation, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/807ce802-0266-32f2-b978-b3ad76fdd903"
+    }
   },
   {
     "id": "king-von-welcome-to-oblock",
@@ -176647,7 +178112,9 @@
         "duracao": "5:29"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/231895"
+    },
     "capa": "assets/img/capas/kurtis-blow-kurtis-blow.jpg",
     "musicbrainz": {
       "releaseGroup": "23dcff59-098c-3721-b595-1060a488b12c",
@@ -176658,7 +178125,30 @@
     ],
     "generos": [
       "old-school-hip-hop"
-    ]
+    ],
+    "sobre": "Kurtis Blow é o álbum de estreia do rapper Kurtis Blow, lançado em 1980 pela Mercury Records. Foi originalmente lançado no formato de disco, mas há versões remasterizadas no formato de CD. É um dos primeiros discos de Hip hop da história e contém um dos maiores sucessos de Blow, o single The Breaks.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Kurtis_Blow_(%C3%A1lbum)",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Kurtis_Blow_(album)#Critical_reception"
+      },
+      {
+        "fonte": "The Village Voice",
+        "nota": "B+",
+        "estrelas": 4,
+        "url": "http://www.robertchristgau.com/xg/cg/cgv4-81.php",
+        "via": "https://en.wikipedia.org/wiki/Kurtis_Blow_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "kurupt-tha-streetz-iz-a-mutha",
@@ -178354,7 +179844,24 @@
     ],
     "generos": [
       "industrial"
-    ]
+    ],
+    "sobre": "Opus Dei é o terceiro álbum de estúdio do grupo esloveno e iugoslavo de música de vanguarda Laibach, lançado em 23 de março de 1987 pela Mute Records. Traz \"Geburt einer Nation\" (\"nascimento de uma nação\"), uma versão em alemão de \"One Vision\", do Queen, e duas releituras de \"Live Is Life\", da banda austríaca de pop rock Opus. A canção do Opus virou \"Leben heißt Leben\", em alemão, e \"Opus Dei\", em inglês.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Opus_Dei_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Opus_Dei_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "laika-and-the-cosmonauts-surfs-you-right",
@@ -180343,7 +181850,31 @@
     ],
     "generos": [
       "neo-soul"
-    ]
+    ],
+    "sobre": "The Miseducation of Lauryn Hill é o álbum solo de estúdio de estreia da rapper e cantora e compositora americana Lauryn Hill. Foi lançado em 19 de agosto de 1998 pela Ruffhouse Records e pela Columbia Records. Gravado depois que a banda de Hill, os Fugees, entrou em pausa, o álbum foi quase todo composto e produzido por Hill.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/The_Miseducation_of_Lauryn_Hill",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "The Guardian",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/The_Miseducation_of_Lauryn_Hill#Critical_reception"
+      },
+      {
+        "fonte": "Entertainment Weekly",
+        "nota": "A",
+        "estrelas": 5,
+        "url": "https://ew.com/article/1998/09/04/music-review-miseducation-lauryn-hill/",
+        "via": "https://en.wikipedia.org/wiki/The_Miseducation_of_Lauryn_Hill#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "lawrence-english-for-varying-degrees-of-winter",
@@ -185115,7 +186646,9 @@
         "duracao": null
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/lightnin-hopkins/1408844102"
+    },
     "capa": "assets/img/capas/lightnin-hopkins-lightnin-hopkins.jpg",
     "musicbrainz": {
       "releaseGroup": "235109ec-a4c1-3c3e-a56b-4e30616f3676",
@@ -185126,7 +186659,31 @@
     ],
     "generos": [
       "texas-blues"
-    ]
+    ],
+    "sobre": "Lightnin' Hopkins (relançado como The Roots of Lightnin' Hopkins) é um álbum do músico de blues Lightnin' Hopkins, gravado em 1959 e lançado pelo selo Folkways. O álbum saiu mais ou menos na mesma época do livro The Country Blues e fez sucesso imediato. Deu um novo fôlego à carreira de Hopkins.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Lightnin'_Hopkins_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Lightnin'_Hopkins_(album)#Critical_reception"
+      },
+      {
+        "fonte": "The Penguin Guide to Blues Recordings",
+        "nota": "3/4",
+        "estrelas": 4,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Lightnin'_Hopkins_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "lightnin-hopkins-smokes-like-lightning",
@@ -187750,7 +189307,19 @@
     ],
     "generos": [
       "cumbia"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Solo cumbias é um álbum de Lisandro Meza, lançado em 1983 pela Ónix, com 10 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/a0b9727a-de4d-4b35-a7c3-402cd1bec209"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=Bd5EBe_18dQ",
+      "tipo": "faixa",
+      "titulo": "LEJANIA. LISANDRO MEZA.wmv",
+      "canal": "CORONAEXT"
+    }
   },
   {
     "id": "lite-phantasia",
@@ -189985,7 +191554,10 @@
         "duracao": "4:20"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/314341987",
+      "appleMusic": "https://music.apple.com/br/album/astral-traveling/1621366576"
+    },
     "capa": "assets/img/capas/lonnie-liston-smith-astral-traveling.jpg",
     "musicbrainz": {
       "releaseGroup": "defec9ab-3a00-45ab-861e-ee65501170ea",
@@ -189996,7 +191568,24 @@
     ],
     "generos": [
       "spiritual-jazz"
-    ]
+    ],
+    "sobre": "Astral Traveling é o álbum de estreia do tecladista Lonnie Liston Smith, com gravações de 1973, lançado pelo selo Flying Dutchman.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Astral_Traveling",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Astral_Traveling#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "look-mexico-this-is-animal-music",
@@ -190887,7 +192476,21 @@
     ],
     "generos": [
       "cumbia"
-    ]
+    ],
+    "sobre": "Un Fuego de Sangre Pura é um álbum do grupo folclórico colombiano de cumbia Los Gaiteros de San Jacinto, lançado em 2006 pelo selo Smithsonian Folkways. Em 9 de novembro de 2007, o grupo ganhou um Grammy Latino na categoria Música Folclórica.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Un_Fuego_de_Sangre_Pura",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31",
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=pb6p-guBOu4",
+      "tipo": "faixa",
+      "titulo": "Los Gaiteros de San Jacinto - \"Fuego de Cumbia (Cumbia Fire)\" [Official Audio]",
+      "canal": "Smithsonian Folkways"
+    }
   },
   {
     "id": "los-hermanos-ventura",
@@ -191117,19 +192720,31 @@
         "duracao": null
       }
     ],
-    "links": {},
-    "capa": null,
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/el-sonido-selv%C3%A1tico/1810282818"
+    },
+    "capa": "assets/img/capas/los-mirlos-el-sonido-selvatico.jpg",
     "musicbrainz": {
       "releaseGroup": "f95dafc0-c909-4874-b938-480fc0138101",
       "release": "c8fb6e71-aafc-4428-925b-1b7ef713d9c7"
     },
-    "conferir": "sem capa no Cover Art Archive",
     "charts": [
       "tracklore-selecao"
     ],
     "generos": [
       "cumbia"
-    ]
+    ],
+    "capaFonte": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/01/8d/70018d9b-6526-cf3d-8368-0679b683957a/199066482216.jpg/600x600bb.jpg",
+    "complementos": {
+      "capa": "appleMusic"
+    },
+    "sobre": "El Sonido Selvático es el álbum debut de la agrupación musical Los Mirlos. Fue editado originalmente en 1973 por la compañía discográfica Infopesa.",
+    "sobreFonte": {
+      "url": "https://es.wikipedia.org/wiki/El_sonido_selv%C3%A1tico_(%C3%A1lbum)",
+      "idioma": "es",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "los-wawanco-cumbias-con-los-wawanco",
@@ -191223,7 +192838,19 @@
     ],
     "generos": [
       "cumbia"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Cumbias! Con Los Wawanco é um álbum de Los Wawanco, lançado em 1963 pela Odeon, com 14 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/c00d1039-358d-4485-975d-6cf40c45eba1"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=FH9V-ydz9uM",
+      "tipo": "faixa",
+      "titulo": "Los Wawanco \"El Pescador\" [HQ]",
+      "canal": "ElCachafaz2010"
+    }
   },
   {
     "id": "loscil-plume",
@@ -192388,7 +194015,8 @@
       }
     ],
     "links": {
-      "qobuz": "https://open.qobuz.com/album/rr4liwtihwn8b"
+      "qobuz": "https://open.qobuz.com/album/rr4liwtihwn8b",
+      "appleMusic": "https://music.apple.com/br/album/the-best-of-louis-jordan/1423341134"
     },
     "capa": "assets/img/capas/louis-jordan-the-best-of-louis-jordan.jpg",
     "musicbrainz": {
@@ -192400,7 +194028,13 @@
     ],
     "generos": [
       "jump-blues"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "The Best of Louis Jordan é uma coletânea de Louis Jordan que reúne gravações já lançadas do artista, publicada em 1975 pela MCA Records, com 20 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/575acc48-5226-325d-bef8-4daaa05f256a"
+    }
   },
   {
     "id": "louis-prima-the-wildest",
@@ -195609,7 +197243,13 @@
     ],
     "generos": [
       "latin-jazz"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Kenya é um álbum de Machito, lançado em 1958 pela Roulette, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/2b5535ee-adbe-33a5-8986-74eace9dd169"
+    }
   },
   {
     "id": "macintosh-plus-floral-shoppe",
@@ -196983,7 +198623,37 @@
     ],
     "generos": [
       "gospel"
-    ]
+    ],
+    "sobre": "The World's Greatest Gospel Singer é o álbum de estreia de Mahalia Jackson pelo selo Columbia, gravado em 1954.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/The_World's_Greatest_Gospel_Singer",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/The_World's_Greatest_Gospel_Singer#Critical_reception"
+      },
+      {
+        "fonte": "The New Rolling Stone Record Guide",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/The_World's_Greatest_Gospel_Singer#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31",
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=cBfyeatCsUU",
+      "tipo": "album",
+      "titulo": "Mahalia Jackson \"The World's Greatest Gospel Singer\" (1958)",
+      "canal": "The Record Played"
+    }
   },
   {
     "id": "main-attrakionz-808s-and-dark-grapes-ii",
@@ -201119,7 +202789,13 @@
     ],
     "generos": [
       "samba"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Martinho da Vila é um álbum de Martinho da Vila, lançado em 1969 pela RCA Victor, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/44e38194-e11d-4c32-bd65-447628a5a73f"
+    }
   },
   {
     "id": "martyn-great-lengths",
@@ -201730,7 +203406,30 @@
     ],
     "generos": [
       "contemporary-r-and-b"
-    ]
+    ],
+    "sobre": "What's the 411? é o álbum de estreia da cantora americana Mary J. Blige, lançado em 28 de julho de 1992. Após assinar contrato com a Uptown Records, Blige começou a trabalhar com o produtor Puff Daddy. Junto com o álbum foram lançados seis singles, incluindo os hits You Remind Me e Real Love.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/What's_the_411%3F",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://www.allmusic.com/album/whats-the-411-mw0000081462",
+        "via": "https://en.wikipedia.org/wiki/What's_the_411%3F#Critical_reception"
+      },
+      {
+        "fonte": "Entertainment Weekly",
+        "nota": "A",
+        "estrelas": 5,
+        "url": "https://ew.com/article/1992/08/07/music-review-whats-411/",
+        "via": "https://en.wikipedia.org/wiki/What's_the_411%3F#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "mary-lou-williams-live-at-the-cookery",
@@ -202295,7 +203994,10 @@
         "duracao": "6:17"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/301969",
+      "appleMusic": "https://music.apple.com/br/album/no-protection/723371523"
+    },
     "capa": "assets/img/capas/massive-attack-v-mad-professor-no-protection.jpg",
     "musicbrainz": {
       "releaseGroup": "54bd7d44-86e1-3e3c-82e0-10febdedcbda",
@@ -202306,7 +204008,31 @@
     ],
     "generos": [
       "dub"
-    ]
+    ],
+    "sobre": "No Protection é um remix em dub, de 1995, do segundo álbum do Massive Attack, Protection, feito pelo produtor britânico de dub Mad Professor.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/No_Protection_(Massive_Attack_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "The Village Voice",
+        "nota": "A−",
+        "estrelas": 4.5,
+        "url": "https://www.robertchristgau.com/xg/cg/cgv1196-96.php",
+        "via": "https://en.wikipedia.org/wiki/No_Protection_(Massive_Attack_album)#Critical_reception"
+      },
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "https://www.allmusic.com/album/no-protection-mw0000183371",
+        "via": "https://en.wikipedia.org/wiki/No_Protection_(Massive_Attack_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "master-p-ice-cream-man",
@@ -204519,7 +206245,9 @@
         "duracao": "3:28"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/mc-marcinho-e-amigos/1625066147"
+    },
     "capa": "assets/img/capas/mc-marcinho-porque-te-amo.jpg",
     "musicbrainz": {
       "releaseGroup": "a20c5a4e-aeb2-49b6-a5bb-967d8e1f26f8",
@@ -204531,7 +206259,13 @@
     ],
     "generos": [
       "funk-carioca"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "MC Marcinho e Amigos é um álbum de MC Marcinho, lançado em 2011, com 13 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/a20c5a4e-aeb2-49b6-a5bb-967d8e1f26f8"
+    }
   },
   {
     "id": "mc5-kick-out-the-jams",
@@ -207913,7 +209647,13 @@
     ],
     "generos": [
       "manguebeat"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Mestre Ambrósio é um álbum de Mestre Ambrósio, lançado em 1996 pela Terreiro, com 17 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/4f6f5581-5394-36c3-901c-8320af0c5d77"
+    }
   },
   {
     "id": "metallica-kill-em-all",
@@ -211092,7 +212832,19 @@
     ],
     "generos": [
       "samba-jazz"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Milton Banana Trio é um álbum de Milton Banana Trio, lançado em 1965 pela Odeon, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/73c877fe-7128-346f-af2c-53d1ef57aafa"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=3V3orBkLVcs",
+      "tipo": "album",
+      "titulo": "Milton Banana Trio Balancando com Milton Banana Trio 1966 Full Album",
+      "canal": "Marco Pontes Caixote"
+    }
   },
   {
     "id": "milton-nascimento-and-lo-borges-clube-da-esquina",
@@ -215971,19 +217723,30 @@
         "duracao": "2:43"
       }
     ],
-    "links": {},
-    "capa": null,
+    "links": {
+      "deezer": "https://www.deezer.com/album/14624420"
+    },
+    "capa": "assets/img/capas/mongo-santamaria-watermelon-man.jpg",
     "musicbrainz": {
       "releaseGroup": "ff9b84e9-6586-4fd4-869d-3fba2bda3878",
       "release": "224a0cfa-6341-4ec9-a8b6-affdcdc332ac"
     },
-    "conferir": "sem capa no Cover Art Archive",
     "charts": [
       "tracklore-selecao"
     ],
     "generos": [
       "latin-jazz"
-    ]
+    ],
+    "capaFonte": "https://cdn-images.dzcdn.net/images/cover/0fc8ab0834135d85ecf8748f84b70744/500x500-000000-80-0-0.jpg",
+    "complementos": {
+      "capa": "deezer"
+    },
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Watermelon Man! é um álbum de Mongo Santamaría, lançado em 1963 pela Battle, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/ff9b84e9-6586-4fd4-869d-3fba2bda3878"
+    }
   },
   {
     "id": "monk-and-canatella-care-in-the-community",
@@ -220391,7 +222154,9 @@
         "duracao": "4:38"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/samba-esquema-noise-remasterizado/1238780683"
+    },
     "capa": "assets/img/capas/mundo-livre-s-a-samba-esquema-noise.jpg",
     "musicbrainz": {
       "releaseGroup": "bc1ec9ac-a72a-3844-be0e-216dd3a667f7",
@@ -220402,7 +222167,14 @@
     ],
     "generos": [
       "manguebeat"
-    ]
+    ],
+    "sobre": "Samba Esquema Noise é o primeiro álbum da banda brasileira Mundo Livre S/A, lançado pelo selo Banguela Records (dos Titãs) em 1994. Considerado por alguns críticos como \"a música dos anos 90\", trouxe uma mistura de samba, rock, punk, ritmos regionais entre outros. Esse álbum está na lista dos 100 melhores discos da música brasileira na 69º posição.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Samba_Esquema_Noise",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "munir-bashir-babylon-mood",
@@ -220700,7 +222472,24 @@
     ],
     "generos": [
       "neo-soul"
-    ]
+    ],
+    "sobre": "Aijuswanaseing é o álbum de estúdio de estreia do cantor americano Musiq Soulchild. Foi lançado em 14 de novembro de 2000 pela Def Soul e pelo The Island Def Jam Music Group. O álbum estreou em 32º lugar na parada Billboard 200 dos Estados Unidos em 2 de dezembro de 2000.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Aijuswanaseing",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "NME",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "https://www.nme.com/reviews/reviews-nme-3795-330803",
+        "via": "https://en.wikipedia.org/wiki/Aijuswanaseing#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "musk-ox-musk-ox",
@@ -224691,7 +226480,13 @@
     ],
     "generos": [
       "samba"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Nelson Cavaquinho é um álbum de Nelson Cavaquinho, lançado em 1973 pela Odeon, com 13 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/4f4285cb-be50-4a28-990e-d9a72d7eb0fc"
+    }
   },
   {
     "id": "neon-indian-psychic-chasms",
@@ -226915,7 +228710,10 @@
         "duracao": "3:53"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/316787",
+      "appleMusic": "https://music.apple.com/br/album/nickel-creek/1532331654"
+    },
     "capa": "assets/img/capas/nickel-creek-nickel-creek.jpg",
     "musicbrainz": {
       "releaseGroup": "259bca6c-e9b7-3c3c-b2a5-b22e672b264e",
@@ -226926,7 +228724,23 @@
     ],
     "generos": [
       "bluegrass"
-    ]
+    ],
+    "sobre": "Nickel Creek é o terceiro álbum de estúdio da banda homónima, lançado a 21 de Março de 2001.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Nickel_Creek_(%C3%A1lbum)",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Nickel_Creek_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "nico-chelsea-girl",
@@ -227267,7 +229081,10 @@
         "duracao": "2:43"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/119956",
+      "appleMusic": "https://music.apple.com/br/album/khmer/1444215349"
+    },
     "capa": "assets/img/capas/nils-petter-molv-r-khmer.jpg",
     "musicbrainz": {
       "releaseGroup": "ecb60660-25d3-3b65-9f9d-5ac472dfe606",
@@ -227278,7 +229095,24 @@
     ],
     "generos": [
       "nordic-jazz"
-    ]
+    ],
+    "sobre": "Khmer é um álbum do trompetista, compositor e produtor norueguês Nils Petter Molvær, gravado entre 1996 e 1997 e lançado pela ECM em 1998.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Khmer_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "http://www.allmusic.com/album/khmer-mw0000040809",
+        "via": "https://en.wikipedia.org/wiki/Khmer_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "nina-simone-nina-simone-sings-the-blues",
@@ -227894,7 +229728,24 @@
     ],
     "generos": [
       "industrial"
-    ]
+    ],
+    "sobre": "That Total Age é o álbum de estúdio de estreia do grupo musical britânico Nitzer Ebb. Depois do lançamento, rendeu o single de sucesso \"Join in the Chant\", que chegou ao 9º lugar na parada dance dos Estados Unidos em 1987. A canção \"Warsaw Ghetto\", lançada originalmente como single avulso, entrou como faixa extra nas edições em vinil e cassete da Geffen Records nos Estados Unidos e no Canadá.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/That_Total_Age",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/That_Total_Age#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "no-age-nouns",
@@ -232013,7 +233864,19 @@
     ],
     "generos": [
       "samba-jazz"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Octeto de César Camargo Mariano é um álbum de Octeto de César Camargo Mariano, lançado em 1966, com 11 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/beae849a-bbcf-4b36-9dd4-039a1752609a"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=NZlf7zPbhus",
+      "tipo": "faixa",
+      "titulo": "Octeto de Cesar Camargo Mariano - Samblues (1967)",
+      "canal": "Marcelo Pinheiro"
+    }
   },
   {
     "id": "odetta-odetta-sings-ballads-and-blues",
@@ -232933,7 +234796,9 @@
         "duracao": "3:00"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/chewy-chewy/406014338"
+    },
     "capa": "assets/img/capas/ohio-express-chewy-chewy.jpg",
     "musicbrainz": {
       "releaseGroup": "521967c7-a239-31cf-9ead-65fddcbe832b",
@@ -232944,7 +234809,13 @@
     ],
     "generos": [
       "bubblegum-pop"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Chewy, Chewy é um álbum de Ohio Express, lançado em 1968 pela Buddah Records, com 11 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/521967c7-a239-31cf-9ead-65fddcbe832b"
+    }
   },
   {
     "id": "ohio-players-honey",
@@ -233538,7 +235409,30 @@
     ],
     "generos": [
       "bluegrass"
-    ]
+    ],
+    "sobre": "Old & In the Way é o primeiro álbum da banda de bluegrass Old & In the Way. Foi gravado em 8 de outubro de 1973 no Boarding House, em San Francisco, por Owsley Stanley e Vickie Babcock, com oito microfones (quatro por canal) mixados ao vivo num gravador de fita estéreo Nagra. A capa em caricatura foi ilustrada por Greg Irons.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Old_%26_In_the_Way_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "https://www.allmusic.com/album/old-in-the-way-mw0000191284",
+        "via": "https://en.wikipedia.org/wiki/Old_%26_In_the_Way_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31",
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=KyhG1av__x8",
+      "tipo": "album",
+      "titulo": "WB’S HOLIDAZE HAPPENINGS: OLD & IN THE WAY",
+      "canal": "WeirsBeard"
+    }
   },
   {
     "id": "om-pilgrimage",
@@ -236863,7 +238757,19 @@
     ],
     "generos": [
       "tango"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Recuerdo 1944-1945 é uma coletânea de Osvaldo Pugliese que reúne gravações já lançadas do artista, publicada em 1995 pela El Bandoneón, com 20 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/7468337d-c9a4-3aca-94e3-a9ce61326dac"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=Grr79oaLHGw",
+      "tipo": "faixa",
+      "titulo": "\"Recuerdo\" - Osvaldo Pugliese",
+      "canal": "Nicolás Dunkler"
+    }
   },
   {
     "id": "otis-redding-otis-blue",
@@ -237291,7 +239197,9 @@
         "duracao": "5:39"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/15780794"
+    },
     "capa": "assets/img/capas/otto-samba-pra-burro.jpg",
     "musicbrainz": {
       "releaseGroup": "685d29e8-7e38-3e3f-b742-32e21d9c459b",
@@ -237302,7 +239210,13 @@
     ],
     "generos": [
       "manguebeat"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Samba pra burro é um álbum de Otto, lançado em 1998 pela Trama, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/685d29e8-7e38-3e3f-b742-32e21d9c459b"
+    }
   },
   {
     "id": "outkast-atliens",
@@ -241961,7 +243875,13 @@
     ],
     "generos": [
       "samba"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Foi um rio que passou em minha vida é um álbum de Paulinho da Viola, lançado em 1970 pela EMI, com 11 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/8b1738a0-e9aa-4be9-bb20-678f7a30bb3e"
+    }
   },
   {
     "id": "paulo-bagunca-e-a-tropa-maldita-paulo-bagunca-e-a-tropa-maldita",
@@ -246428,7 +248348,31 @@
     ],
     "generos": [
       "spiritual-jazz"
-    ]
+    ],
+    "sobre": "Tauhid é um álbum de jazz do saxofonista Pharoah Sanders. Foi o segundo álbum lançado em seu nome e o primeiro pelo selo Impulse!. Foi gravado em 15 de novembro de 1966 no Van Gelder Studio, em Englewood Cliffs, Nova Jersey, quatro dias depois do concerto registrado no álbum Offering: Live at Temple University, de John Coltrane, e lançado em 1967, depois da morte de Coltrane, com quem Sanders tocava desde 1965.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Tauhid_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "Pitchfork",
+        "nota": "8.2/10",
+        "estrelas": 4.5,
+        "url": "https://pitchfork.com/reviews/albums/pharoah-sanders-tauhidjewels-of-thoughtdeaf-dumb-blind-summun-bukmun-umyun/",
+        "via": "https://en.wikipedia.org/wiki/Tauhid_(album)#Critical_reception"
+      },
+      {
+        "fonte": "Uncut",
+        "nota": "8/10",
+        "estrelas": 4,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Tauhid_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "phi-life-cypher-millennium-metaphors",
@@ -251136,7 +253080,8 @@
     ],
     "links": {
       "spotify": "https://open.spotify.com/album/26ztFK3E69j5THJQdyxC5w",
-      "appleMusic": "https://itunes.apple.com/us/album/id1465993735"
+      "appleMusic": "https://itunes.apple.com/us/album/id1465993735",
+      "deezer": "https://www.deezer.com/album/98796092"
     },
     "capa": "assets/img/capas/polo-g-die-a-legend.jpg",
     "musicbrainz": {
@@ -251148,7 +253093,31 @@
     ],
     "generos": [
       "drill"
-    ]
+    ],
+    "sobre": "Die a Legend é o álbum de estúdio de estreia do rapper americano Polo G. Foi lançado em 7 de junho de 2019 pela Columbia Records. Traz o single \"Pop Out\", com Lil Tjay, que entrou no top 20 dos Estados Unidos, e a continuação da faixa, \"Pop Out Again\", com Lil Baby e Gunna. As canções \"Finer Things\", \"Battle Cry\" e \"Deep Wounds\" também foram lançadas antes do álbum.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Die_a_Legend",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "Pitchfork",
+        "nota": "8.3/10",
+        "estrelas": 4.5,
+        "url": "https://pitchfork.com/reviews/albums/polo-g-die-a-legend/",
+        "via": "https://en.wikipedia.org/wiki/Die_a_Legend#Critical_reception"
+      },
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "https://www.allmusic.com/album/die-a-legend-mw0003291575",
+        "via": "https://en.wikipedia.org/wiki/Die_a_Legend#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "polvo-todays-active-lifestyles",
@@ -251821,7 +253790,31 @@
     ],
     "generos": [
       "drill"
-    ]
+    ],
+    "sobre": "Shoot for the Stars, Aim for the Moon é o álbum de estúdio de estreia do rapper americano Pop Smoke. Foi lançado postumamente em 3 de julho de 2020 pela Victor Victor Worldwide e pela Republic Records, e uma edição deluxe com quinze faixas a mais, incluindo remixes de três canções do original, saiu em 20 de julho daquele ano, data em que Pop Smoke faria 21 anos. É um disco de drill, trap e R&B.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Shoot_for_the_Stars%2C_Aim_for_the_Moon",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "HipHopDX",
+        "nota": "4.1/5",
+        "estrelas": 4.5,
+        "url": "https://hiphopdx.com/reviews/id.3704/title.review-pop-smokes-no-1-album-proves-he-was-a-star-outside-of-50-cent-quavos-help",
+        "via": "https://en.wikipedia.org/wiki/Shoot_for_the_Stars%2C_Aim_for_the_Moon#Critical_reception"
+      },
+      {
+        "fonte": "NME",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "https://www.nme.com/reviews/album/pop-smoke-shoot-for-the-stars-aim-for-the-moon-album-review-2701075",
+        "via": "https://en.wikipedia.org/wiki/Shoot_for_the_Stars%2C_Aim_for_the_Moon#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "popol-vuh-hosianna-mantra",
@@ -253202,7 +255195,9 @@
         "duracao": null
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/primo-trio/1703595753"
+    },
     "capa": "assets/img/capas/primo-trio-primo-trio.jpg",
     "musicbrainz": {
       "releaseGroup": "4016fb41-9290-4ad1-b0d0-34e5e3a040ed",
@@ -253213,7 +255208,13 @@
     ],
     "generos": [
       "samba-jazz"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Primo Trio é um álbum de Primo Trio, lançado em 1965 pela Musidisc, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/4016fb41-9290-4ad1-b0d0-34e5e3a040ed"
+    }
   },
   {
     "id": "primus-sailing-the-seas-of-cheese",
@@ -255791,7 +257792,19 @@
     ],
     "generos": [
       "forro"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Quinteto Violado é um álbum de Quinteto Violado, lançado em 1972 pela Philips, com 11 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/2821d787-a3e2-45d8-8565-c80dc48477ca"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=jQdx1nnkhQE",
+      "tipo": "album",
+      "titulo": "Quinteto Violado - Tempo - 50 Anos Do Quinteto Violado (Álbum Completo)(Oficial)",
+      "canal": "Atração Divulga"
+    }
   },
   {
     "id": "quorthon-purity-of-essence",
@@ -260597,7 +262610,9 @@
       }
     ],
     "links": {
-      "bandcamp": "https://raybarretto.bandcamp.com/album/acid-remastered-2024"
+      "bandcamp": "https://raybarretto.bandcamp.com/album/acid-remastered-2024",
+      "deezer": "https://www.deezer.com/album/545630362",
+      "appleMusic": "https://music.apple.com/br/album/acid-remastered-2024/1727652920"
     },
     "capa": "assets/img/capas/ray-barretto-acid.jpg",
     "musicbrainz": {
@@ -260609,7 +262624,13 @@
     ],
     "generos": [
       "latin-jazz"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Acid é um álbum de Ray Barretto, lançado em 1968 pela Fania, com 8 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/82210a1f-badf-3477-a6b1-bc8efcddd610"
+    }
   },
   {
     "id": "ray-barretto-indestructible",
@@ -260661,7 +262682,9 @@
         "duracao": "4:12"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/761267261"
+    },
     "capa": "assets/img/capas/ray-barretto-indestructible.jpg",
     "musicbrainz": {
       "releaseGroup": "fd0fefd5-f87c-3c8a-8348-f4fa6cebe5be",
@@ -260672,7 +262695,13 @@
     ],
     "generos": [
       "salsa"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Indestructible é um álbum de Ray Barretto, lançado em 1973 pela Fania, com 8 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/fd0fefd5-f87c-3c8a-8348-f4fa6cebe5be"
+    }
   },
   {
     "id": "ray-charles-modern-sounds-in-country-and-western-music",
@@ -262767,7 +264796,10 @@
         "duracao": "9:29"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/383995",
+      "appleMusic": "https://music.apple.com/br/album/harlem-street-singer-remastered/1444024930"
+    },
     "capa": "assets/img/capas/reverend-gary-davis-harlem-street-singer.jpg",
     "musicbrainz": {
       "releaseGroup": "5b268e9a-7f30-4593-8625-a907c7cbf73a",
@@ -262778,7 +264810,31 @@
     ],
     "generos": [
       "piedmont-blues"
-    ]
+    ],
+    "sobre": "Harlem Street Singer é um álbum de estúdio do cantor e guitarrista americano de gospel blues Blind Gary Davis, gravado em 1960 e lançado pelo selo Bluesville em dezembro daquele ano. Traz talvez sua canção mais conhecida, \"Death Don't Have No Mercy\".",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Harlem_Street_Singer",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "The Penguin Guide to Blues Recordings",
+        "nota": "4/4",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Harlem_Street_Singer#Critical_reception"
+      },
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Harlem_Street_Singer#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "rhyme-asylum-state-of-lunacy",
@@ -264059,7 +266115,9 @@
         "duracao": "3:49"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/rio-65-trio/1442416952"
+    },
     "capa": "assets/img/capas/rio-65-trio-rio-65-trio.jpg",
     "musicbrainz": {
       "releaseGroup": "d20ce3fc-ebe7-3ce0-bdff-616654714843",
@@ -264070,7 +266128,13 @@
     ],
     "generos": [
       "samba-jazz"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Rio 65 trio é uma coletânea de Rio 65 Trio que reúne gravações já lançadas do artista, publicada em 1965 pela Philips, com 11 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/d20ce3fc-ebe7-3ce0-bdff-616654714843"
+    }
   },
   {
     "id": "rita-lee-and-tutti-frutti-fruto-proibido",
@@ -266407,7 +268471,8 @@
       }
     ],
     "links": {
-      "tidal": "https://tidal.com/album/93382757"
+      "tidal": "https://tidal.com/album/93382757",
+      "appleMusic": "https://music.apple.com/br/album/roger-nichols-the-small-circle-of-friends/1424516359"
     },
     "capa": "assets/img/capas/roger-nichols-and-the-small-circle-of-friends-roger-nichols-and-the-small-circle-of-friends.jpg",
     "musicbrainz": {
@@ -266419,7 +268484,13 @@
     ],
     "generos": [
       "sunshine-pop"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Roger Nichols & The Small Circle of Friends é um álbum de Roger Nichols & The Small Circle of Friends, lançado em 1968 pela A&M Records, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/63abfe24-aadd-380b-8407-506e23243a04"
+    }
   },
   {
     "id": "rogerio-duprat-a-banda-tropicalista-do-duprat",
@@ -271134,7 +273205,21 @@
     ],
     "generos": [
       "dub"
-    ]
+    ],
+    "sobre": "Inside the Dub Plates é o quarto álbum de estúdio do grupo neozelandês de dub Salmonella Dub, lançado em 2001. O Salmonella Dub chamou seu antigo engenheiro de som, David Wernham (hoje com o Shihad), para gravar toda a instrumentação ao vivo do álbum, e Paddy Free para coproduzir. O AllMusic comentou o disco, chamando-o de \"o trabalho mais bem-sucedido deles até agora\" e o \"primeiro álbum número um\" do grupo.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Inside_the_Dub_Plates",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31",
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=I3wYhiKM8bI",
+      "tipo": "faixa",
+      "titulo": "Salmonella Dub Push on Thru [Official HD Video]",
+      "canal": "Salmonella Dub"
+    }
   },
   {
     "id": "saltillo-ganglion",
@@ -271827,19 +273912,41 @@
         "duracao": null
       }
     ],
-    "links": {},
-    "capa": null,
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/sambalan%C3%A7o-trio/1612710407"
+    },
+    "capa": "assets/img/capas/sambalanco-trio-sambalanco-trio.jpg",
     "musicbrainz": {
       "releaseGroup": "14885287-8c22-467d-a398-202ada6d80f1",
       "release": "184e0906-045c-488f-b3c2-c2da12070a40"
     },
-    "conferir": "sem capa no Cover Art Archive",
     "charts": [
       "samba-jazz"
     ],
     "generos": [
       "samba-jazz"
-    ]
+    ],
+    "capaFonte": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5e/6b/01/5e6b01ad-2249-87e4-99c0-0e91db881e21/196626419538.jpg/600x600bb.jpg",
+    "complementos": {
+      "capa": "appleMusic"
+    },
+    "sobre": "Sambalanço Trio é o álbum de estreia do grupo brasileiro de samba-jazz Sambalanço Trio, lançado em 1964. O álbum foi reeditado no mesmo ano como Samblues.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Sambalan%C3%A7o_Trio_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Sambalan%C3%A7o_Trio_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "sambrasa-trio-em-som-maior",
@@ -271906,7 +274013,9 @@
         "duracao": "1:56"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/114452412"
+    },
     "capa": "assets/img/capas/sambrasa-trio-em-som-maior.jpg",
     "musicbrainz": {
       "releaseGroup": "28bd25f8-9adf-44e0-8eec-ce2c4feeb136",
@@ -271917,7 +274026,15 @@
     ],
     "generos": [
       "samba-jazz"
-    ]
+    ],
+    "sobre": "Em Som Maior é o único álbum gravado pelo Sambrasa Trio, grupo brasileiro formado por Hermeto Pascoal, Humberto Clayber e Airto Moreira. Foi lançado em LP em 1965 e apresenta uma fusão de vários ritmos, entre eles o samba e o jazz. Em 2006, depois de um longo período esquecido, o álbum foi reeditado em CD como um dos títulos da série Som Livre Masters, organizada por Charles Gavin.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Em_Som_Maior",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "samson-head-on",
@@ -274106,7 +276223,37 @@
     ],
     "generos": [
       "dub"
-    ]
+    ],
+    "sobre": "Scientist Rids the World of the Evil Curse of the Vampires é um álbum do músico de dub Scientist. Foi lançado originalmente em 1981. Uma versão remasterizada digitalmente foi lançada pela Greensleeves Records como o 25º título da série Reggae Classics, em 2001.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Scientist_Rids_the_World_of_the_Evil_Curse_of_the_Vampires",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Scientist_Rids_the_World_of_the_Evil_Curse_of_the_Vampires#Critical_reception"
+      },
+      {
+        "fonte": "Tom Hull – on the Web",
+        "nota": "A−",
+        "estrelas": 4.5,
+        "url": "http://tomhull.com/ocston/blog/archives/2931-Music-Week.html",
+        "via": "https://en.wikipedia.org/wiki/Scientist_Rids_the_World_of_the_Evil_Curse_of_the_Vampires#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31",
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=lqHoAEJBuss",
+      "tipo": "faixa",
+      "titulo": "Scientist - Your Teeth In My Neck [1080p]",
+      "canal": "New Zug"
+    }
   },
   {
     "id": "scorn-vae-solis",
@@ -275461,7 +277608,30 @@
     ],
     "generos": [
       "dancehall"
-    ]
+    ],
+    "sobre": "Dutty Rock é o segundo álbum de estúdio do cantor Sean Paul, lançado a 12 de novembro de 2002 Em 2004, o álbum venceu um Grammy Award na categoria \"Best Reggae Album\" (Melhor Álbum de Reggae).",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Dutty_Rock",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "RapReviews",
+        "nota": "9/10",
+        "estrelas": 4.5,
+        "url": "http://www.rapreviews.com/2007/12/sean-paul-dutty-rock/",
+        "via": "https://en.wikipedia.org/wiki/Dutty_Rock#Critical_reception"
+      },
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "https://www.allmusic.com/album/dutty-rock-mw0000228608",
+        "via": "https://en.wikipedia.org/wiki/Dutty_Rock#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "seaside-lovers-memories-in-beach-house",
@@ -276853,7 +279023,8 @@
       }
     ],
     "links": {
-      "qobuz": "https://www.qobuz.com/gb-en/album/voce-ainda-nao-ouviu-nada-sergio-mendes-bossa-rio/3614978615165"
+      "qobuz": "https://www.qobuz.com/gb-en/album/voce-ainda-nao-ouviu-nada-sergio-mendes-bossa-rio/3614978615165",
+      "appleMusic": "https://music.apple.com/br/album/voc%C3%AA-ainda-n%C3%A3o-ouviu-nada/1737862192"
     },
     "capa": "assets/img/capas/sergio-mendes-and-bossa-rio-voce-ainda-nao-ouviu-nada.jpg",
     "musicbrainz": {
@@ -276865,7 +279036,13 @@
     ],
     "generos": [
       "samba-jazz"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Você ainda não ouviu nada! é um álbum de Sérgio Mendes & Bossa Rio, lançado em 1964 pela Philips, com 10 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/5709bc3a-9aec-3b57-80b0-d59631c1ebca"
+    }
   },
   {
     "id": "sergio-reis-sergio-reis",
@@ -277790,7 +279967,8 @@
       }
     ],
     "links": {
-      "bandcamp": "https://shabakaandtheancestors.bandcamp.com/album/wisdom-of-elders"
+      "bandcamp": "https://shabakaandtheancestors.bandcamp.com/album/wisdom-of-elders",
+      "appleMusic": "https://music.apple.com/br/album/wisdom-of-elders/1561230990"
     },
     "capa": "assets/img/capas/shabaka-and-the-ancestors-wisdom-of-elders.jpg",
     "musicbrainz": {
@@ -277802,7 +279980,14 @@
     ],
     "generos": [
       "spiritual-jazz"
-    ]
+    ],
+    "sobre": "Wisdom of Elders ist ein Jazzalbum von Shabaka and the Ancestors, einer von Shabaka Hutchings initiierten Band mit südafrikanischen Musikern. Die 2015 im Sumo Sounds Studio, Johannesburg, entstandenen Aufnahmen erschienen am 16. September 2016 auf Brownswood Recordings bzw. auf Japanese Beat Records.",
+    "sobreFonte": {
+      "url": "https://de.wikipedia.org/wiki/Wisdom_of_Elders",
+      "idioma": "de",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "shabazz-palaces-black-up",
@@ -278021,7 +280206,21 @@
     ],
     "generos": [
       "dancehall"
-    ]
+    ],
+    "sobre": "As Raw As Ever é um álbum de estúdio de Shabba Ranks, o primeiro dele bem recebido pela crítica e pelo público. Em 1992, o álbum ganhou o Grammy de Melhor Álbum de Reggae.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/As_Raw_as_Ever",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31",
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=IwtAGWWC9y4",
+      "tipo": "faixa",
+      "titulo": "Housecall (feat. Maxi Priest)",
+      "canal": "Shabba Ranks"
+    }
   },
   {
     "id": "shahmen-enter-the-circle",
@@ -278464,7 +280663,13 @@
     ],
     "generos": [
       "darkwave"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Belirdi Gece é um álbum de She Past Away, lançado em 2012 pela Remoov, com 10 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/42bee2d7-5620-4f56-9198-ac23ef36cae5"
+    }
   },
   {
     "id": "she-together",
@@ -283197,7 +285402,9 @@
         "duracao": "3:28"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/724351591"
+    },
     "capa": "assets/img/capas/sister-nancy-one-two.jpg",
     "musicbrainz": {
       "releaseGroup": "ea2d6eee-d6a2-3297-8e68-506d91f0a56e",
@@ -283208,7 +285415,15 @@
     ],
     "generos": [
       "dancehall"
-    ]
+    ],
+    "sobre": "One, Two é um álbum de 1982 de Sister Nancy. Lançado originalmente em vinil, foi reeditado em CD em 1992.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/One%2C_Two",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "sivuca-sivuca",
@@ -283270,7 +285485,9 @@
         "duracao": "3:18"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/sivuca/1555741598"
+    },
     "capa": "assets/img/capas/sivuca-sivuca.jpg",
     "musicbrainz": {
       "releaseGroup": "c9f50bf3-4dbb-3874-9497-d4034726bbc4",
@@ -283281,7 +285498,13 @@
     ],
     "generos": [
       "forro"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Sivuca é um álbum de Sivuca, lançado em 1973 pela Vanguard, com 10 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/c9f50bf3-4dbb-3874-9497-d4034726bbc4"
+    }
   },
   {
     "id": "six-organs-of-admittance-dark-noontide",
@@ -291553,7 +293776,30 @@
     ],
     "generos": [
       "teen-pop"
-    ]
+    ],
+    "sobre": "Spice é o álbum de estreia do girl group britânico Spice Girls. Seu lançamento ocorreu em 4 de novembro de 1996, através da Virgin Records. Depois de anunciarem um concurso para escolher meninas para formar um grupo feminino, os empresários Chris e Bob Herbert selecionaram Victoria Adams, Melanie Brown, Melanie Chisholm, Geri Halliwell e Michelle Stephenson, para o então intitulado Touch.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Spice_(%C3%A1lbum)",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "Music Week",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Spice_(album)#Critical_reception"
+      },
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "https://www.allmusic.com/album/spice-mw0000089458",
+        "via": "https://en.wikipedia.org/wiki/Spice_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "spineshank-the-height-of-callousness",
@@ -294028,7 +296274,31 @@
     ],
     "generos": [
       "third-stream"
-    ]
+    ],
+    "sobre": "Focus é um álbum de jazz gravado em 1961, com Stan Getz no saxofone tenor acompanhado de orquestra de cordas, piano, baixo e bateria. O álbum é uma suíte em sete partes, encomendada originalmente por Getz ao compositor e arranjador Eddie Sauter. Considerado por muitos um ponto alto na carreira dos dois, Focus foi descrito mais tarde por Getz como seu favorito entre os próprios discos.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Focus_(Stan_Getz_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "The Rolling Stone Jazz Record Guide",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Focus_(Stan_Getz_album)#Critical_reception"
+      },
+      {
+        "fonte": "DownBeat",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Focus_(Stan_Getz_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "stan-getz-sweet-rain",
@@ -294175,7 +296445,14 @@
     ],
     "generos": [
       "third-stream"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "City of Glass é um álbum de Stan Kenton conducts Bob Graettinger, lançado em 1952 pela Capitol Records, com 4 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/24e550c2-2eb5-419f-9953-be9089c0dbab"
+    },
+    "naoOficial": null
   },
   {
     "id": "starkey-ephemeral-exhibits",
@@ -296414,7 +298691,31 @@
     ],
     "generos": [
       "rockabilly"
-    ]
+    ],
+    "sobre": "Stray Cats é o primeiro álbum de estúdio da banda americana de rockabilly Stray Cats, lançado primeiro no Reino Unido pela Arista Records em fevereiro de 1981. Foi produzido pela banda e por Dave Edmunds. O álbum fez sucesso na Grã-Bretanha, chegando ao 6º lugar na parada de álbuns do Reino Unido, e rendeu os sucessos do top 40 de singles britânico \"Runaway Boys\" (9º), \"Rock This Town\" (9º) e \"Stray Cat Strut\" (11º).",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Stray_Cats_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "Record Mirror",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Stray_Cats_(album)#Critical_reception"
+      },
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "http://www.allmusic.com/album/stray-cats-mw0000230858",
+        "via": "https://en.wikipedia.org/wiki/Stray_Cats_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "streetlight-manifesto-somewhere-in-the-between",
@@ -298533,7 +300834,15 @@
     ],
     "generos": [
       "phonk"
-    ]
+    ],
+    "sobre": "I Want to Die in New Orleans é o álbum de estúdio de estreia da dupla americana de hip hop Suicideboys, lançado em 7 de setembro de 2018 pela Caroline Distribution e pelo selo da dupla, G*59 Records. Os gêneros do álbum são trap e hardcore hip hop, com elementos de Memphis rap e cloud rap. O álbum narra histórias semiautobiográficas dos encontros da dupla com a depressão, o vício em drogas e a ideação suicida.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/I_Want_to_Die_in_New_Orleans",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "suicideyear-japan",
@@ -303993,7 +306302,31 @@
     ],
     "generos": [
       "shibuya-kei"
-    ]
+    ],
+    "sobre": "Roomic Cube (com o subtítulo ...A Tiny Room Exhibition) é o segundo álbum de estúdio da musicista japonesa Takako Minekawa. Foi lançado em 25 de maio de 1996 pela Polystar. O álbum saiu nos Estados Unidos em 18 de fevereiro de 1997 pela March Records.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Roomic_Cube",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "https://www.allmusic.com/album/roomic-cube-mw0000029177",
+        "via": "https://en.wikipedia.org/wiki/Roomic_Cube#Critical_reception"
+      },
+      {
+        "fonte": "Pitchfork",
+        "nota": "7.6/10",
+        "estrelas": 4,
+        "url": "http://www.pitchforkmedia.com/record-reviews/m/minekawa_takako/roomic-cube.shtml",
+        "via": "https://en.wikipedia.org/wiki/Roomic_Cube#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "takeshi-terauchi-and-the-bunnys-this-is-terauchi-bushi",
@@ -305027,7 +307360,19 @@
     ],
     "generos": [
       "samba-jazz"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Tamba Trio é um álbum de Tamba Trio, lançado em 1962 pela Philips, com 14 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/19f2a3b9-51d4-317d-9466-069476fa84a3"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=JNrEzIsj7gA",
+      "tipo": "album",
+      "titulo": "João Mello Participacao Especial De Tamba Trio ‎(1963 Full Album) A Bossa Do Balanço",
+      "canal": "Marine BADELON"
+    }
   },
   {
     "id": "tame-impala-lonerism",
@@ -305788,7 +308133,13 @@
     ],
     "generos": [
       "funk-carioca"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Boladona é um álbum de Tati Quebra Barraco, lançado em 2004 pela Link Records, com 18 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/e33860bf-2b3f-37c5-96dc-5af6277b44f2"
+    }
   },
   {
     "id": "tatsuro-yamashita-big-wave",
@@ -308171,7 +310522,10 @@
         "duracao": "5:12"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/326564677",
+      "appleMusic": "https://music.apple.com/br/album/ssssh/1629187445"
+    },
     "capa": "assets/img/capas/ten-years-after-ssssh.jpg",
     "musicbrainz": {
       "releaseGroup": "7e6ef70c-5380-30cd-91b2-7cc5c91939fa",
@@ -308182,7 +310536,31 @@
     ],
     "generos": [
       "british-blues"
-    ]
+    ],
+    "sobre": "Ssssh é o terceiro álbum de estúdio da banda britânica de blues rock Ten Years After, lançado em 1969. O álbum chegou ao 20º lugar na Billboard 200 e ao 4º nas paradas do Reino Unido.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Ssssh",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "https://www.allmusic.com/album/ssssh-mw0000199169",
+        "via": "https://en.wikipedia.org/wiki/Ssssh#Critical_reception"
+      },
+      {
+        "fonte": "The Village Voice",
+        "nota": "B",
+        "estrelas": 3.5,
+        "url": "http://www.robertchristgau.com/xg/cg/cg5.php",
+        "via": "https://en.wikipedia.org/wiki/Ssssh#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "tenhi-maaaet",
@@ -308475,7 +310853,9 @@
         "duracao": "23:54"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/odyssey/1443077130"
+    },
     "capa": "assets/img/capas/terje-rypdal-odyssey.jpg",
     "musicbrainz": {
       "releaseGroup": "03a6f3ad-5c1a-31b3-9ce6-49ac7135a111",
@@ -308486,7 +310866,24 @@
     ],
     "generos": [
       "nordic-jazz"
-    ]
+    ],
+    "sobre": "Odyssey é o quinto álbum do guitarrista norueguês de jazz Terje Rypdal, gravado em agosto de 1975 e lançado pela ECM no mesmo ano. O quinteto conta com o trombonista Torbjørn Sunde e a seção rítmica de Brynjulf Blix, Sveinung Hovensjø e Svein Christiansen.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Odyssey_(Terje_Rypdal_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "http://www.allmusic.com/album/odyssey-r146796",
+        "via": "https://en.wikipedia.org/wiki/Odyssey_(Terje_Rypdal_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "terrorizer-world-downfall",
@@ -310710,7 +313107,8 @@
     "links": {
       "spotify": "https://open.spotify.com/album/3Yx7rFz5gPsuWOoNncW0UP",
       "appleMusic": "https://music.apple.com/ca/album/everythings-archie/1412838346",
-      "qobuz": "https://open.qobuz.com/album/0894231360527"
+      "qobuz": "https://open.qobuz.com/album/0894231360527",
+      "deezer": "https://www.deezer.com/album/68430801"
     },
     "capa": "assets/img/capas/the-archies-everythings-archie.jpg",
     "musicbrainz": {
@@ -310722,7 +313120,14 @@
     ],
     "generos": [
       "bubblegum-pop"
-    ]
+    ],
+    "sobre": "Everything's Archie é o segundo álbum de estúdio lançado pelo The Archies, uma banda pop fictícia do universo de Archie Comics. O single \"Sugar, Sugar\" alcançou o número um na tabela da Billboard Hot 100 vendendo mais de seis milhões de cópias e foi certificado com um disco de ouro. O single foi classificado como a música número um do ano em 1969, segundo a Billboard.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Everything's_Archie_(%C3%A1lbum)",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "the-arrogant-sons-of-bitches-three-cheers-for-disappointment",
@@ -311017,7 +313422,15 @@
     ],
     "generos": [
       "sunshine-pop"
-    ]
+    ],
+    "sobre": "Insight Out é o terceiro álbum da banda americana de pop The Association, lançado em 8 de junho de 1967 pela Warner Bros. Records. Foi o primeiro álbum da banda pela Warner Brothers e se tornou um dos LPs mais vendidos do ano nos Estados Unidos, chegando ao 8º lugar na parada Top LPs da Billboard e recebendo disco de ouro da Recording Industry Association of America.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Insight_Out",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "the-avalanches-since-i-left-you",
@@ -312740,7 +315153,10 @@
         "duracao": "2:58"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/517013652",
+      "appleMusic": "https://music.apple.com/br/album/spirit-of-the-century/1653693677"
+    },
     "capa": "assets/img/capas/the-blind-boys-of-alabama-spirit-of-the-century.jpg",
     "musicbrainz": {
       "releaseGroup": "86136e7b-a562-3755-bc61-d719ef5cf67c",
@@ -312751,7 +315167,13 @@
     ],
     "generos": [
       "gospel"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Spirit of the Century é um álbum de The Blind Boys of Alabama, lançado em 2001 pela Real World, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/86136e7b-a562-3755-bc61-d719ef5cf67c"
+    }
   },
   {
     "id": "the-body-i-shall-die-here",
@@ -317056,7 +319478,8 @@
     "links": {
       "spotify": "https://open.spotify.com/album/523u4foCjynMuGfgZAHKZK",
       "deezer": "https://www.deezer.com/album/408915",
-      "tidal": "https://tidal.com/album/45374803"
+      "tidal": "https://tidal.com/album/45374803",
+      "appleMusic": "https://music.apple.com/br/album/country-songs-old-and-new/86369766"
     },
     "capa": "assets/img/capas/the-country-gentlemen-country-songs-old-and-new.jpg",
     "musicbrainz": {
@@ -317068,7 +319491,24 @@
     ],
     "generos": [
       "bluegrass"
-    ]
+    ],
+    "sobre": "Country Songs, Old and New é o álbum de estúdio de estreia da banda americana de bluegrass progressivo The Country Gentlemen. Gravado no início de 1960 com o produtor Mike Seeger, foi lançado no mesmo ano pela Folkways Records, creditado a \"Charley Waller, John Duffey and the Country Gentlemen\".",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Country_Songs%2C_Old_and_New",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://www.allmusic.com/album/country-songs-old-new-mw0000204144",
+        "via": "https://en.wikipedia.org/wiki/Country_Songs%2C_Old_and_New#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "the-cramps-gravest-hits",
@@ -320070,7 +322510,19 @@
     ],
     "generos": [
       "gospel"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Let Us Go Into the House of the Lord é um álbum de The Edwin Hawkins Singers, lançado em 1969 pela Pavilion, com 8 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/96376e6a-ada1-3869-b4a6-93c7a3e6814a"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=KJohGa66FJM",
+      "tipo": "faixa",
+      "titulo": "Oh Happy Day (Official Audio)",
+      "canal": "The Edwin Hawkins Singers"
+    }
   },
   {
     "id": "the-egyptian-lover-on-the-nile",
@@ -322128,7 +324580,10 @@
         "duracao": "4:31"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/697583101",
+      "appleMusic": "https://music.apple.com/br/album/kites-are-fun/1790494791"
+    },
     "capa": "assets/img/capas/the-free-design-kites-are-fun.jpg",
     "musicbrainz": {
       "releaseGroup": "476d0cfb-1699-39e8-8403-55490921a787",
@@ -322139,7 +324594,24 @@
     ],
     "generos": [
       "sunshine-pop"
-    ]
+    ],
+    "sobre": "Kites Are Fun é o primeiro álbum do The Free Design, lançado em 1967. O grupo assinou com o selo Project 3 depois de uma gravação demo feita com a ajuda do pai dos integrantes. As faixas têm arranjos instrumentais precisos, com registros altos em harmonias vocais complexas.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Kites_Are_Fun",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Kites_Are_Fun#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "the-future-sound-of-london-dead-cities",
@@ -327714,7 +330186,10 @@
         "duracao": "9:07"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/11990730",
+      "appleMusic": "https://music.apple.com/br/album/green-tambourine-the-best-of-the-lemon-pipers/304781407"
+    },
     "capa": "assets/img/capas/the-lemon-pipers-green-tambourine.jpg",
     "musicbrainz": {
       "releaseGroup": "284f5623-2fc8-304d-a2ba-d420b1ab233d",
@@ -327725,7 +330200,24 @@
     ],
     "generos": [
       "bubblegum-pop"
-    ]
+    ],
+    "sobre": "Green Tambourine é o álbum de estúdio de estreia da banda americana de rock The Lemon Pipers. Foi lançado no início de 1968, depois que o single bubblegum de mesmo nome chegou ao topo das paradas nos Estados Unidos. O álbum revelou a grande distância entre os gostos musicais da banda e as exigências comerciais de sua gravadora, a Buddah Records.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Green_Tambourine_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Green_Tambourine_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "the-lively-ones-surf-rider",
@@ -328077,7 +330569,24 @@
     ],
     "generos": [
       "sunshine-pop"
-    ]
+    ],
+    "sobre": "If You Can Believe Your Eyes and Ears é o álbum de estúdio de estreia do grupo vocal americano-canadense de folk rock The Mamas & the Papas (grafado The Mama's and the Papa's), lançado em 28 de fevereiro de 1966 pela Dunhill Records. É o único álbum da banda que chegou ao primeiro lugar da Billboard 200. No Reino Unido, o álbum saiu como The Mama's and the Papa's em 10 de junho de 1966, pela RCA Victor, e chegou ao terceiro lugar na parada de álbuns da Record Retailer.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/If_You_Can_Believe_Your_Eyes_and_Ears",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "Record Mirror",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": "https://worldradiohistory.com/UK/Record-Mirror/60s/66/Record-Mirror-1966-07-09.pdf",
+        "via": "https://en.wikipedia.org/wiki/If_You_Can_Believe_Your_Eyes_and_Ears#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "the-martian-a-red-planet-compilation",
@@ -329300,7 +331809,8 @@
       }
     ],
     "links": {
-      "qobuz": "https://www.qobuz.com/album/begin-the-millennium/0884977238358"
+      "qobuz": "https://www.qobuz.com/album/begin-the-millennium/0884977238358",
+      "appleMusic": "https://music.apple.com/br/album/begin/399223747"
     },
     "capa": "assets/img/capas/the-millennium-begin.jpg",
     "musicbrainz": {
@@ -329312,7 +331822,31 @@
     ],
     "generos": [
       "sunshine-pop"
-    ]
+    ],
+    "sobre": "Begin é o único álbum de estúdio do grupo musical americano The Millennium, lançado em agosto de 1968 pela Columbia Records. O grupo surgiu quando integrantes de vários grupos pop de Los Angeles, como The Ballroom, Sagittarius e The Music Machine, decidiram colaborar num álbum. Begin foi o segundo álbum a usar a tecnologia de gravação em dezesseis canais, depois de Bookends, de Simon & Garfunkel.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Begin_(The_Millennium_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "Uncut",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://www.rocksbackpages.com/Library/Article/sagittarius-ipresent-tensei-the-millennium-ibegini",
+        "via": "https://en.wikipedia.org/wiki/Begin_(The_Millennium_album)#Critical_reception"
+      },
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "http://www.allmusic.com/album/begin-mw0000690213",
+        "via": "https://en.wikipedia.org/wiki/Begin_(The_Millennium_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "the-modern-jazz-quartet-third-stream-music",
@@ -329349,7 +331883,9 @@
         "duracao": "10:47"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/third-stream-music/939916881"
+    },
     "capa": "assets/img/capas/the-modern-jazz-quartet-third-stream-music.jpg",
     "musicbrainz": {
       "releaseGroup": "8f0c54b7-414f-45ad-9667-eb338f1b5cdd",
@@ -329360,7 +331896,13 @@
     ],
     "generos": [
       "third-stream"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Third Stream Music é um álbum de The Modern Jazz Quartet, lançado em 1960 pela Atlantic, com 5 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/8f0c54b7-414f-45ad-9667-eb338f1b5cdd"
+    }
   },
   {
     "id": "the-modern-lovers-the-modern-lovers",
@@ -331458,7 +334000,9 @@
         "duracao": "2:12"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/partridge-family-album/254817602"
+    },
     "capa": "assets/img/capas/the-partridge-family-the-partridge-family-album.jpg",
     "musicbrainz": {
       "releaseGroup": "3f587c67-a3ce-3f68-9422-09a708b15c29",
@@ -331469,7 +334013,24 @@
     ],
     "generos": [
       "bubblegum-pop"
-    ]
+    ],
+    "sobre": "The Partridge Family Album é o primeiro dos oito álbuns de estúdio da The Partridge Family. O LP foi lançado em outubro de 1970, um mês depois da estreia da comédia musical da ABC-TV The Partridge Family, estrelada por Shirley Jones e com David Cassidy, que aparecem os dois no álbum, assim como vocalistas de apoio e músicos de estúdio.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/The_Partridge_Family_Album",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/The_Partridge_Family_Album#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "the-pastels-up-for-a-bit-with-the-pastels",
@@ -334094,7 +336655,15 @@
     ],
     "generos": [
       "british-blues"
-    ]
+    ],
+    "sobre": "The Rolling Stones é o EP de estreia lançado pelos Rolling Stones em 10 de janeiro de 1964.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/The_Rolling_Stones_(EP)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "the-ronettes-the-best-of-the-ronettes",
@@ -336750,7 +339319,13 @@
     ],
     "generos": [
       "ska"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Specials é um álbum de The Specials, lançado em 1979 pela Chrysalis, com 15 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/9c02ca99-df9a-3e48-8b7a-fabb599d19a3"
+    }
   },
   {
     "id": "the-stanley-brothers-the-complete-columbia-recordings",
@@ -336888,7 +339463,13 @@
     ],
     "generos": [
       "bluegrass"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "The Complete Columbia Recordings é uma coletânea de The Stanley Brothers que reúne gravações já lançadas do artista, publicada em 1996 pela Columbia, com 22 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/4869d09e-2049-3f1d-b875-ca877a28b32b"
+    }
   },
   {
     "id": "the-staple-singers-be-altitude-respect-yourself",
@@ -338540,19 +341121,30 @@
         "duracao": null
       }
     ],
-    "links": {},
-    "capa": null,
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/saviour-pass-me-not/1621627779"
+    },
+    "capa": "assets/img/capas/the-swan-silvertones-saviour-pass-me-not.jpg",
     "musicbrainz": {
       "releaseGroup": "1c18690a-16fa-4151-9fb1-fd957d827798",
       "release": "28fb2df2-a6e7-478d-87d3-cf87fdae4e4a"
     },
-    "conferir": "sem capa no Cover Art Archive",
     "charts": [
       "tracklore-selecao"
     ],
     "generos": [
       "gospel"
-    ]
+    ],
+    "capaFonte": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a1/36/39/a1363951-bb87-71e9-a13e-8fc6ca3fa380/22CRGIM32400.rgb.jpg/600x600bb.jpg",
+    "complementos": {
+      "capa": "appleMusic"
+    },
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Saviour Pass Me Not é um álbum de The Swan Silvertones, lançado em 1962 pela Vee-Jay Records, com 11 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/1c18690a-16fa-4151-9fb1-fd957d827798"
+    }
   },
   {
     "id": "the-sweet-vandals-so-clear",
@@ -339623,7 +342215,24 @@
     ],
     "generos": [
       "sunshine-pop"
-    ]
+    ],
+    "sobre": "Happy Together é o terceiro álbum de estúdio da banda americana de rock The Turtles. Foi lançado em abril de 1967 pela White Whale Records e gravado entre janeiro de 1966 e abril de 1967 nos estúdios Sunset Sound Recorders e United Western Recorders, em Hollywood, Los Angeles. As sessões foram produzidas por Bones Howe (que também ajudou a produzir os dois primeiros álbuns de estúdio da banda, It Ain't Me Babe e You Baby) e Joe Wissert.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Happy_Together_(The_Turtles_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Happy_Together_(The_Turtles_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "the-undertones-the-undertones",
@@ -339996,7 +342605,9 @@
         "duracao": "2:18"
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/blackboard-jungle-dub/319432668"
+    },
     "capa": "assets/img/capas/the-upsetters-blackboard-jungle-dub.jpg",
     "musicbrainz": {
       "releaseGroup": "ec6694c4-2238-31f7-9b0f-ca33a9eb3d2a",
@@ -340007,7 +342618,13 @@
     ],
     "generos": [
       "dub"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Blackboard Jungle Dub é um álbum de The Upsetters, lançado em 1980 pela Upsetter Records, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/ec6694c4-2238-31f7-9b0f-ca33a9eb3d2a"
+    }
   },
   {
     "id": "the-upsetters-cloak-and-dagger",
@@ -340079,7 +342696,9 @@
         "duracao": null
       }
     ],
-    "links": {},
+    "links": {
+      "appleMusic": "https://music.apple.com/br/album/cloak-dagger/1452923658"
+    },
     "capa": "assets/img/capas/the-upsetters-cloak-and-dagger.jpg",
     "musicbrainz": {
       "releaseGroup": "daec9d93-8fd2-3e73-b571-bca26b1865be",
@@ -340090,7 +342709,15 @@
     ],
     "generos": [
       "dub"
-    ]
+    ],
+    "sobre": "Cloak and Dagger é um álbum de estúdio de Scratch The Upsetter, lançado em 1973. Embora Cloak and Dagger tenha elementos de dub, o historiador da música Lloyd Bradley o descreveu como uma obra de transição entre as gravações instrumentais jamaicanas anteriores e o desenvolvimento do dub. Ele argumentou que seus arranjos, sua instrumentação e suas técnicas de mixagem ajudaram a moldar as gravações de dub posteriores de Lee \"Scratch\" Perry.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Cloak_%26_Dagger_(The_Upsetters_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "the-upsetters-super-ape",
@@ -345392,7 +348019,20 @@
     ],
     "generos": [
       "industrial"
-    ]
+    ],
+    "sobre": "Mission of Dead Souls est un album live publié par le groupe de musique industrielle Throbbing Gristle sorti en septembre 1981. Il s'agit de l'enregistrement d'un concert donné le 29 mai 1981 au Kezar Pavilion situé dans le Golden Gate Park à San Francisco, en conclusion à la première tournée américaine de TG. C'est également l'ultime concert du groupe avant sa première dissolution, qui est rendue officielle le 23 juin 1981.",
+    "sobreFonte": {
+      "url": "https://fr.wikipedia.org/wiki/Mission_of_Dead_Souls",
+      "idioma": "fr",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "sobreVerificado": "2026-12-31",
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=9tlAO-IZLwY",
+      "tipo": "faixa",
+      "titulo": "Throbbing Gristle - Persuasion U.S.A.",
+      "canal": "Mute"
+    }
   },
   {
     "id": "through-the-eyes-of-the-dead-bloodlust",
@@ -352078,7 +354718,15 @@
     ],
     "generos": [
       "cumbia"
-    ]
+    ],
+    "sobre": "La Candela Viva (\"A Vela Viva\") é ao mesmo tempo um álbum e um single da cantora colombiana Totó la Momposina. O álbum, com canções nos estilos cumbia e bullerengue, deu impulso à carreira de Momposina e teve influência na música colombiana.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/La_Candela_Viva",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "toto-toto-iv",
@@ -352277,7 +354925,31 @@
     ],
     "generos": [
       "shibuya-kei"
-    ]
+    ],
+    "sobre": "Future Listening! é o álbum de estúdio de estreia do produtor musical japonês Towa Tei, lançado em 21 de outubro de 1994 pela For Life Music. É o primeiro lançamento de Tei depois de sua saída do Deee-Lite. O álbum saiu nos Estados Unidos em 25 de abril de 1995 pela Elektra Records.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Future_Listening!",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "4.5/5",
+        "estrelas": 4.5,
+        "url": "https://www.allmusic.com/album/future-listening-mw0000644046",
+        "via": "https://en.wikipedia.org/wiki/Future_Listening!#Critical_reception"
+      },
+      {
+        "fonte": "Entertainment Weekly",
+        "nota": "A−",
+        "estrelas": 4.5,
+        "url": "http://ew.com/article/1995/04/14/future-listening/",
+        "via": "https://en.wikipedia.org/wiki/Future_Listening!#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "tower-of-power-back-to-oakland",
@@ -353914,7 +356586,19 @@
     ],
     "generos": [
       "forro"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Trio Nordestino é um álbum de Trio Nordestino, lançado em 1974 pela Trio Nordestino Music Digital, com 11 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/e7245b3d-c7a0-4e3b-8991-97f3eadf403f"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=lICfftbmT-E",
+      "tipo": "album",
+      "titulo": "🎶🎶OS SUCESSOS INESQUECÍVEIS, FORRÓ DO TRIO NORDESTINO (SÃO JOÃO 2023)",
+      "canal": "THE KING OF THE REPERTOIRE"
+    }
   },
   {
     "id": "trio-parada-dura-alto-astral",
@@ -359720,7 +362404,30 @@
     ],
     "generos": [
       "contemporary-r-and-b"
-    ]
+    ],
+    "sobre": "Confessions é o quarto álbum de estúdio do cantor norte-americano Usher. Foi lançado em 23 de março de 2004 através da Arista Records. As sessões de gravação do álbum ocorreram entre 2003 e 2004, com sua produção sendo dirigida pelo colaborador de longa data Jermaine Dupri, junto com Jimmy Jam e Terry Lewis, Hayden Brock, Lil Jon, dentre outros.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Confessions_(%C3%A1lbum_de_Usher)",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "https://www.allmusic.com/album/confessions-mw0000696433",
+        "via": "https://en.wikipedia.org/wiki/Confessions_(Usher_album)#Critical_reception"
+      },
+      {
+        "fonte": "Pitchfork",
+        "nota": "9.0/10",
+        "estrelas": 4.5,
+        "url": "https://pitchfork.com/reviews/albums/usher-confessions/",
+        "via": "https://en.wikipedia.org/wiki/Confessions_(Usher_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "utah-jazz-its-a-jazz-thing",
@@ -368300,7 +371007,15 @@
     ],
     "generos": [
       "electro-swing"
-    ]
+    ],
+    "sobre": "Ballroom Stories é um álbum de estúdio de Waldeck lançado em 2007. Ballroom Stories é o primeiro álbum com a colaboração da musicista austríaca Zeebee. O álbum tem um som mais voltado ao trip hop do que os anteriores.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Ballroom_Stories",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "wall-of-voodoo-call-of-the-west",
@@ -369647,7 +372362,24 @@
     ],
     "generos": [
       "outlaw-country"
-    ]
+    ],
+    "sobre": "Dreaming My Dreams é o vigésimo segundo álbum de estúdio do artista americano de música country Waylon Jennings. O álbum foi coproduzido com Jack Clement e gravado no Glaser Sound Studios, em Nashville, no Tennessee, entre fevereiro e julho de 1974. Depois da renovação de seu contrato com a RCA Records em 1972, Jennings ganhou liberdade artística e passou a produzir os próprios discos, algo inédito entre os artistas contratados pelas grandes gravadoras de Nashville na época.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Dreaming_My_Dreams_(Waylon_Jennings_album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Dreaming_My_Dreams_(Waylon_Jennings_album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "waylon-jennings-honky-tonk-heroes",
@@ -369726,7 +372458,15 @@
     ],
     "generos": [
       "outlaw-country"
-    ]
+    ],
+    "sobre": "Honky Tonk Heroes é o décimo nono álbum de estúdio de Waylon Jennings, lançado em 1973 pela RCA Victor. A maioria das canções do álbum foi escrita ou coescrita por Billy Joe Shaver. O álbum é considerado uma peça importante no desenvolvimento do subgênero outlaw na música country, por ter revivido o honky tonk de Nashville e acrescentado elementos de rock and roll.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Honky_Tonk_Heroes",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "wayne-shorter-adams-apple",
@@ -372983,7 +375723,30 @@
     ],
     "generos": [
       "salsa"
-    ]
+    ],
+    "sobre": "Siembra é o segundo álbum realizado em conjunto por Rubén Blades e Willie Colón, lançado em 1978.",
+    "sobreFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Siembra_(%C3%A1lbum)",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Siembra#Critical_reception"
+      },
+      {
+        "fonte": "The Encyclopedia of Popular Music",
+        "nota": "4/5",
+        "estrelas": 4,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/Siembra#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "willie-colon-el-malo",
@@ -373035,7 +375798,10 @@
         "duracao": "5:00"
       }
     ],
-    "links": {},
+    "links": {
+      "deezer": "https://www.deezer.com/album/539787142",
+      "appleMusic": "https://music.apple.com/br/album/el-malo-remastered-2024/1725411068"
+    },
     "capa": "assets/img/capas/willie-colon-el-malo.jpg",
     "musicbrainz": {
       "releaseGroup": "dc03a8cb-3dc1-395d-961c-44513d94d27e",
@@ -373046,7 +375812,24 @@
     ],
     "generos": [
       "salsa"
-    ]
+    ],
+    "sobre": "El Malo é o álbum de estreia de Willie Colón, gravado quando ele tinha dezesseis anos. A capa trazia uma foto dupla de Colón. Héctor Lavoe, então com 21 anos, foi chamado pelos produtores.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/El_Malo_(album)",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "MusicHound World",
+        "nota": "3.5/5",
+        "estrelas": 3.5,
+        "url": null,
+        "via": "https://en.wikipedia.org/wiki/El_Malo_(album)#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "willie-dixon-the-big-three-trio",
@@ -373450,7 +376233,8 @@
     "links": {
       "spotify": "https://open.spotify.com/album/6ja7Fceq3F7Igb2DrLKN6y",
       "deezer": "https://www.deezer.com/album/512462",
-      "tidal": "https://tidal.com/album/3460677"
+      "tidal": "https://tidal.com/album/3460677",
+      "appleMusic": "https://music.apple.com/br/album/shotgun-willie/885161083"
     },
     "capa": "assets/img/capas/willie-nelson-shotgun-willie.jpg",
     "musicbrainz": {
@@ -373462,7 +376246,31 @@
     ],
     "generos": [
       "outlaw-country"
-    ]
+    ],
+    "sobre": "Shotgun Willie é o 16º álbum de estúdio do cantor e compositor americano de música country Willie Nelson, lançado em 11 de junho de 1973. A gravação marca uma mudança de estilo de Nelson, que depois disse que o álbum \"limpou sua garganta\". Foi um dos primeiros álbuns de outlaw country, um novo subgênero da música country que rejeitava as restrições polidas do Nashville sound, o estilo dominante do country na época.",
+    "sobreFonte": {
+      "url": "https://en.wikipedia.org/wiki/Shotgun_Willie",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "reviews": [
+      {
+        "fonte": "AllMusic",
+        "nota": "5/5",
+        "estrelas": 5,
+        "url": "http://www.allmusic.com/album/r93338",
+        "via": "https://en.wikipedia.org/wiki/Shotgun_Willie#Critical_reception"
+      },
+      {
+        "fonte": "Christgau's Record Guide",
+        "nota": "B+",
+        "estrelas": 4,
+        "url": "https://www.robertchristgau.com/get_chap.php?k=N&bk=70",
+        "via": "https://en.wikipedia.org/wiki/Shotgun_Willie#Critical_reception"
+      }
+    ],
+    "sobreVerificado": "2026-12-31"
   },
   {
     "id": "wilson-pickett-the-exciting-wilson-pickett",
@@ -377057,7 +379865,19 @@
     ],
     "generos": [
       "phonk"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Blood Shore Season One é um álbum de Xavier Wulf, lançado em 2014 pela EMPIRE, com 9 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/da64e90a-4fc2-4ed8-8231-b2005fc115f9"
+    },
+    "naoOficial": {
+      "url": "https://www.youtube.com/watch?v=0-N7VF2AEmw",
+      "tipo": "faixa",
+      "titulo": "Xavier Wulf - WulfWood",
+      "canal": "tobi"
+    }
   },
   {
     "id": "xhol-caravan-electrip",
@@ -382210,7 +385030,13 @@
     ],
     "generos": [
       "samba-jazz"
-    ]
+    ],
+    "sobreVerificado": "2026-12-31",
+    "sobre": "Zimbo Trio é um álbum de Zimbo Trio, lançado em 1964 pela RGE, com 12 faixas.",
+    "sobreFonte": {
+      "tipo": "dados",
+      "url": "https://musicbrainz.org/release-group/18284ba1-e682-3ccb-8619-f1138f96d44e"
+    }
   },
   {
     "id": "ziq-lunatic-harness",
