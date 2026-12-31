@@ -15,175 +15,175 @@
   },
   "albuns": [
     {
-      "pos": "Iê-iê-iê",
+      "pos": "Iê-iê-iê-1",
       "artista": "Roberto Carlos",
       "titulo": "Em Ritmo de Aventura",
       "album": "roberto-carlos-em-ritmo-de-aventura"
     },
     {
-      "pos": "Iê-iê-iê",
+      "pos": "Iê-iê-iê-2",
       "artista": "Erasmo Carlos",
       "titulo": "A Pescaria",
       "album": "erasmo-carlos-a-pescaria"
     },
     {
-      "pos": "Rock 'n' Roll",
+      "pos": "Rock 'n' Roll-1",
       "artista": "Raul Seixas",
       "titulo": "Krig-ha, Bandolo!",
       "album": "raul-seixas-krig-ha-bandolo"
     },
     {
-      "pos": "Rock 'n' Roll",
+      "pos": "Rock 'n' Roll-2",
       "artista": "Rita Lee & Tutti Frutti",
       "titulo": "Fruto Proibido",
       "album": "rita-lee-and-tutti-frutti-fruto-proibido"
     },
     {
-      "pos": "Rock 'n' Roll",
+      "pos": "Rock 'n' Roll-3",
       "artista": "Sá, Rodrix & Guarabyra",
       "titulo": "Terra",
       "album": "sa-rodrix-and-guarabyra-terra"
     },
     {
-      "pos": "Prog",
+      "pos": "Prog-1",
       "artista": "Bacamarte",
       "titulo": "Depois do Fim",
       "album": "bacamarte-depois-do-fim"
     },
     {
-      "pos": "Prog",
+      "pos": "Prog-2",
       "artista": "Som Imaginário",
       "titulo": "Matança do Porco",
       "album": "som-imaginario-matanca-do-porco"
     },
     {
-      "pos": "Prog",
+      "pos": "Prog-3",
       "artista": "Secos & Molhados",
       "titulo": "Secos & Molhados",
       "album": "secos-and-molhados-secos-and-molhados"
     },
     {
-      "pos": "Prog",
+      "pos": "Prog-4",
       "artista": "Som Nosso de Cada Dia",
       "titulo": "Snegs",
       "album": "som-nosso-de-cada-dia-snegs"
     },
     {
-      "pos": "Prog",
+      "pos": "Prog-5",
       "artista": "O Terço",
       "titulo": "Criaturas da Noite",
       "album": "o-terco-criaturas-da-noite"
     },
     {
-      "pos": "Punk",
+      "pos": "Punk-1",
       "artista": "Titãs",
       "titulo": "Cabeça Dinossauro",
       "album": "titas-cabeca-dinossauro"
     },
     {
-      "pos": "Punk",
+      "pos": "Punk-2",
       "artista": "Ultraje a Rigor",
       "titulo": "Nós Vamos Invadir Sua Praia",
       "album": "ultraje-a-rigor-nos-vamos-invadir-sua-praia"
     },
     {
-      "pos": "Punk",
+      "pos": "Punk-3",
       "artista": "Cólera",
       "titulo": "Pela Paz em Todo Mundo",
       "album": "colera-pela-paz-em-todo-mundo"
     },
     {
-      "pos": "Punk",
+      "pos": "Punk-4",
       "artista": "Ratos de Porão",
       "titulo": "Crucificados pelo Sistema",
       "album": "ratos-de-porao-crucificados-pelo-sistema"
     },
     {
-      "pos": "Punk",
+      "pos": "Punk-5",
       "artista": "Raimundos",
       "titulo": "Raimundos",
       "album": "raimundos-raimundos"
     },
     {
-      "pos": "Pós-punk e New Wave",
+      "pos": "Pós-punk e New Wave-1",
       "artista": "Patife Band",
       "titulo": "Corredor Polonês",
       "album": "patife-band-corredor-polones"
     },
     {
-      "pos": "Pós-punk e New Wave",
+      "pos": "Pós-punk e New Wave-2",
       "artista": "Legião Urbana",
       "titulo": "Dois",
       "album": "legiao-urbana-dois"
     },
     {
-      "pos": "Pós-punk e New Wave",
+      "pos": "Pós-punk e New Wave-3",
       "artista": "Os Paralamas do Sucesso",
       "titulo": "Selvagem?",
       "album": "os-paralamas-do-sucesso-selvagem"
     },
     {
-      "pos": "Pós-punk e New Wave",
+      "pos": "Pós-punk e New Wave-4",
       "artista": "Ira!",
       "titulo": "Vivendo e Não Aprendendo",
       "album": "ira-vivendo-e-nao-aprendendo"
     },
     {
-      "pos": "Pós-punk e New Wave",
+      "pos": "Pós-punk e New Wave-5",
       "artista": "RPM",
       "titulo": "Revoluções por Minuto",
       "album": "rpm-revolucoes-por-minuto"
     },
     {
-      "pos": "Rap Rock",
+      "pos": "Rap Rock-1",
       "artista": "Chico Science & Nação Zumbi",
       "titulo": "Da Lama ao Caos",
       "album": "chico-science-and-nacao-zumbi-da-lama-ao-caos"
     },
     {
-      "pos": "Rap Rock",
+      "pos": "Rap Rock-2",
       "artista": "O Rappa",
       "titulo": "Lado B Lado A",
       "album": "o-rappa-lado-b-lado-a"
     },
     {
-      "pos": "Rap Rock",
+      "pos": "Rap Rock-3",
       "artista": "Charlie Brown Jr.",
       "titulo": "Transpiração Contínua Prolongada",
       "album": "charlie-brown-jr-transpiracao-continua-prolongada"
     },
     {
-      "pos": "Metal",
+      "pos": "Metal-1",
       "artista": "Sepultura",
       "titulo": "Arise",
       "album": "sepultura-arise"
     },
     {
-      "pos": "Metal",
+      "pos": "Metal-2",
       "artista": "Sarcófago",
       "titulo": "I.N.R.I.",
       "album": "sarcofago-inri"
     },
     {
-      "pos": "Metal",
+      "pos": "Metal-3",
       "artista": "Angra",
       "titulo": "Temple of Shadows",
       "album": "angra-temple-of-shadows"
     },
     {
-      "pos": "Alternativo",
+      "pos": "Alternativo-1",
       "artista": "Los Hermanos",
       "titulo": "Ventura",
       "album": "los-hermanos-ventura"
     },
     {
-      "pos": "Alternativo",
+      "pos": "Alternativo-2",
       "artista": "Pullovers",
       "titulo": "Tudo Que Eu Sempre Sonhei",
       "album": "pullovers-tudo-que-eu-sempre-sonhei"
     },
     {
-      "pos": "Alternativo",
+      "pos": "Alternativo-3",
       "artista": "Baleia",
       "titulo": "Quebra Azul",
       "album": "baleia-quebra-azul"
@@ -195,13 +195,13 @@
       "album": "walter-franco-revolver"
     },
     {
-      "pos": "Post Rock",
+      "pos": "Post Rock-1",
       "artista": "Macaco Bong",
       "titulo": "Artista Igual Pedreiro",
       "album": "macaco-bong-artista-igual-pedreiro"
     },
     {
-      "pos": "Post Rock",
+      "pos": "Post Rock-2",
       "artista": "Hurtmold",
       "titulo": "Cozido",
       "album": "hurtmold-cozido"

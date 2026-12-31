@@ -37,7 +37,11 @@ const PESO = { hierarquia: 4, guia: 3, origem: 2, influencia: 1, similar: 0 };
 const coroa = `<svg class="icone coroa" aria-hidden="true"><use href="#i-coroa"/></svg>`;
 const parado = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+// Uma navegação #/trackmap/… a partir do próprio TrackMap cria outra vista: a anterior para aqui.
+let pararAnterior;
+
 export async function render(el, [generoId]) {
+  pararAnterior?.();
   const [gen, porGenero] = await Promise.all([generos(), albunsPorGenero()]);
   const mestres = arvoreOrdenada(gen.lista);
   const nos = new Map(); // id → nó da árvore (nome, nivel, filhos…) que também guarda x/y da simulação
@@ -383,14 +387,15 @@ export async function render(el, [generoId]) {
   document.addEventListener("keydown", tecla);
 
   // Ao sair da vista, para a animação e solta os ouvintes globais.
-  const sair = () => {
-    if (location.hash.startsWith("#/trackmap")) return;
+  const sair = (e) => {
+    if (e && location.hash.startsWith("#/trackmap")) return;
     relogio?.stop();
     simulacao.stop();
     document.removeEventListener("keydown", tecla);
     removeEventListener("hashchange", sair);
   };
   addEventListener("hashchange", sair);
+  pararAnterior = sair;
 
   atualizar();
   // O tamanho do mapa só existe depois do layout; espera ele aparecer para enquadrar.

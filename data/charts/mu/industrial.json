@@ -1,0 +1,102 @@
+{
+  "id": "industrial",
+  "titulo": "Industrial",
+  "indice": "industrial",
+  "generos": [
+    "industrial"
+  ],
+  "fonte": "https://4chanmusic.miraheze.org/wiki/Essential_Charts",
+  "imagem": "fontes/mu-charts/industrial.jpg",
+  "transcricao": {
+    "data": "2026-12-31",
+    "metodo": "seleção dos discos do chart por gênero; \"pos\" é a posição no chart",
+    "status": "revisar",
+    "parcial": true
+  },
+  "albuns": [
+    {
+      "pos": "s1-1-1",
+      "artista": "Throbbing Gristle",
+      "titulo": "Mission of Dead Souls",
+      "ano": 1981,
+      "album": "throbbing-gristle-mission-of-dead-souls"
+    },
+    {
+      "pos": "s1-1-3",
+      "artista": "Einstürzende Neubauten",
+      "titulo": "Halber Mensch",
+      "ano": 1985,
+      "album": "einsturzende-neubauten-halber-mensch"
+    },
+    {
+      "pos": "s1-2-2",
+      "artista": "Foetus",
+      "titulo": "Hole",
+      "ano": 1984,
+      "album": "foetus-hole"
+    },
+    {
+      "pos": "s1-2-3",
+      "artista": "SPK",
+      "titulo": "Leichenschrei",
+      "ano": 1982,
+      "album": "spk-leichenschrei"
+    },
+    {
+      "pos": "s1-2-4",
+      "artista": "Laibach",
+      "titulo": "Opus Dei",
+      "ano": 1987,
+      "album": "laibach-opus-dei"
+    },
+    {
+      "pos": "s2-1-1",
+      "artista": "Ministry",
+      "titulo": "The Land of Rape and Honey",
+      "ano": 1988,
+      "album": "ministry-the-land-of-rape-and-honey"
+    },
+    {
+      "pos": "s2-1-2",
+      "artista": "Coil",
+      "titulo": "Love's Secret Domain",
+      "ano": 1991,
+      "album": "coil-loves-secret-domain"
+    },
+    {
+      "pos": "s2-2-4",
+      "artista": "KMFDM",
+      "titulo": "Naïve",
+      "ano": 1990,
+      "album": "kmfdm-naive"
+    },
+    {
+      "pos": "s2-2-5",
+      "artista": "Cabaret Voltaire",
+      "titulo": "Micro-Phonies",
+      "ano": 1984,
+      "album": "cabaret-voltaire-micro-phonies"
+    },
+    {
+      "pos": "s2-3-1",
+      "artista": "Front 242",
+      "titulo": "Front by Front",
+      "ano": 1988,
+      "album": "front-242-front-by-front"
+    },
+    {
+      "pos": "s2-4-2",
+      "artista": "Skinny Puppy",
+      "titulo": "VIVIsectVI",
+      "ano": 1988,
+      "album": "skinny-puppy-vivisectvi"
+    },
+    {
+      "pos": "s2-5-2",
+      "artista": "Nitzer Ebb",
+      "titulo": "That Total Age",
+      "ano": 1987,
+      "album": "nitzer-ebb-that-total-age"
+    }
+  ]
+}

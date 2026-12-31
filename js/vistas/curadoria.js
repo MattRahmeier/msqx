@@ -151,7 +151,7 @@ function faixaHtml(t, i, ficha, gen, porId, faixas) {
 
 export async function render(el, [edicaoId]) {
   const [todas, { porId }, gen] = await Promise.all([curadorias(), albuns(), generos()]);
-  const hoje = new Date().toISOString().slice(0, 10);
+  const hoje = new Date().toLocaleDateString("sv-SE"); // data local (Brasil), não UTC
   const publicadas = todas.filter((e) => e.publicacao <= hoje).sort((a, b) => b.publicacao.localeCompare(a.publicacao));
   const edicao = publicadas.find((e) => e.id === edicaoId) || publicadas[0];
 

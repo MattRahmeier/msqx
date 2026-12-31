@@ -142,7 +142,8 @@
     {
       "pos": "chicago-2",
       "generos": [
-        "chicago-jazz"
+        "chicago-jazz",
+        "new-orleans-jazz"
       ],
       "artista": "Louis Armstrong",
       "titulo": "The Complete Hot Five and Hot Seven Recordings",
@@ -152,7 +153,8 @@
     {
       "pos": "chicago-3",
       "generos": [
-        "chicago-jazz"
+        "chicago-jazz",
+        "new-orleans-jazz"
       ],
       "artista": "Jelly Roll Morton",
       "titulo": "Birth of the Hot",
@@ -687,7 +689,7 @@
       ],
       "artista": "Apati",
       "titulo": "Morgondagen inställd i brist på intresse",
-      "fonte": "https://claude.ai/artifact/UqPXB59ENfXze9UmNSRdhJ#/curadoria/2026-10-29-dsbm-essenciais",
+      "fonte": "https://mattrahmeier.github.io/msqx/#/curadoria/2026-10-29-dsbm-essenciais",
       "album": "apati-morgondagen-installd-i-brist-pa-intresse"
     },
     {
@@ -697,7 +699,7 @@
       ],
       "artista": "Bethlehem",
       "titulo": "Bethlehem",
-      "fonte": "https://claude.ai/artifact/UqPXB59ENfXze9UmNSRdhJ#/curadoria/2026-10-29-dsbm-essenciais",
+      "fonte": "https://mattrahmeier.github.io/msqx/#/curadoria/2026-10-29-dsbm-essenciais",
       "album": "bethlehem-bethlehem"
     },
     {
@@ -707,7 +709,7 @@
       ],
       "artista": "Psychonaut 4",
       "titulo": "Dipsomania",
-      "fonte": "https://claude.ai/artifact/UqPXB59ENfXze9UmNSRdhJ#/curadoria/2026-10-29-dsbm-essenciais",
+      "fonte": "https://mattrahmeier.github.io/msqx/#/curadoria/2026-10-29-dsbm-essenciais",
       "album": "psychonaut-4-dipsomania"
     },
     {
@@ -717,7 +719,7 @@
       ],
       "artista": "Xasthur",
       "titulo": "To Violate the Oblivious",
-      "fonte": "https://claude.ai/artifact/UqPXB59ENfXze9UmNSRdhJ#/curadoria/2026-10-29-dsbm-essenciais",
+      "fonte": "https://mattrahmeier.github.io/msqx/#/curadoria/2026-10-29-dsbm-essenciais",
       "album": "xasthur-to-violate-the-oblivious"
     },
     {
@@ -727,7 +729,7 @@
       ],
       "artista": "Thy Light",
       "titulo": "Suici.De.Pression",
-      "fonte": "https://claude.ai/artifact/UqPXB59ENfXze9UmNSRdhJ#/curadoria/2026-10-29-dsbm-essenciais",
+      "fonte": "https://mattrahmeier.github.io/msqx/#/curadoria/2026-10-29-dsbm-essenciais",
       "album": "thy-light-suici-de-pression"
     },
     {
@@ -737,7 +739,7 @@
       ],
       "artista": "Angustifolia & Clonazepam",
       "titulo": "Estar Perto Não É Físico",
-      "fonte": "https://claude.ai/artifact/UqPXB59ENfXze9UmNSRdhJ#/curadoria/2026-10-29-dsbm-essenciais",
+      "fonte": "https://mattrahmeier.github.io/msqx/#/curadoria/2026-10-29-dsbm-essenciais",
       "album": "clonazepam-o-tempo-nao-cura-nada"
     },
     {
@@ -747,7 +749,7 @@
       ],
       "artista": "Sørgmodig",
       "titulo": "Inner",
-      "fonte": "https://claude.ai/artifact/UqPXB59ENfXze9UmNSRdhJ#/curadoria/2026-10-29-dsbm-essenciais",
+      "fonte": "https://mattrahmeier.github.io/msqx/#/curadoria/2026-10-29-dsbm-essenciais",
       "album": "sorgmodig-inner"
     },
     {
@@ -757,7 +759,7 @@
       ],
       "artista": "Austere",
       "titulo": "To Lay Like Old Ashes",
-      "fonte": "https://claude.ai/artifact/UqPXB59ENfXze9UmNSRdhJ#/curadoria/2026-10-29-dsbm-essenciais",
+      "fonte": "https://mattrahmeier.github.io/msqx/#/curadoria/2026-10-29-dsbm-essenciais",
       "album": "austere-to-lay-like-old-ashes"
     },
     {
@@ -767,7 +769,7 @@
       ],
       "artista": "Funesto",
       "titulo": "Depressivos Hinos Suicidas",
-      "fonte": "https://claude.ai/artifact/UqPXB59ENfXze9UmNSRdhJ#/curadoria/2026-10-29-dsbm-essenciais",
+      "fonte": "https://mattrahmeier.github.io/msqx/#/curadoria/2026-10-29-dsbm-essenciais",
       "album": "funesto-depressivos-hinos-suicidas"
     },
     {
@@ -939,6 +941,2786 @@
       "titulo": "Ecco the Dolphin",
       "fonte": "https://mattrahmeier.github.io/msqx/#/curadoria/2026-12-13-albuns-para-dormir",
       "album": "spencer-nilsen-ecco-the-dolphin"
+    },
+    {
+      "pos": "samba-1",
+      "generos": [
+        "samba"
+      ],
+      "artista": "Cartola",
+      "titulo": "Cartola",
+      "fonte": "https://pt.wikipedia.org/wiki/Samba",
+      "album": "cartola-cartola"
+    },
+    {
+      "pos": "samba-2",
+      "generos": [
+        "samba"
+      ],
+      "artista": "Paulinho da Viola",
+      "titulo": "Foi um Rio que Passou em Minha Vida",
+      "fonte": "https://pt.wikipedia.org/wiki/Samba",
+      "album": "paulinho-da-viola-foi-um-rio-que-passou-em-minha-vida"
+    },
+    {
+      "pos": "samba-3",
+      "generos": [
+        "samba"
+      ],
+      "artista": "Martinho da Vila",
+      "titulo": "Martinho da Vila",
+      "fonte": "https://pt.wikipedia.org/wiki/Samba",
+      "album": "martinho-da-vila-martinho-da-vila"
+    },
+    {
+      "pos": "samba-4",
+      "generos": [
+        "samba"
+      ],
+      "artista": "Clara Nunes",
+      "titulo": "Claridade",
+      "fonte": "https://pt.wikipedia.org/wiki/Samba",
+      "album": "clara-nunes-claridade"
+    },
+    {
+      "pos": "samba-5",
+      "generos": [
+        "samba"
+      ],
+      "artista": "Beth Carvalho",
+      "titulo": "De Pé no Chão",
+      "fonte": "https://pt.wikipedia.org/wiki/Samba",
+      "album": "beth-carvalho-de-pe-no-chao"
+    },
+    {
+      "pos": "samba-6",
+      "generos": [
+        "samba"
+      ],
+      "artista": "Adoniran Barbosa",
+      "titulo": "Adoniran Barbosa",
+      "fonte": "https://pt.wikipedia.org/wiki/Samba",
+      "album": "adoniran-barbosa-adoniran-barbosa"
+    },
+    {
+      "pos": "samba-7",
+      "generos": [
+        "samba"
+      ],
+      "artista": "Nelson Cavaquinho",
+      "titulo": "Nelson Cavaquinho",
+      "fonte": "https://pt.wikipedia.org/wiki/Samba",
+      "album": "nelson-cavaquinho-nelson-cavaquinho"
+    },
+    {
+      "pos": "samba-8",
+      "generos": [
+        "samba"
+      ],
+      "artista": "Clementina de Jesus",
+      "titulo": "Clementina de Jesus",
+      "fonte": "https://pt.wikipedia.org/wiki/Samba",
+      "album": "clementina-de-jesus-clementina-de-jesus"
+    },
+    {
+      "pos": "samba-9",
+      "generos": [
+        "samba"
+      ],
+      "artista": "Candeia",
+      "titulo": "Axé! Gente Amiga do Samba",
+      "fonte": "https://pt.wikipedia.org/wiki/Samba",
+      "album": "candeia-axe-gente-amiga-do-samba"
+    },
+    {
+      "pos": "samba-10",
+      "generos": [
+        "samba"
+      ],
+      "artista": "Dona Ivone Lara",
+      "titulo": "Sorriso Negro",
+      "fonte": "https://pt.wikipedia.org/wiki/Samba",
+      "album": "dona-ivone-lara-sorriso-negro"
+    },
+    {
+      "pos": "samba-11",
+      "generos": [
+        "samba"
+      ],
+      "artista": "Elza Soares",
+      "titulo": "Se Acaso Você Chegasse",
+      "fonte": "https://pt.wikipedia.org/wiki/Samba",
+      "album": "elza-soares-se-acaso-voce-chegasse"
+    },
+    {
+      "pos": "forro-1",
+      "generos": [
+        "forro"
+      ],
+      "artista": "Dominguinhos",
+      "titulo": "Domingo, Menino Dominguinhos",
+      "fonte": "https://pt.wikipedia.org/wiki/Forr%C3%B3",
+      "album": "dominguinhos-domingo-menino-dominguinhos"
+    },
+    {
+      "pos": "forro-2",
+      "generos": [
+        "forro"
+      ],
+      "artista": "Marinês e Sua Gente",
+      "titulo": "Marinês e Sua Gente",
+      "fonte": "https://pt.wikipedia.org/wiki/Forr%C3%B3",
+      "album": "marines-e-sua-gente-marines-e-sua-gente"
+    },
+    {
+      "pos": "forro-3",
+      "generos": [
+        "forro"
+      ],
+      "artista": "Trio Nordestino",
+      "titulo": "Trio Nordestino",
+      "fonte": "https://pt.wikipedia.org/wiki/Forr%C3%B3",
+      "album": "trio-nordestino-trio-nordestino"
+    },
+    {
+      "pos": "funk-carioca-1",
+      "generos": [
+        "funk-carioca"
+      ],
+      "artista": "DJ Marlboro",
+      "titulo": "Funk Brasil",
+      "fonte": "https://pt.wikipedia.org/wiki/Funk_carioca",
+      "album": "dj-marlboro-funk-brasil"
+    },
+    {
+      "pos": "funk-carioca-2",
+      "generos": [
+        "funk-carioca"
+      ],
+      "artista": "Claudinho & Buchecha",
+      "titulo": "Claudinho & Buchecha",
+      "fonte": "https://pt.wikipedia.org/wiki/Funk_carioca",
+      "album": "claudinho-and-buchecha-claudinho-and-buchecha"
+    },
+    {
+      "pos": "funk-carioca-3",
+      "generos": [
+        "funk-carioca"
+      ],
+      "artista": "Claudinho & Buchecha",
+      "titulo": "A Forma",
+      "fonte": "https://pt.wikipedia.org/wiki/Funk_carioca",
+      "album": "claudinho-and-buchecha-a-forma"
+    },
+    {
+      "pos": "funk-carioca-4",
+      "generos": [
+        "funk-carioca"
+      ],
+      "artista": "MC Marcinho",
+      "titulo": "Porque Te Amo",
+      "fonte": "https://pt.wikipedia.org/wiki/Funk_carioca",
+      "album": "mc-marcinho-porque-te-amo"
+    },
+    {
+      "pos": "funk-carioca-5",
+      "generos": [
+        "funk-carioca"
+      ],
+      "artista": "Bonde do Tigrão",
+      "titulo": "Bonde do Tigrão",
+      "fonte": "https://pt.wikipedia.org/wiki/Funk_carioca",
+      "album": "bonde-do-tigrao-bonde-do-tigrao"
+    },
+    {
+      "pos": "funk-carioca-6",
+      "generos": [
+        "funk-carioca"
+      ],
+      "artista": "Tati Quebra-Barraco",
+      "titulo": "Boladona",
+      "fonte": "https://pt.wikipedia.org/wiki/Funk_carioca",
+      "album": "tati-quebra-barraco-boladona"
+    },
+    {
+      "pos": "funk-carioca-7",
+      "generos": [
+        "funk-carioca"
+      ],
+      "artista": "Anitta",
+      "titulo": "Anitta",
+      "fonte": "https://pt.wikipedia.org/wiki/Funk_carioca",
+      "album": "anitta-anitta"
+    },
+    {
+      "pos": "funk-carioca-8",
+      "generos": [
+        "funk-carioca"
+      ],
+      "artista": "Ludmilla",
+      "titulo": "Hoje",
+      "fonte": "https://pt.wikipedia.org/wiki/Funk_carioca",
+      "album": "ludmilla-hoje"
+    },
+    {
+      "pos": "funk-carioca-9",
+      "generos": [
+        "funk-carioca"
+      ],
+      "artista": "DJ K",
+      "titulo": "Pânico no Submundo",
+      "fonte": "https://en.wikipedia.org/wiki/Funk_carioca",
+      "album": "dj-k-panico-no-submundo"
+    },
+    {
+      "pos": "manguebeat-1",
+      "generos": [
+        "manguebeat"
+      ],
+      "artista": "Chico Science & Nação Zumbi",
+      "titulo": "Da Lama ao Caos",
+      "fonte": "https://pt.wikipedia.org/wiki/Manguebeat",
+      "album": "chico-science-and-nacao-zumbi-da-lama-ao-caos"
+    },
+    {
+      "pos": "manguebeat-2",
+      "generos": [
+        "manguebeat"
+      ],
+      "artista": "Chico Science & Nação Zumbi",
+      "titulo": "Afrociberdelia",
+      "fonte": "https://pt.wikipedia.org/wiki/Manguebeat",
+      "album": "chico-science-and-nacao-zumbi-afrociberdelia"
+    },
+    {
+      "pos": "manguebeat-3",
+      "generos": [
+        "manguebeat"
+      ],
+      "artista": "Mundo Livre S/A",
+      "titulo": "Samba Esquema Noise",
+      "fonte": "https://pt.wikipedia.org/wiki/Manguebeat",
+      "album": "mundo-livre-s-a-samba-esquema-noise"
+    },
+    {
+      "pos": "manguebeat-4",
+      "generos": [
+        "manguebeat"
+      ],
+      "artista": "Mundo Livre S/A",
+      "titulo": "Guentando a Ôia",
+      "fonte": "https://pt.wikipedia.org/wiki/Manguebeat",
+      "album": "mundo-livre-s-a-guentando-a-oia"
+    },
+    {
+      "pos": "manguebeat-5",
+      "generos": [
+        "manguebeat"
+      ],
+      "artista": "Mundo Livre S/A",
+      "titulo": "Carnaval na Obra",
+      "fonte": "https://pt.wikipedia.org/wiki/Manguebeat",
+      "album": "mundo-livre-s-a-carnaval-na-obra"
+    },
+    {
+      "pos": "manguebeat-6",
+      "generos": [
+        "manguebeat"
+      ],
+      "artista": "Mestre Ambrósio",
+      "titulo": "Mestre Ambrósio",
+      "fonte": "https://pt.wikipedia.org/wiki/Manguebeat",
+      "album": "mestre-ambrosio-mestre-ambrosio"
+    },
+    {
+      "pos": "manguebeat-7",
+      "generos": [
+        "manguebeat"
+      ],
+      "artista": "Otto",
+      "titulo": "Samba pra Burro",
+      "fonte": "https://pt.wikipedia.org/wiki/Manguebeat",
+      "album": "otto-samba-pra-burro"
+    },
+    {
+      "pos": "manguebeat-8",
+      "generos": [
+        "manguebeat"
+      ],
+      "artista": "Eddie",
+      "titulo": "Sonic Mambo",
+      "fonte": "https://pt.wikipedia.org/wiki/Manguebeat",
+      "album": "eddie-sonic-mambo"
+    },
+    {
+      "pos": "manguebeat-9",
+      "generos": [
+        "manguebeat"
+      ],
+      "artista": "Nação Zumbi",
+      "titulo": "Rádio S.Amb.A",
+      "fonte": "https://pt.wikipedia.org/wiki/Manguebeat",
+      "album": "nacao-zumbi-radio-samba"
+    },
+    {
+      "pos": "manguebeat-10",
+      "generos": [
+        "manguebeat"
+      ],
+      "artista": "Cordel do Fogo Encantado",
+      "titulo": "Cordel do Fogo Encantado",
+      "fonte": "https://pt.wikipedia.org/wiki/Manguebeat",
+      "album": "cordel-do-fogo-encantado-cordel-do-fogo-encantado"
+    },
+    {
+      "pos": "old-school-hip-hop-1",
+      "generos": [
+        "old-school-hip-hop"
+      ],
+      "artista": "Kurtis Blow",
+      "titulo": "Kurtis Blow",
+      "fonte": "https://en.wikipedia.org/wiki/Old-school_hip-hop",
+      "album": "kurtis-blow-kurtis-blow"
+    },
+    {
+      "pos": "old-school-hip-hop-2",
+      "generos": [
+        "old-school-hip-hop"
+      ],
+      "artista": "The Sugarhill Gang",
+      "titulo": "Sugarhill Gang",
+      "fonte": "https://en.wikipedia.org/wiki/Old-school_hip-hop",
+      "album": "the-sugarhill-gang-sugarhill-gang"
+    },
+    {
+      "pos": "old-school-hip-hop-3",
+      "generos": [
+        "old-school-hip-hop"
+      ],
+      "artista": "The Treacherous Three",
+      "titulo": "The Treacherous Three",
+      "fonte": "https://en.wikipedia.org/wiki/Old-school_hip-hop",
+      "album": "the-treacherous-three-the-treacherous-three"
+    },
+    {
+      "pos": "old-school-hip-hop-4",
+      "generos": [
+        "old-school-hip-hop"
+      ],
+      "artista": "Fat Boys",
+      "titulo": "Fat Boys",
+      "fonte": "https://en.wikipedia.org/wiki/Old-school_hip-hop",
+      "album": "fat-boys-fat-boys"
+    },
+    {
+      "pos": "old-school-hip-hop-5",
+      "generos": [
+        "old-school-hip-hop"
+      ],
+      "artista": "Kool Moe Dee",
+      "titulo": "Kool Moe Dee",
+      "fonte": "https://en.wikipedia.org/wiki/Old-school_hip-hop",
+      "album": "kool-moe-dee-kool-moe-dee"
+    },
+    {
+      "pos": "old-school-hip-hop-6",
+      "generos": [
+        "old-school-hip-hop"
+      ],
+      "artista": "Doug E. Fresh",
+      "titulo": "Oh, My God!",
+      "fonte": "https://en.wikipedia.org/wiki/Old-school_hip-hop",
+      "album": "doug-e-fresh-oh-my-god"
+    },
+    {
+      "pos": "phonk-1",
+      "generos": [
+        "phonk"
+      ],
+      "artista": "SpaceGhostPurrp",
+      "titulo": "Blackland Radio 66.6",
+      "fonte": "https://en.wikipedia.org/wiki/Phonk",
+      "album": "spaceghostpurrp-blackland-radio-666"
+    },
+    {
+      "pos": "phonk-2",
+      "generos": [
+        "phonk"
+      ],
+      "artista": "Denzel Curry",
+      "titulo": "King of the Mischievous South Vol. 1 Underground Tape 1996",
+      "fonte": "https://en.wikipedia.org/wiki/Phonk",
+      "album": "denzel-curry-king-of-the-mischievous-south-vol-1-underground-tape-1996"
+    },
+    {
+      "pos": "phonk-3",
+      "generos": [
+        "phonk"
+      ],
+      "artista": "DJ Smokey",
+      "titulo": "Evil Wayz",
+      "fonte": "https://en.wikipedia.org/wiki/Phonk",
+      "album": "dj-smokey-evil-wayz"
+    },
+    {
+      "pos": "phonk-4",
+      "generos": [
+        "phonk"
+      ],
+      "artista": "Xavier Wulf",
+      "titulo": "Blood Shore Season One",
+      "fonte": "https://en.wikipedia.org/wiki/Phonk",
+      "album": "xavier-wulf-blood-shore-season-one"
+    },
+    {
+      "pos": "phonk-5",
+      "generos": [
+        "phonk"
+      ],
+      "artista": "DJ Yung Vamp",
+      "titulo": "I Need More Blood, Vol. 1",
+      "fonte": "https://en.wikipedia.org/wiki/Phonk",
+      "album": "dj-yung-vamp-i-need-more-blood-vol-1"
+    },
+    {
+      "pos": "phonk-6",
+      "generos": [
+        "phonk"
+      ],
+      "artista": "$uicideboy$",
+      "titulo": "I Want to Die in New Orleans",
+      "fonte": "https://en.wikipedia.org/wiki/Phonk",
+      "album": "suicideboys-i-want-to-die-in-new-orleans"
+    },
+    {
+      "pos": "phonk-7",
+      "generos": [
+        "phonk"
+      ],
+      "artista": "Freddie Dredd",
+      "titulo": "Freddie’s Inferno",
+      "fonte": "https://en.wikipedia.org/wiki/Phonk",
+      "album": "freddie-dredd-freddies-inferno"
+    },
+    {
+      "pos": "drill-6",
+      "generos": [
+        "drill"
+      ],
+      "artista": "Fredo Santana",
+      "titulo": "Trappin Ain’t Dead",
+      "fonte": "https://en.wikipedia.org/wiki/Drill_music",
+      "album": "fredo-santana-trappin-aint-dead"
+    },
+    {
+      "pos": "drill-7",
+      "generos": [
+        "drill"
+      ],
+      "artista": "Polo G",
+      "titulo": "Die a Legend",
+      "fonte": "https://en.wikipedia.org/wiki/Drill_music",
+      "album": "polo-g-die-a-legend"
+    },
+    {
+      "pos": "drill-8",
+      "generos": [
+        "drill"
+      ],
+      "artista": "Pop Smoke",
+      "titulo": "Shoot for the Stars, Aim for the Moon",
+      "fonte": "https://en.wikipedia.org/wiki/Drill_music",
+      "album": "pop-smoke-shoot-for-the-stars-aim-for-the-moon"
+    },
+    {
+      "pos": "drill-9",
+      "generos": [
+        "drill"
+      ],
+      "artista": "Fivio Foreign",
+      "titulo": "B.I.B.L.E.",
+      "fonte": "https://en.wikipedia.org/wiki/Drill_music",
+      "album": "fivio-foreign-bible"
+    },
+    {
+      "pos": "salsa-1",
+      "generos": [
+        "salsa"
+      ],
+      "artista": "Willie Colón & Rubén Blades",
+      "titulo": "Siembra",
+      "fonte": "https://en.wikipedia.org/wiki/Salsa_music",
+      "album": "willie-colon-and-ruben-blades-siembra"
+    },
+    {
+      "pos": "salsa-2",
+      "generos": [
+        "salsa"
+      ],
+      "artista": "Celia Cruz & Johnny Pacheco",
+      "titulo": "Celia & Johnny",
+      "fonte": "https://en.wikipedia.org/wiki/Salsa_music",
+      "album": "celia-cruz-and-johnny-pacheco-celia-and-johnny"
+    },
+    {
+      "pos": "salsa-3",
+      "generos": [
+        "salsa"
+      ],
+      "artista": "Héctor Lavoe",
+      "titulo": "La voz",
+      "fonte": "https://en.wikipedia.org/wiki/Salsa_music",
+      "album": "hector-lavoe-la-voz"
+    },
+    {
+      "pos": "salsa-4",
+      "generos": [
+        "salsa"
+      ],
+      "artista": "Willie Colón",
+      "titulo": "El malo",
+      "fonte": "https://en.wikipedia.org/wiki/Salsa_music",
+      "album": "willie-colon-el-malo"
+    },
+    {
+      "pos": "salsa-5",
+      "generos": [
+        "salsa"
+      ],
+      "artista": "Eddie Palmieri",
+      "titulo": "The Sun of Latin Music",
+      "fonte": "https://en.wikipedia.org/wiki/Salsa_music",
+      "album": "eddie-palmieri-the-sun-of-latin-music"
+    },
+    {
+      "pos": "salsa-6",
+      "generos": [
+        "salsa"
+      ],
+      "artista": "Ray Barretto",
+      "titulo": "Indestructible",
+      "fonte": "https://en.wikipedia.org/wiki/Salsa_music",
+      "album": "ray-barretto-indestructible"
+    },
+    {
+      "pos": "salsa-7",
+      "generos": [
+        "salsa"
+      ],
+      "artista": "Joe Arroyo y La Verdad",
+      "titulo": "Musa original",
+      "fonte": "https://en.wikipedia.org/wiki/Salsa_music",
+      "album": "joe-arroyo-y-la-verdad-musa-original"
+    },
+    {
+      "pos": "salsa-8",
+      "generos": [
+        "salsa"
+      ],
+      "artista": "Grupo Niche",
+      "titulo": "Cielo de tambores",
+      "fonte": "https://en.wikipedia.org/wiki/Salsa_music",
+      "album": "grupo-niche-cielo-de-tambores"
+    },
+    {
+      "pos": "salsa-9",
+      "generos": [
+        "salsa"
+      ],
+      "artista": "Marc Anthony",
+      "titulo": "Todo a su tiempo",
+      "fonte": "https://en.wikipedia.org/wiki/Salsa_music",
+      "album": "marc-anthony-todo-a-su-tiempo"
+    },
+    {
+      "pos": "cumbia-1",
+      "generos": [
+        "cumbia"
+      ],
+      "artista": "Lucho Bermúdez y Matilde Díaz",
+      "titulo": "San Fernando y otros éxitos inolvidables de Lucho Bermúdez y Matilde Díaz",
+      "fonte": "https://pt.wikipedia.org/wiki/C%C3%BAmbia",
+      "album": "lucho-bermudez-y-matilde-diaz-san-fernando-y-otros-exitos-inolvidables-de-lucho-bermudez-y-matilde-diaz"
+    },
+    {
+      "pos": "cumbia-2",
+      "generos": [
+        "cumbia"
+      ],
+      "artista": "Los Corraleros de Majagual",
+      "titulo": "Alegre Majagual",
+      "fonte": "https://pt.wikipedia.org/wiki/C%C3%BAmbia",
+      "album": "los-corraleros-de-majagual-alegre-majagual"
+    },
+    {
+      "pos": "cumbia-3",
+      "generos": [
+        "cumbia"
+      ],
+      "artista": "Los Wawancó",
+      "titulo": "Cumbias! Con Los Wawancó",
+      "fonte": "https://pt.wikipedia.org/wiki/C%C3%BAmbia",
+      "album": "los-wawanco-cumbias-con-los-wawanco"
+    },
+    {
+      "pos": "cumbia-4",
+      "generos": [
+        "cumbia"
+      ],
+      "artista": "Lisandro Meza",
+      "titulo": "Solo cumbias",
+      "fonte": "https://pt.wikipedia.org/wiki/C%C3%BAmbia",
+      "album": "lisandro-meza-solo-cumbias"
+    },
+    {
+      "pos": "cumbia-5",
+      "generos": [
+        "cumbia"
+      ],
+      "artista": "Totó la Momposina y sus Tambores",
+      "titulo": "La candela viva",
+      "fonte": "https://pt.wikipedia.org/wiki/C%C3%BAmbia",
+      "album": "toto-la-momposina-y-sus-tambores-la-candela-viva"
+    },
+    {
+      "pos": "cumbia-6",
+      "generos": [
+        "cumbia"
+      ],
+      "artista": "Los Gaiteros de San Jacinto",
+      "titulo": "Un fuego de sangre pura",
+      "fonte": "https://pt.wikipedia.org/wiki/C%C3%BAmbia",
+      "album": "los-gaiteros-de-san-jacinto-un-fuego-de-sangre-pura"
+    },
+    {
+      "pos": "cumbia-7",
+      "generos": [
+        "cumbia"
+      ],
+      "artista": "Los Mirlos",
+      "titulo": "El sonido selvático",
+      "fonte": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
+      "album": "los-mirlos-el-sonido-selvatico"
+    },
+    {
+      "pos": "cumbia-8",
+      "generos": [
+        "cumbia"
+      ],
+      "artista": "La Sonora Dinamita",
+      "titulo": "El meneíto",
+      "fonte": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
+      "album": "la-sonora-dinamita-el-meneito"
+    },
+    {
+      "pos": "tango-1",
+      "generos": [
+        "tango"
+      ],
+      "artista": "Carlos Gardel",
+      "titulo": "Su obra integral, volumen 1: Su Buenos Aires querido",
+      "fonte": "https://en.wikipedia.org/wiki/Tango_music",
+      "album": "carlos-gardel-su-obra-integral-volumen-1-su-buenos-aires-querido"
+    },
+    {
+      "pos": "tango-2",
+      "generos": [
+        "tango"
+      ],
+      "artista": "Aníbal Troilo",
+      "titulo": "El inmortal Pichuco",
+      "fonte": "https://en.wikipedia.org/wiki/Tango_music",
+      "album": "anibal-troilo-el-inmortal-pichuco"
+    },
+    {
+      "pos": "tango-3",
+      "generos": [
+        "tango"
+      ],
+      "artista": "Osvaldo Pugliese",
+      "titulo": "Recuerdo 1944-1945",
+      "fonte": "https://en.wikipedia.org/wiki/Tango_music",
+      "album": "osvaldo-pugliese-recuerdo-1944-1945"
+    },
+    {
+      "pos": "tango-4",
+      "generos": [
+        "tango"
+      ],
+      "artista": "Astor Piazzolla",
+      "titulo": "Libertango",
+      "fonte": "https://en.wikipedia.org/wiki/Tango_music",
+      "album": "astor-piazzolla-libertango"
+    },
+    {
+      "pos": "tango-5",
+      "generos": [
+        "tango"
+      ],
+      "artista": "Astor Piazzolla",
+      "titulo": "Tango: Zero Hour",
+      "fonte": "https://en.wikipedia.org/wiki/Tango_music",
+      "album": "astor-piazzolla-tango-zero-hour"
+    },
+    {
+      "pos": "tango-6",
+      "generos": [
+        "tango"
+      ],
+      "artista": "Astor Piazzolla",
+      "titulo": "The Rough Dancer and the Cyclical Night (Tango Apasionado)",
+      "fonte": "https://en.wikipedia.org/wiki/Tango_music",
+      "album": "astor-piazzolla-the-rough-dancer-and-the-cyclical-night-tango-apasionado"
+    },
+    {
+      "pos": "tango-7",
+      "generos": [
+        "tango"
+      ],
+      "artista": "Gotan Project",
+      "titulo": "La revancha del tango",
+      "fonte": "https://en.wikipedia.org/wiki/Tango_music",
+      "album": "gotan-project-la-revancha-del-tango"
+    },
+    {
+      "pos": "tango-8",
+      "generos": [
+        "tango"
+      ],
+      "artista": "Bajofondo Tango Club",
+      "titulo": "Bajofondo Tango Club",
+      "fonte": "https://en.wikipedia.org/wiki/Tango_music",
+      "album": "bajofondo-tango-club-bajofondo-tango-club"
+    },
+    {
+      "pos": "dub-1",
+      "generos": [
+        "dub"
+      ],
+      "artista": "Augustus Pablo",
+      "titulo": "King Tubbys Meets Rockers Uptown",
+      "fonte": "https://en.wikipedia.org/wiki/Dub_music",
+      "album": "augustus-pablo-king-tubbys-meets-rockers-uptown"
+    },
+    {
+      "pos": "dub-2",
+      "generos": [
+        "dub"
+      ],
+      "artista": "The Upsetters",
+      "titulo": "Blackboard Jungle Dub",
+      "fonte": "https://en.wikipedia.org/wiki/Dub_music",
+      "album": "the-upsetters-blackboard-jungle-dub"
+    },
+    {
+      "pos": "dub-3",
+      "generos": [
+        "dub"
+      ],
+      "artista": "Scientist",
+      "titulo": "Scientist Rids the World of the Evil Curse of the Vampires",
+      "fonte": "https://en.wikipedia.org/wiki/Dub_music",
+      "album": "scientist-scientist-rids-the-world-of-the-evil-curse-of-the-vampires"
+    },
+    {
+      "pos": "dancehall-1",
+      "generos": [
+        "dancehall"
+      ],
+      "artista": "Sister Nancy",
+      "titulo": "One, Two",
+      "fonte": "https://en.wikipedia.org/wiki/Dancehall",
+      "album": "sister-nancy-one-two"
+    },
+    {
+      "pos": "dancehall-2",
+      "generos": [
+        "dancehall"
+      ],
+      "artista": "Yellowman",
+      "titulo": "Zungguzungguguzungguzeng!",
+      "fonte": "https://en.wikipedia.org/wiki/Dancehall",
+      "album": "yellowman-zungguzungguguzungguzeng"
+    },
+    {
+      "pos": "dancehall-3",
+      "generos": [
+        "dancehall"
+      ],
+      "artista": "Barrington Levy",
+      "titulo": "Here I Come",
+      "fonte": "https://en.wikipedia.org/wiki/Dancehall",
+      "album": "barrington-levy-here-i-come"
+    },
+    {
+      "pos": "dancehall-4",
+      "generos": [
+        "dancehall"
+      ],
+      "artista": "Wayne Smith",
+      "titulo": "Sleng Teng",
+      "fonte": "https://en.wikipedia.org/wiki/Dancehall",
+      "album": "wayne-smith-sleng-teng"
+    },
+    {
+      "pos": "dancehall-5",
+      "generos": [
+        "dancehall"
+      ],
+      "artista": "Shabba Ranks",
+      "titulo": "As Raw as Ever",
+      "fonte": "https://en.wikipedia.org/wiki/Dancehall",
+      "album": "shabba-ranks-as-raw-as-ever"
+    },
+    {
+      "pos": "dancehall-6",
+      "generos": [
+        "dancehall"
+      ],
+      "artista": "Super Cat",
+      "titulo": "Don Dada",
+      "fonte": "https://en.wikipedia.org/wiki/Dancehall",
+      "album": "super-cat-don-dada"
+    },
+    {
+      "pos": "dancehall-7",
+      "generos": [
+        "dancehall"
+      ],
+      "artista": "Buju Banton",
+      "titulo": "Mr. Mention",
+      "fonte": "https://en.wikipedia.org/wiki/Dancehall",
+      "album": "buju-banton-mr-mention"
+    },
+    {
+      "pos": "dancehall-8",
+      "generos": [
+        "dancehall"
+      ],
+      "artista": "Beenie Man",
+      "titulo": "Art and Life",
+      "fonte": "https://en.wikipedia.org/wiki/Dancehall",
+      "album": "beenie-man-art-and-life"
+    },
+    {
+      "pos": "dancehall-9",
+      "generos": [
+        "dancehall"
+      ],
+      "artista": "Sean Paul",
+      "titulo": "Dutty Rock",
+      "fonte": "https://en.wikipedia.org/wiki/Dancehall",
+      "album": "sean-paul-dutty-rock"
+    },
+    {
+      "pos": "ska-1",
+      "generos": [
+        "ska"
+      ],
+      "artista": "Prince Buster",
+      "titulo": "I Feel the Spirit",
+      "fonte": "https://en.wikipedia.org/wiki/Ska",
+      "album": "prince-buster-i-feel-the-spirit"
+    },
+    {
+      "pos": "ska-2",
+      "generos": [
+        "ska"
+      ],
+      "artista": "The Specials",
+      "titulo": "The Specials",
+      "fonte": "https://en.wikipedia.org/wiki/Ska",
+      "album": "the-specials-the-specials"
+    },
+    {
+      "pos": "afrobeat-1",
+      "generos": [
+        "afrobeat"
+      ],
+      "artista": "Femi Kuti",
+      "titulo": "Shoki Shoki",
+      "fonte": "https://en.wikipedia.org/wiki/Afrobeat",
+      "album": "femi-kuti-shoki-shoki"
+    },
+    {
+      "pos": "afrobeat-2",
+      "generos": [
+        "afrobeat"
+      ],
+      "artista": "Antibalas",
+      "titulo": "Who Is This America?",
+      "fonte": "https://en.wikipedia.org/wiki/Afrobeat",
+      "album": "antibalas-who-is-this-america"
+    },
+    {
+      "pos": "afrobeat-3",
+      "generos": [
+        "afrobeat"
+      ],
+      "artista": "Seun Kuti",
+      "titulo": "From Africa with Fury: Rise",
+      "fonte": "https://en.wikipedia.org/wiki/Afrobeat",
+      "album": "seun-kuti-from-africa-with-fury-rise"
+    },
+    {
+      "pos": "rockabilly-1",
+      "generos": [
+        "rockabilly"
+      ],
+      "artista": "Elvis Presley",
+      "titulo": "Elvis Presley",
+      "fonte": "https://en.wikipedia.org/wiki/Rockabilly",
+      "album": "elvis-presley-elvis-presley"
+    },
+    {
+      "pos": "rockabilly-2",
+      "generos": [
+        "rockabilly"
+      ],
+      "artista": "Gene Vincent",
+      "titulo": "Bluejean Bop!",
+      "fonte": "https://en.wikipedia.org/wiki/Rockabilly",
+      "album": "gene-vincent-bluejean-bop"
+    },
+    {
+      "pos": "rockabilly-3",
+      "generos": [
+        "rockabilly"
+      ],
+      "artista": "Johnny Burnette and the Rock 'n Roll Trio",
+      "titulo": "Johnny Burnette and the Rock 'n Roll Trio",
+      "fonte": "https://en.wikipedia.org/wiki/Rockabilly",
+      "album": "johnny-burnette-and-the-rock-n-roll-trio-johnny-burnette-and-the-rock-n-roll-trio"
+    },
+    {
+      "pos": "rockabilly-4",
+      "generos": [
+        "rockabilly"
+      ],
+      "artista": "Eddie Cochran",
+      "titulo": "Singin' to My Baby",
+      "fonte": "https://en.wikipedia.org/wiki/Rockabilly",
+      "album": "eddie-cochran-singin-to-my-baby"
+    },
+    {
+      "pos": "rockabilly-5",
+      "generos": [
+        "rockabilly"
+      ],
+      "artista": "Stray Cats",
+      "titulo": "Stray Cats",
+      "fonte": "https://en.wikipedia.org/wiki/Rockabilly",
+      "album": "stray-cats-stray-cats"
+    },
+    {
+      "pos": "electro-swing-1",
+      "generos": [
+        "electro-swing"
+      ],
+      "artista": "Waldeck",
+      "titulo": "Ballroom Stories",
+      "fonte": "https://en.wikipedia.org/wiki/Electro_swing",
+      "album": "waldeck-ballroom-stories"
+    },
+    {
+      "pos": "electro-swing-2",
+      "generos": [
+        "electro-swing"
+      ],
+      "artista": "Caro Emerald",
+      "titulo": "Deleted Scenes from the Cutting Room Floor",
+      "fonte": "https://en.wikipedia.org/wiki/Electro_swing",
+      "album": "caro-emerald-deleted-scenes-from-the-cutting-room-floor"
+    },
+    {
+      "pos": "electro-swing-3",
+      "generos": [
+        "electro-swing"
+      ],
+      "artista": "The Electric Swing Circus",
+      "titulo": "The Electric Swing Circus",
+      "fonte": "https://en.wikipedia.org/wiki/Electro_swing",
+      "album": "the-electric-swing-circus-the-electric-swing-circus"
+    },
+    {
+      "pos": "disco-1",
+      "generos": [
+        "disco"
+      ],
+      "artista": "Donna Summer",
+      "titulo": "Bad Girls",
+      "fonte": "https://en.wikipedia.org/wiki/Disco",
+      "album": "donna-summer-bad-girls"
+    },
+    {
+      "pos": "disco-2",
+      "generos": [
+        "disco"
+      ],
+      "artista": "Chic",
+      "titulo": "C'est Chic",
+      "fonte": "https://en.wikipedia.org/wiki/Disco",
+      "album": "chic-cest-chic"
+    },
+    {
+      "pos": "disco-3",
+      "generos": [
+        "disco"
+      ],
+      "artista": "Chic",
+      "titulo": "Risqué",
+      "fonte": "https://en.wikipedia.org/wiki/Disco",
+      "album": "chic-risque"
+    },
+    {
+      "pos": "disco-4",
+      "generos": [
+        "disco"
+      ],
+      "artista": "Giorgio Moroder",
+      "titulo": "From Here to Eternity",
+      "fonte": "https://en.wikipedia.org/wiki/Disco",
+      "album": "giorgio-moroder-from-here-to-eternity"
+    },
+    {
+      "pos": "disco-5",
+      "generos": [
+        "disco"
+      ],
+      "artista": "Various Artists",
+      "titulo": "Saturday Night Fever: The Original Movie Sound Track",
+      "fonte": "https://pt.wikipedia.org/wiki/M%C3%BAsica_disco",
+      "album": "bee-gees-saturday-night-fever"
+    },
+    {
+      "pos": "disco-6",
+      "generos": [
+        "disco"
+      ],
+      "artista": "Michael Jackson",
+      "titulo": "Off the Wall",
+      "fonte": "https://pt.wikipedia.org/wiki/M%C3%BAsica_disco",
+      "album": "michael-jackson-off-the-wall"
+    },
+    {
+      "pos": "disco-7",
+      "generos": [
+        "disco"
+      ],
+      "artista": "Gloria Gaynor",
+      "titulo": "Never Can Say Goodbye",
+      "fonte": "https://pt.wikipedia.org/wiki/M%C3%BAsica_disco",
+      "album": "gloria-gaynor-never-can-say-goodbye"
+    },
+    {
+      "pos": "disco-8",
+      "generos": [
+        "disco"
+      ],
+      "artista": "KC and the Sunshine Band",
+      "titulo": "KC and the Sunshine Band",
+      "fonte": "https://pt.wikipedia.org/wiki/M%C3%BAsica_disco",
+      "album": "kc-and-the-sunshine-band-kc-and-the-sunshine-band"
+    },
+    {
+      "pos": "disco-9",
+      "generos": [
+        "disco"
+      ],
+      "artista": "Earth, Wind & Fire",
+      "titulo": "I Am",
+      "fonte": "https://pt.wikipedia.org/wiki/M%C3%BAsica_disco",
+      "album": "earth-wind-and-fire-i-am"
+    },
+    {
+      "pos": "neo-soul-1",
+      "generos": [
+        "neo-soul"
+      ],
+      "artista": "D'Angelo",
+      "titulo": "Brown Sugar",
+      "fonte": "https://en.wikipedia.org/wiki/Neo_soul",
+      "album": "dangelo-brown-sugar"
+    },
+    {
+      "pos": "neo-soul-2",
+      "generos": [
+        "neo-soul"
+      ],
+      "artista": "D'Angelo",
+      "titulo": "Voodoo",
+      "fonte": "https://en.wikipedia.org/wiki/Neo_soul",
+      "album": "dangelo-voodoo"
+    },
+    {
+      "pos": "neo-soul-3",
+      "generos": [
+        "neo-soul"
+      ],
+      "artista": "Erykah Badu",
+      "titulo": "Baduizm",
+      "fonte": "https://en.wikipedia.org/wiki/Neo_soul",
+      "album": "erykah-badu-baduizm"
+    },
+    {
+      "pos": "neo-soul-4",
+      "generos": [
+        "neo-soul"
+      ],
+      "artista": "Erykah Badu",
+      "titulo": "Mama's Gun",
+      "fonte": "https://en.wikipedia.org/wiki/Neo_soul",
+      "album": "erykah-badu-mamas-gun"
+    },
+    {
+      "pos": "neo-soul-5",
+      "generos": [
+        "neo-soul"
+      ],
+      "artista": "Maxwell",
+      "titulo": "Maxwell's Urban Hang Suite",
+      "fonte": "https://en.wikipedia.org/wiki/Neo_soul",
+      "album": "maxwell-maxwells-urban-hang-suite"
+    },
+    {
+      "pos": "neo-soul-6",
+      "generos": [
+        "neo-soul"
+      ],
+      "artista": "Lauryn Hill",
+      "titulo": "The Miseducation of Lauryn Hill",
+      "fonte": "https://en.wikipedia.org/wiki/Neo_soul",
+      "album": "lauryn-hill-the-miseducation-of-lauryn-hill"
+    },
+    {
+      "pos": "neo-soul-7",
+      "generos": [
+        "neo-soul"
+      ],
+      "artista": "Jill Scott",
+      "titulo": "Who Is Jill Scott? Words and Sounds Vol. 1",
+      "fonte": "https://en.wikipedia.org/wiki/Neo_soul",
+      "album": "jill-scott-who-is-jill-scott-words-and-sounds-vol-1"
+    },
+    {
+      "pos": "neo-soul-8",
+      "generos": [
+        "neo-soul"
+      ],
+      "artista": "Angie Stone",
+      "titulo": "Black Diamond",
+      "fonte": "https://en.wikipedia.org/wiki/Neo_soul",
+      "album": "angie-stone-black-diamond"
+    },
+    {
+      "pos": "neo-soul-9",
+      "generos": [
+        "neo-soul"
+      ],
+      "artista": "Musiq Soulchild",
+      "titulo": "Aijuswanaseing",
+      "fonte": "https://en.wikipedia.org/wiki/Neo_soul",
+      "album": "musiq-soulchild-aijuswanaseing"
+    },
+    {
+      "pos": "neo-soul-10",
+      "generos": [
+        "neo-soul"
+      ],
+      "artista": "India.Arie",
+      "titulo": "Acoustic Soul",
+      "fonte": "https://en.wikipedia.org/wiki/Neo_soul",
+      "album": "indiaarie-acoustic-soul"
+    },
+    {
+      "pos": "neo-soul-11",
+      "generos": [
+        "neo-soul"
+      ],
+      "artista": "Alicia Keys",
+      "titulo": "Songs in A Minor",
+      "fonte": "https://en.wikipedia.org/wiki/Neo_soul",
+      "album": "alicia-keys-songs-in-a-minor"
+    },
+    {
+      "pos": "contemporary-r-and-b-1",
+      "generos": [
+        "contemporary-r-and-b"
+      ],
+      "artista": "Whitney Houston",
+      "titulo": "Whitney Houston",
+      "fonte": "https://en.wikipedia.org/wiki/Contemporary_R%26B",
+      "album": "whitney-houston-whitney-houston"
+    },
+    {
+      "pos": "contemporary-r-and-b-2",
+      "generos": [
+        "contemporary-r-and-b"
+      ],
+      "artista": "Janet Jackson",
+      "titulo": "Control",
+      "fonte": "https://en.wikipedia.org/wiki/Contemporary_R%26B",
+      "album": "janet-jackson-control"
+    },
+    {
+      "pos": "contemporary-r-and-b-3",
+      "generos": [
+        "contemporary-r-and-b"
+      ],
+      "artista": "Mary J. Blige",
+      "titulo": "What's the 411?",
+      "fonte": "https://en.wikipedia.org/wiki/Contemporary_R%26B",
+      "album": "mary-j-blige-whats-the-411"
+    },
+    {
+      "pos": "contemporary-r-and-b-4",
+      "generos": [
+        "contemporary-r-and-b"
+      ],
+      "artista": "TLC",
+      "titulo": "CrazySexyCool",
+      "fonte": "https://en.wikipedia.org/wiki/Contemporary_R%26B",
+      "album": "tlc-crazysexycool"
+    },
+    {
+      "pos": "contemporary-r-and-b-5",
+      "generos": [
+        "contemporary-r-and-b"
+      ],
+      "artista": "Boyz II Men",
+      "titulo": "II",
+      "fonte": "https://en.wikipedia.org/wiki/Contemporary_R%26B",
+      "album": "boyz-ii-men-ii"
+    },
+    {
+      "pos": "contemporary-r-and-b-6",
+      "generos": [
+        "contemporary-r-and-b"
+      ],
+      "artista": "Aaliyah",
+      "titulo": "Aaliyah",
+      "fonte": "https://en.wikipedia.org/wiki/Contemporary_R%26B",
+      "album": "aaliyah-aaliyah"
+    },
+    {
+      "pos": "contemporary-r-and-b-7",
+      "generos": [
+        "contemporary-r-and-b"
+      ],
+      "artista": "Beyoncé",
+      "titulo": "Dangerously in Love",
+      "fonte": "https://en.wikipedia.org/wiki/Contemporary_R%26B",
+      "album": "beyonce-dangerously-in-love"
+    },
+    {
+      "pos": "contemporary-r-and-b-8",
+      "generos": [
+        "contemporary-r-and-b"
+      ],
+      "artista": "Usher",
+      "titulo": "Confessions",
+      "fonte": "https://en.wikipedia.org/wiki/Contemporary_R%26B",
+      "album": "usher-confessions"
+    },
+    {
+      "pos": "contemporary-r-and-b-9",
+      "generos": [
+        "contemporary-r-and-b"
+      ],
+      "artista": "Mariah Carey",
+      "titulo": "The Emancipation of Mimi",
+      "fonte": "https://en.wikipedia.org/wiki/Contemporary_R%26B",
+      "album": "mariah-carey-the-emancipation-of-mimi"
+    },
+    {
+      "pos": "gospel-1",
+      "generos": [
+        "gospel"
+      ],
+      "artista": "Mahalia Jackson",
+      "titulo": "The World's Greatest Gospel Singer",
+      "fonte": "https://en.wikipedia.org/wiki/Gospel_music",
+      "album": "mahalia-jackson-the-worlds-greatest-gospel-singer"
+    },
+    {
+      "pos": "gospel-2",
+      "generos": [
+        "gospel"
+      ],
+      "artista": "Sister Rosetta Tharpe",
+      "titulo": "Gospel Train",
+      "fonte": "https://en.wikipedia.org/wiki/Gospel_music",
+      "album": "sister-rosetta-tharpe-gospel-train"
+    },
+    {
+      "pos": "gospel-3",
+      "generos": [
+        "gospel"
+      ],
+      "artista": "The Soul Stirrers",
+      "titulo": "Jesus Be a Fence Around Me",
+      "fonte": "https://en.wikipedia.org/wiki/Traditional_black_gospel",
+      "album": "the-soul-stirrers-jesus-be-a-fence-around-me"
+    },
+    {
+      "pos": "gospel-4",
+      "generos": [
+        "gospel"
+      ],
+      "artista": "The Swan Silvertones",
+      "titulo": "Saviour Pass Me Not",
+      "fonte": "https://en.wikipedia.org/wiki/Traditional_black_gospel",
+      "album": "the-swan-silvertones-saviour-pass-me-not"
+    },
+    {
+      "pos": "gospel-5",
+      "generos": [
+        "gospel"
+      ],
+      "artista": "James Cleveland",
+      "titulo": "Peace Be Still",
+      "fonte": "https://en.wikipedia.org/wiki/Gospel_music",
+      "album": "james-cleveland-peace-be-still"
+    },
+    {
+      "pos": "gospel-6",
+      "generos": [
+        "gospel"
+      ],
+      "artista": "Andraé Crouch and the Disciples",
+      "titulo": "Take the Message Everywhere",
+      "fonte": "https://en.wikipedia.org/wiki/Gospel_music",
+      "album": "andrae-crouch-and-the-disciples-take-the-message-everywhere"
+    },
+    {
+      "pos": "gospel-7",
+      "generos": [
+        "gospel"
+      ],
+      "artista": "The Edwin Hawkins Singers",
+      "titulo": "Let Us Go into the House of the Lord",
+      "fonte": "https://en.wikipedia.org/wiki/Gospel_music",
+      "album": "the-edwin-hawkins-singers-let-us-go-into-the-house-of-the-lord"
+    },
+    {
+      "pos": "gospel-8",
+      "generos": [
+        "gospel"
+      ],
+      "artista": "Aretha Franklin",
+      "titulo": "Amazing Grace",
+      "fonte": "https://en.wikipedia.org/wiki/Gospel_music",
+      "album": "aretha-franklin-amazing-grace"
+    },
+    {
+      "pos": "gospel-9",
+      "generos": [
+        "gospel"
+      ],
+      "artista": "Kirk Franklin",
+      "titulo": "The Nu Nation Project",
+      "fonte": "https://en.wikipedia.org/wiki/Gospel_music",
+      "album": "kirk-franklin-the-nu-nation-project"
+    },
+    {
+      "pos": "gospel-10",
+      "generos": [
+        "gospel"
+      ],
+      "artista": "The Blind Boys of Alabama",
+      "titulo": "Spirit of the Century",
+      "fonte": "https://en.wikipedia.org/wiki/Gospel_music",
+      "album": "the-blind-boys-of-alabama-spirit-of-the-century"
+    },
+    {
+      "pos": "darkwave-1",
+      "generos": [
+        "darkwave"
+      ],
+      "artista": "Anne Clark",
+      "titulo": "Changing Places",
+      "fonte": "https://en.wikipedia.org/wiki/Dark_wave",
+      "album": "anne-clark-changing-places"
+    },
+    {
+      "pos": "darkwave-2",
+      "generos": [
+        "darkwave"
+      ],
+      "artista": "Dead Can Dance",
+      "titulo": "Dead Can Dance",
+      "fonte": "https://en.wikipedia.org/wiki/Dark_wave",
+      "album": "dead-can-dance-dead-can-dance"
+    },
+    {
+      "pos": "darkwave-3",
+      "generos": [
+        "darkwave"
+      ],
+      "artista": "Cocteau Twins",
+      "titulo": "Treasure",
+      "fonte": "https://en.wikipedia.org/wiki/Dark_wave",
+      "album": "cocteau-twins-treasure"
+    },
+    {
+      "pos": "darkwave-4",
+      "generos": [
+        "darkwave"
+      ],
+      "artista": "Clan of Xymox",
+      "titulo": "Clan of Xymox",
+      "fonte": "https://en.wikipedia.org/wiki/Dark_wave",
+      "album": "clan-of-xymox-clan-of-xymox"
+    },
+    {
+      "pos": "darkwave-5",
+      "generos": [
+        "darkwave"
+      ],
+      "artista": "Clan of Xymox",
+      "titulo": "Medusa",
+      "fonte": "https://en.wikipedia.org/wiki/Dark_wave",
+      "album": "clan-of-xymox-medusa"
+    },
+    {
+      "pos": "darkwave-6",
+      "generos": [
+        "darkwave"
+      ],
+      "artista": "Deine Lakaien",
+      "titulo": "Dark Star",
+      "fonte": "https://en.wikipedia.org/wiki/Dark_wave",
+      "album": "deine-lakaien-dark-star"
+    },
+    {
+      "pos": "darkwave-7",
+      "generos": [
+        "darkwave"
+      ],
+      "artista": "Lycia",
+      "titulo": "A Day in the Stark Corner",
+      "fonte": "https://en.wikipedia.org/wiki/Dark_wave",
+      "album": "lycia-a-day-in-the-stark-corner"
+    },
+    {
+      "pos": "darkwave-8",
+      "generos": [
+        "darkwave"
+      ],
+      "artista": "She Past Away",
+      "titulo": "Belirdi Gece",
+      "fonte": "https://en.wikipedia.org/wiki/Dark_wave",
+      "album": "she-past-away-belirdi-gece"
+    },
+    {
+      "pos": "darkwave-9",
+      "generos": [
+        "darkwave"
+      ],
+      "artista": "Drab Majesty",
+      "titulo": "The Demonstration",
+      "fonte": "https://en.wikipedia.org/wiki/Dark_wave",
+      "album": "drab-majesty-the-demonstration"
+    },
+    {
+      "pos": "darkwave-10",
+      "generos": [
+        "darkwave"
+      ],
+      "artista": "Boy Harsher",
+      "titulo": "Careful",
+      "fonte": "https://en.wikipedia.org/wiki/Dark_wave",
+      "album": "boy-harsher-careful"
+    },
+    {
+      "pos": "sunshine-pop-1",
+      "generos": [
+        "sunshine-pop"
+      ],
+      "artista": "The Mamas & the Papas",
+      "titulo": "If You Can Believe Your Eyes and Ears",
+      "fonte": "https://en.wikipedia.org/wiki/Sunshine_pop",
+      "album": "the-mamas-and-the-papas-if-you-can-believe-your-eyes-and-ears"
+    },
+    {
+      "pos": "sunshine-pop-2",
+      "generos": [
+        "sunshine-pop"
+      ],
+      "artista": "The Association",
+      "titulo": "Insight Out",
+      "fonte": "https://en.wikipedia.org/wiki/Sunshine_pop",
+      "album": "the-association-insight-out"
+    },
+    {
+      "pos": "sunshine-pop-3",
+      "generos": [
+        "sunshine-pop"
+      ],
+      "artista": "The 5th Dimension",
+      "titulo": "Up, Up and Away",
+      "fonte": "https://en.wikipedia.org/wiki/Sunshine_pop",
+      "album": "the-5th-dimension-up-up-and-away"
+    },
+    {
+      "pos": "sunshine-pop-4",
+      "generos": [
+        "sunshine-pop"
+      ],
+      "artista": "Harpers Bizarre",
+      "titulo": "Feelin' Groovy",
+      "fonte": "https://en.wikipedia.org/wiki/Sunshine_pop",
+      "album": "harpers-bizarre-feelin-groovy"
+    },
+    {
+      "pos": "sunshine-pop-5",
+      "generos": [
+        "sunshine-pop"
+      ],
+      "artista": "The Turtles",
+      "titulo": "Happy Together",
+      "fonte": "https://en.wikipedia.org/wiki/Sunshine_pop",
+      "album": "the-turtles-happy-together"
+    },
+    {
+      "pos": "sunshine-pop-6",
+      "generos": [
+        "sunshine-pop"
+      ],
+      "artista": "The Free Design",
+      "titulo": "Kites Are Fun",
+      "fonte": "https://en.wikipedia.org/wiki/Sunshine_pop",
+      "album": "the-free-design-kites-are-fun"
+    },
+    {
+      "pos": "sunshine-pop-7",
+      "generos": [
+        "sunshine-pop"
+      ],
+      "artista": "The Millennium",
+      "titulo": "Begin",
+      "fonte": "https://en.wikipedia.org/wiki/Sunshine_pop",
+      "album": "the-millennium-begin"
+    },
+    {
+      "pos": "sunshine-pop-8",
+      "generos": [
+        "sunshine-pop"
+      ],
+      "artista": "Sagittarius",
+      "titulo": "Present Tense",
+      "fonte": "https://en.wikipedia.org/wiki/Sunshine_pop",
+      "album": "sagittarius-present-tense"
+    },
+    {
+      "pos": "sunshine-pop-9",
+      "generos": [
+        "sunshine-pop"
+      ],
+      "artista": "Roger Nichols & the Small Circle of Friends",
+      "titulo": "Roger Nichols & the Small Circle of Friends",
+      "fonte": "https://en.wikipedia.org/wiki/Sunshine_pop",
+      "album": "roger-nichols-and-the-small-circle-of-friends-roger-nichols-and-the-small-circle-of-friends"
+    },
+    {
+      "pos": "bubblegum-pop-1",
+      "generos": [
+        "bubblegum-pop"
+      ],
+      "artista": "The Monkees",
+      "titulo": "The Monkees",
+      "fonte": "https://en.wikipedia.org/wiki/Bubblegum_music",
+      "album": "the-monkees-the-monkees"
+    },
+    {
+      "pos": "bubblegum-pop-2",
+      "generos": [
+        "bubblegum-pop"
+      ],
+      "artista": "The Lemon Pipers",
+      "titulo": "Green Tambourine",
+      "fonte": "https://en.wikipedia.org/wiki/Bubblegum_music",
+      "album": "the-lemon-pipers-green-tambourine"
+    },
+    {
+      "pos": "bubblegum-pop-3",
+      "generos": [
+        "bubblegum-pop"
+      ],
+      "artista": "1910 Fruitgum Company",
+      "titulo": "Simon Says",
+      "fonte": "https://en.wikipedia.org/wiki/Bubblegum_music",
+      "album": "1910-fruitgum-company-simon-says"
+    },
+    {
+      "pos": "bubblegum-pop-4",
+      "generos": [
+        "bubblegum-pop"
+      ],
+      "artista": "Ohio Express",
+      "titulo": "Chewy Chewy",
+      "fonte": "https://en.wikipedia.org/wiki/Bubblegum_music",
+      "album": "ohio-express-chewy-chewy"
+    },
+    {
+      "pos": "bubblegum-pop-5",
+      "generos": [
+        "bubblegum-pop"
+      ],
+      "artista": "The Archies",
+      "titulo": "Everything's Archie",
+      "fonte": "https://en.wikipedia.org/wiki/Bubblegum_music",
+      "album": "the-archies-everythings-archie"
+    },
+    {
+      "pos": "bubblegum-pop-6",
+      "generos": [
+        "bubblegum-pop"
+      ],
+      "artista": "Tommy Roe",
+      "titulo": "Dizzy",
+      "fonte": "https://en.wikipedia.org/wiki/Bubblegum_music",
+      "album": "tommy-roe-dizzy"
+    },
+    {
+      "pos": "bubblegum-pop-7",
+      "generos": [
+        "bubblegum-pop"
+      ],
+      "artista": "The Partridge Family",
+      "titulo": "The Partridge Family Album",
+      "fonte": "https://en.wikipedia.org/wiki/Bubblegum_music",
+      "album": "the-partridge-family-the-partridge-family-album"
+    },
+    {
+      "pos": "shibuya-kei-1",
+      "generos": [
+        "shibuya-kei"
+      ],
+      "artista": "Flipper's Guitar",
+      "titulo": "Camera Talk",
+      "fonte": "https://en.wikipedia.org/wiki/Shibuya-kei",
+      "album": "flippers-guitar-camera-talk"
+    },
+    {
+      "pos": "shibuya-kei-2",
+      "generos": [
+        "shibuya-kei"
+      ],
+      "artista": "Flipper's Guitar",
+      "titulo": "Doctor Head's World Tower",
+      "fonte": "https://en.wikipedia.org/wiki/Shibuya-kei",
+      "album": "flippers-guitar-doctor-heads-world-tower"
+    },
+    {
+      "pos": "shibuya-kei-3",
+      "generos": [
+        "shibuya-kei"
+      ],
+      "artista": "Kenji Ozawa",
+      "titulo": "Life",
+      "fonte": "https://en.wikipedia.org/wiki/Shibuya-kei",
+      "album": "kenji-ozawa-life"
+    },
+    {
+      "pos": "shibuya-kei-4",
+      "generos": [
+        "shibuya-kei"
+      ],
+      "artista": "Towa Tei",
+      "titulo": "Future Listening!",
+      "fonte": "https://en.wikipedia.org/wiki/Shibuya-kei",
+      "album": "towa-tei-future-listening"
+    },
+    {
+      "pos": "shibuya-kei-5",
+      "generos": [
+        "shibuya-kei"
+      ],
+      "artista": "Takako Minekawa",
+      "titulo": "Roomic Cube",
+      "fonte": "https://en.wikipedia.org/wiki/Shibuya-kei",
+      "album": "takako-minekawa-roomic-cube"
+    },
+    {
+      "pos": "shibuya-kei-6",
+      "generos": [
+        "shibuya-kei"
+      ],
+      "artista": "Fantastic Plastic Machine",
+      "titulo": "The Fantastic Plastic Machine",
+      "fonte": "https://en.wikipedia.org/wiki/Shibuya-kei",
+      "album": "fantastic-plastic-machine-the-fantastic-plastic-machine"
+    },
+    {
+      "pos": "shibuya-kei-7",
+      "generos": [
+        "shibuya-kei"
+      ],
+      "artista": "Kahimi Karie",
+      "titulo": "Larme de Crocodile",
+      "fonte": "https://en.wikipedia.org/wiki/Shibuya-kei",
+      "album": "kahimi-karie-larme-de-crocodile"
+    },
+    {
+      "pos": "teen-pop-1",
+      "generos": [
+        "teen-pop"
+      ],
+      "artista": "Debbie Gibson",
+      "titulo": "Out of the Blue",
+      "fonte": "https://en.wikipedia.org/wiki/Teen_pop",
+      "album": "debbie-gibson-out-of-the-blue"
+    },
+    {
+      "pos": "teen-pop-2",
+      "generos": [
+        "teen-pop"
+      ],
+      "artista": "New Kids on the Block",
+      "titulo": "Hangin' Tough",
+      "fonte": "https://en.wikipedia.org/wiki/Teen_pop",
+      "album": "new-kids-on-the-block-hangin-tough"
+    },
+    {
+      "pos": "teen-pop-3",
+      "generos": [
+        "teen-pop"
+      ],
+      "artista": "Spice Girls",
+      "titulo": "Spice",
+      "fonte": "https://en.wikipedia.org/wiki/Teen_pop",
+      "album": "spice-girls-spice"
+    },
+    {
+      "pos": "teen-pop-4",
+      "generos": [
+        "teen-pop"
+      ],
+      "artista": "Hanson",
+      "titulo": "Middle of Nowhere",
+      "fonte": "https://en.wikipedia.org/wiki/Teen_pop",
+      "album": "hanson-middle-of-nowhere"
+    },
+    {
+      "pos": "teen-pop-5",
+      "generos": [
+        "teen-pop"
+      ],
+      "artista": "Justin Bieber",
+      "titulo": "My World 2.0",
+      "fonte": "https://en.wikipedia.org/wiki/Teen_pop",
+      "album": "justin-bieber-my-world-20"
+    },
+    {
+      "pos": "hyperpop-1",
+      "generos": [
+        "hyperpop"
+      ],
+      "artista": "SOPHIE",
+      "titulo": "Product",
+      "fonte": "https://en.wikipedia.org/wiki/Hyperpop",
+      "album": "sophie-product"
+    },
+    {
+      "pos": "hyperpop-2",
+      "generos": [
+        "hyperpop"
+      ],
+      "artista": "Hannah Diamond",
+      "titulo": "Reflections",
+      "fonte": "https://en.wikipedia.org/wiki/Hyperpop",
+      "album": "hannah-diamond-reflections"
+    },
+    {
+      "pos": "hyperpop-3",
+      "generos": [
+        "hyperpop"
+      ],
+      "artista": "A. G. Cook",
+      "titulo": "Apple",
+      "fonte": "https://en.wikipedia.org/wiki/Hyperpop",
+      "album": "a-g-cook-apple"
+    },
+    {
+      "pos": "hyperpop-4",
+      "generos": [
+        "hyperpop"
+      ],
+      "artista": "100 gecs",
+      "titulo": "10,000 gecs",
+      "fonte": "https://en.wikipedia.org/wiki/Hyperpop",
+      "album": "100-gecs-10000-gecs"
+    },
+    {
+      "pos": "hyperpop-5",
+      "generos": [
+        "hyperpop"
+      ],
+      "artista": "Underscores",
+      "titulo": "Wallsocket",
+      "fonte": "https://en.wikipedia.org/wiki/Hyperpop",
+      "album": "underscores-wallsocket"
+    },
+    {
+      "pos": "bebop-6",
+      "generos": [
+        "bebop"
+      ],
+      "artista": "Charlie Parker",
+      "titulo": "Charlie Parker with Strings",
+      "fonte": "https://en.wikipedia.org/wiki/Bebop",
+      "album": "charlie-parker-charlie-parker-with-strings"
+    },
+    {
+      "pos": "bebop-7",
+      "generos": [
+        "bebop"
+      ],
+      "artista": "Fats Navarro",
+      "titulo": "The Fabulous Fats Navarro, Volume 1",
+      "fonte": "https://en.wikipedia.org/wiki/Bebop",
+      "album": "fats-navarro-the-fabulous-fats-navarro-volume-1"
+    },
+    {
+      "pos": "bebop-8",
+      "generos": [
+        "bebop"
+      ],
+      "artista": "Sonny Stitt",
+      "titulo": "Sonny Stitt/Bud Powell/J. J. Johnson",
+      "fonte": "https://en.wikipedia.org/wiki/Bebop",
+      "album": "sonny-stitt-sonny-stitt-bud-powell-j-j-johnson"
+    },
+    {
+      "pos": "cool-jazz-1",
+      "generos": [
+        "cool-jazz"
+      ],
+      "artista": "Chet Baker",
+      "titulo": "Chet Baker Sings",
+      "fonte": "https://en.wikipedia.org/wiki/Cool_jazz",
+      "album": "chet-baker-chet-baker-sings"
+    },
+    {
+      "pos": "modal-jazz-1",
+      "generos": [
+        "modal-jazz"
+      ],
+      "artista": "Wayne Shorter",
+      "titulo": "Speak No Evil",
+      "fonte": "https://en.wikipedia.org/wiki/Modal_jazz",
+      "album": "wayne-shorter-speak-no-evil"
+    },
+    {
+      "pos": "modal-jazz-2",
+      "generos": [
+        "modal-jazz"
+      ],
+      "artista": "McCoy Tyner",
+      "titulo": "The Real McCoy",
+      "fonte": "https://en.wikipedia.org/wiki/Modal_jazz",
+      "album": "mccoy-tyner-the-real-mccoy"
+    },
+    {
+      "pos": "soul-jazz-1",
+      "generos": [
+        "soul-jazz"
+      ],
+      "artista": "Cannonball Adderley",
+      "titulo": "Mercy, Mercy, Mercy! Live at \"The Club\"",
+      "fonte": "https://en.wikipedia.org/wiki/Soul_jazz",
+      "album": "cannonball-adderley-mercy-mercy-mercy-live-at-the-club"
+    },
+    {
+      "pos": "soul-jazz-2",
+      "generos": [
+        "soul-jazz"
+      ],
+      "artista": "Jimmy Smith",
+      "titulo": "Back at the Chicken Shack",
+      "fonte": "https://en.wikipedia.org/wiki/Soul_jazz",
+      "album": "jimmy-smith-back-at-the-chicken-shack"
+    },
+    {
+      "pos": "smooth-jazz-1",
+      "generos": [
+        "smooth-jazz"
+      ],
+      "artista": "Grover Washington Jr.",
+      "titulo": "Winelight",
+      "fonte": "https://en.wikipedia.org/wiki/Smooth_jazz",
+      "album": "grover-washington-jr-winelight"
+    },
+    {
+      "pos": "smooth-jazz-2",
+      "generos": [
+        "smooth-jazz"
+      ],
+      "artista": "Chuck Mangione",
+      "titulo": "Feels So Good",
+      "fonte": "https://en.wikipedia.org/wiki/Smooth_jazz",
+      "album": "chuck-mangione-feels-so-good"
+    },
+    {
+      "pos": "smooth-jazz-3",
+      "generos": [
+        "smooth-jazz"
+      ],
+      "artista": "Spyro Gyra",
+      "titulo": "Morning Dance",
+      "fonte": "https://en.wikipedia.org/wiki/Smooth_jazz",
+      "album": "spyro-gyra-morning-dance"
+    },
+    {
+      "pos": "smooth-jazz-4",
+      "generos": [
+        "smooth-jazz"
+      ],
+      "artista": "Kenny G",
+      "titulo": "Breathless",
+      "fonte": "https://en.wikipedia.org/wiki/Smooth_jazz",
+      "album": "kenny-g-breathless"
+    },
+    {
+      "pos": "third-stream-1",
+      "generos": [
+        "third-stream"
+      ],
+      "artista": "The Modern Jazz Quartet",
+      "titulo": "Third Stream Music",
+      "fonte": "https://en.wikipedia.org/wiki/Third_stream",
+      "album": "the-modern-jazz-quartet-third-stream-music"
+    },
+    {
+      "pos": "third-stream-2",
+      "generos": [
+        "third-stream"
+      ],
+      "artista": "John Lewis",
+      "titulo": "Jazz Abstractions",
+      "fonte": "https://en.wikipedia.org/wiki/Third_stream",
+      "album": "john-lewis-jazz-abstractions"
+    },
+    {
+      "pos": "third-stream-3",
+      "generos": [
+        "third-stream"
+      ],
+      "artista": "Stan Getz",
+      "titulo": "Focus",
+      "fonte": "https://en.wikipedia.org/wiki/Third_stream",
+      "album": "stan-getz-focus"
+    },
+    {
+      "pos": "third-stream-4",
+      "generos": [
+        "third-stream"
+      ],
+      "artista": "Miles Davis",
+      "titulo": "Sketches of Spain",
+      "fonte": "https://en.wikipedia.org/wiki/Third_stream",
+      "album": "miles-davis-sketches-of-spain"
+    },
+    {
+      "pos": "third-stream-5",
+      "generos": [
+        "third-stream"
+      ],
+      "artista": "Stan Kenton",
+      "titulo": "City of Glass",
+      "fonte": "https://en.wikipedia.org/wiki/Third_stream",
+      "album": "stan-kenton-city-of-glass"
+    },
+    {
+      "pos": "third-stream-6",
+      "generos": [
+        "third-stream"
+      ],
+      "artista": "Uri Caine",
+      "titulo": "Urlicht / Primal Light",
+      "fonte": "https://en.wikipedia.org/wiki/Third_stream",
+      "album": "uri-caine-urlicht-primal-light"
+    },
+    {
+      "pos": "third-stream-7",
+      "generos": [
+        "third-stream"
+      ],
+      "artista": "Jeanne Lee & Ran Blake",
+      "titulo": "The Newest Sound Around",
+      "fonte": "https://en.wikipedia.org/wiki/Third_stream",
+      "album": "jeanne-lee-and-ran-blake-the-newest-sound-around"
+    },
+    {
+      "pos": "nordic-jazz-1",
+      "generos": [
+        "nordic-jazz"
+      ],
+      "artista": "Jan Garbarek",
+      "titulo": "Witchi-Tai-To",
+      "fonte": "https://en.wikipedia.org/wiki/Nordic_jazz",
+      "album": "jan-garbarek-witchi-tai-to"
+    },
+    {
+      "pos": "nordic-jazz-2",
+      "generos": [
+        "nordic-jazz"
+      ],
+      "artista": "Terje Rypdal",
+      "titulo": "Odyssey",
+      "fonte": "https://en.wikipedia.org/wiki/Nordic_jazz",
+      "album": "terje-rypdal-odyssey"
+    },
+    {
+      "pos": "nordic-jazz-3",
+      "generos": [
+        "nordic-jazz"
+      ],
+      "artista": "Arild Andersen",
+      "titulo": "Clouds in My Head",
+      "fonte": "https://en.wikipedia.org/wiki/Nordic_jazz",
+      "album": "arild-andersen-clouds-in-my-head"
+    },
+    {
+      "pos": "nordic-jazz-4",
+      "generos": [
+        "nordic-jazz"
+      ],
+      "artista": "Jan Johansson",
+      "titulo": "Jazz på svenska",
+      "fonte": "https://en.wikipedia.org/wiki/Nordic_jazz",
+      "album": "jan-johansson-jazz-pa-svenska"
+    },
+    {
+      "pos": "nordic-jazz-5",
+      "generos": [
+        "nordic-jazz"
+      ],
+      "artista": "Esbjörn Svensson Trio",
+      "titulo": "From Gagarin's Point of View",
+      "fonte": "https://en.wikipedia.org/wiki/Nordic_jazz",
+      "album": "esbjorn-svensson-trio-from-gagarins-point-of-view"
+    },
+    {
+      "pos": "nordic-jazz-6",
+      "generos": [
+        "nordic-jazz"
+      ],
+      "artista": "Nils Petter Molvær",
+      "titulo": "Khmer",
+      "fonte": "https://en.wikipedia.org/wiki/Nordic_jazz",
+      "album": "nils-petter-molv-r-khmer"
+    },
+    {
+      "pos": "nordic-jazz-7",
+      "generos": [
+        "nordic-jazz"
+      ],
+      "artista": "Bobo Stenson",
+      "titulo": "Underwear",
+      "fonte": "https://en.wikipedia.org/wiki/Nordic_jazz",
+      "album": "bobo-stenson-underwear"
+    },
+    {
+      "pos": "nordic-jazz-8",
+      "generos": [
+        "nordic-jazz"
+      ],
+      "artista": "Arve Henriksen",
+      "titulo": "Chiaroscuro",
+      "fonte": "https://en.wikipedia.org/wiki/Nordic_jazz",
+      "album": "arve-henriksen-chiaroscuro"
+    },
+    {
+      "pos": "new-orleans-jazz-1",
+      "generos": [
+        "new-orleans-jazz"
+      ],
+      "artista": "Louis Armstrong",
+      "titulo": "Louis Armstrong Plays W. C. Handy",
+      "fonte": "https://en.wikipedia.org/wiki/Dixieland_jazz",
+      "album": "louis-armstrong-louis-armstrong-plays-w-c-handy"
+    },
+    {
+      "pos": "new-orleans-jazz-2",
+      "generos": [
+        "new-orleans-jazz"
+      ],
+      "artista": "Original Dixieland Jazz Band",
+      "titulo": "The 75th Anniversary",
+      "fonte": "https://en.wikipedia.org/wiki/Dixieland_jazz",
+      "album": "original-dixieland-jazz-band-the-75th-anniversary"
+    },
+    {
+      "pos": "new-orleans-jazz-3",
+      "generos": [
+        "new-orleans-jazz"
+      ],
+      "artista": "Dirty Dozen Brass Band",
+      "titulo": "My Feet Can't Fail Me Now",
+      "fonte": "https://en.wikipedia.org/wiki/Dixieland_jazz",
+      "album": "dirty-dozen-brass-band-my-feet-cant-fail-me-now"
+    },
+    {
+      "pos": "new-orleans-jazz-4",
+      "generos": [
+        "new-orleans-jazz"
+      ],
+      "artista": "Rebirth Brass Band",
+      "titulo": "Do Whatcha Wanna",
+      "fonte": "https://en.wikipedia.org/wiki/Dixieland_jazz",
+      "album": "rebirth-brass-band-do-whatcha-wanna"
+    },
+    {
+      "pos": "piedmont-blues-1",
+      "generos": [
+        "piedmont-blues"
+      ],
+      "artista": "Blind Blake",
+      "titulo": "Ragtime Guitar's Foremost Fingerpicker",
+      "fonte": "https://en.wikipedia.org/wiki/Piedmont_blues",
+      "album": "blind-blake-ragtime-guitars-foremost-fingerpicker"
+    },
+    {
+      "pos": "piedmont-blues-2",
+      "generos": [
+        "piedmont-blues"
+      ],
+      "artista": "Blind Boy Fuller",
+      "titulo": "Truckin' My Blues Away",
+      "fonte": "https://en.wikipedia.org/wiki/Piedmont_blues",
+      "album": "blind-boy-fuller-truckin-my-blues-away"
+    },
+    {
+      "pos": "piedmont-blues-3",
+      "generos": [
+        "piedmont-blues"
+      ],
+      "artista": "Reverend Gary Davis",
+      "titulo": "Harlem Street Singer",
+      "fonte": "https://en.wikipedia.org/wiki/Piedmont_blues",
+      "album": "reverend-gary-davis-harlem-street-singer"
+    },
+    {
+      "pos": "piedmont-blues-4",
+      "generos": [
+        "piedmont-blues"
+      ],
+      "artista": "Brownie McGhee & Sonny Terry",
+      "titulo": "Brownie McGhee and Sonny Terry Sing",
+      "fonte": "https://en.wikipedia.org/wiki/Piedmont_blues",
+      "album": "brownie-mcghee-and-sonny-terry-brownie-mcghee-and-sonny-terry-sing"
+    },
+    {
+      "pos": "piedmont-blues-5",
+      "generos": [
+        "piedmont-blues"
+      ],
+      "artista": "John Jackson",
+      "titulo": "Blues and Country Dance Tunes from Virginia",
+      "fonte": "https://en.wikipedia.org/wiki/Piedmont_blues",
+      "album": "john-jackson-blues-and-country-dance-tunes-from-virginia"
+    },
+    {
+      "pos": "piedmont-blues-6",
+      "generos": [
+        "piedmont-blues"
+      ],
+      "artista": "Cephas & Wiggins",
+      "titulo": "Dog Days of August",
+      "fonte": "https://en.wikipedia.org/wiki/Piedmont_blues",
+      "album": "cephas-and-wiggins-dog-days-of-august"
+    },
+    {
+      "pos": "piedmont-blues-7",
+      "generos": [
+        "piedmont-blues"
+      ],
+      "artista": "Josh White",
+      "titulo": "Josh at Midnight",
+      "fonte": "https://en.wikipedia.org/wiki/Piedmont_blues",
+      "album": "josh-white-josh-at-midnight"
+    },
+    {
+      "pos": "jump-blues-1",
+      "generos": [
+        "jump-blues"
+      ],
+      "artista": "Louis Jordan",
+      "titulo": "The Best of Louis Jordan",
+      "fonte": "https://en.wikipedia.org/wiki/Jump_blues",
+      "album": "louis-jordan-the-best-of-louis-jordan"
+    },
+    {
+      "pos": "jump-blues-2",
+      "generos": [
+        "jump-blues"
+      ],
+      "artista": "Big Joe Turner",
+      "titulo": "The Boss of the Blues",
+      "fonte": "https://en.wikipedia.org/wiki/Jump_blues",
+      "album": "big-joe-turner-the-boss-of-the-blues"
+    },
+    {
+      "pos": "jump-blues-3",
+      "generos": [
+        "jump-blues"
+      ],
+      "artista": "Louis Prima",
+      "titulo": "The Wildest!",
+      "fonte": "https://en.wikipedia.org/wiki/Jump_blues",
+      "album": "louis-prima-the-wildest"
+    },
+    {
+      "pos": "jump-blues-4",
+      "generos": [
+        "jump-blues"
+      ],
+      "artista": "Wynonie Harris",
+      "titulo": "Bloodshot Eyes: The Best of Wynonie Harris",
+      "fonte": "https://en.wikipedia.org/wiki/Jump_blues",
+      "album": "wynonie-harris-bloodshot-eyes-the-best-of-wynonie-harris"
+    },
+    {
+      "pos": "jump-blues-5",
+      "generos": [
+        "jump-blues"
+      ],
+      "artista": "Roy Brown",
+      "titulo": "Good Rocking Tonight: The Best of Roy Brown",
+      "fonte": "https://en.wikipedia.org/wiki/Jump_blues",
+      "album": "roy-brown-good-rocking-tonight-the-best-of-roy-brown"
+    },
+    {
+      "pos": "jump-blues-6",
+      "generos": [
+        "jump-blues"
+      ],
+      "artista": "Amos Milburn",
+      "titulo": "The Best of Amos Milburn: Down the Road Apiece",
+      "fonte": "https://en.wikipedia.org/wiki/Jump_blues",
+      "album": "amos-milburn-the-best-of-amos-milburn-down-the-road-apiece"
+    },
+    {
+      "pos": "jump-blues-7",
+      "generos": [
+        "jump-blues"
+      ],
+      "artista": "Joe Liggins",
+      "titulo": "Joe Liggins and the Honeydrippers",
+      "fonte": "https://en.wikipedia.org/wiki/Jump_blues",
+      "album": "joe-liggins-joe-liggins-and-the-honeydrippers"
+    },
+    {
+      "pos": "british-blues-1",
+      "generos": [
+        "british-blues"
+      ],
+      "artista": "Alexis Korner's Blues Incorporated",
+      "titulo": "R&B from the Marquee",
+      "fonte": "https://en.wikipedia.org/wiki/British_blues",
+      "album": "alexis-korners-blues-incorporated-randb-from-the-marquee"
+    },
+    {
+      "pos": "british-blues-2",
+      "generos": [
+        "british-blues"
+      ],
+      "artista": "Fleetwood Mac",
+      "titulo": "Fleetwood Mac",
+      "fonte": "https://en.wikipedia.org/wiki/British_blues",
+      "album": "fleetwood-mac-fleetwood-mac"
+    },
+    {
+      "pos": "british-blues-3",
+      "generos": [
+        "british-blues"
+      ],
+      "artista": "John Mayall & the Bluesbreakers",
+      "titulo": "A Hard Road",
+      "fonte": "https://en.wikipedia.org/wiki/British_blues",
+      "album": "john-mayall-and-the-bluesbreakers-a-hard-road"
+    },
+    {
+      "pos": "british-blues-4",
+      "generos": [
+        "british-blues"
+      ],
+      "artista": "Cream",
+      "titulo": "Fresh Cream",
+      "fonte": "https://en.wikipedia.org/wiki/British_blues",
+      "album": "cream-fresh-cream"
+    },
+    {
+      "pos": "british-blues-5",
+      "generos": [
+        "british-blues"
+      ],
+      "artista": "Ten Years After",
+      "titulo": "Ssssh",
+      "fonte": "https://en.wikipedia.org/wiki/British_blues",
+      "album": "ten-years-after-ssssh"
+    },
+    {
+      "pos": "british-blues-6",
+      "generos": [
+        "british-blues"
+      ],
+      "artista": "Free",
+      "titulo": "Tons of Sobs",
+      "fonte": "https://en.wikipedia.org/wiki/British_blues",
+      "album": "free-tons-of-sobs"
+    },
+    {
+      "pos": "british-blues-7",
+      "generos": [
+        "british-blues"
+      ],
+      "artista": "The Rolling Stones",
+      "titulo": "The Rolling Stones",
+      "fonte": "https://en.wikipedia.org/wiki/British_blues",
+      "album": "the-rolling-stones-the-rolling-stones"
+    },
+    {
+      "pos": "texas-blues-1",
+      "generos": [
+        "texas-blues"
+      ],
+      "artista": "Stevie Ray Vaughan and Double Trouble",
+      "titulo": "Texas Flood",
+      "fonte": "https://en.wikipedia.org/wiki/Texas_blues",
+      "album": "stevie-ray-vaughan-texas-flood"
+    },
+    {
+      "pos": "texas-blues-2",
+      "generos": [
+        "texas-blues"
+      ],
+      "artista": "Lightnin' Hopkins",
+      "titulo": "Lightnin' Hopkins",
+      "fonte": "https://en.wikipedia.org/wiki/Texas_blues",
+      "album": "lightnin-hopkins-lightnin-hopkins"
+    },
+    {
+      "pos": "texas-blues-3",
+      "generos": [
+        "texas-blues"
+      ],
+      "artista": "Albert Collins",
+      "titulo": "Ice Pickin'",
+      "fonte": "https://en.wikipedia.org/wiki/Texas_blues",
+      "album": "albert-collins-ice-pickin"
+    },
+    {
+      "pos": "texas-blues-4",
+      "generos": [
+        "texas-blues"
+      ],
+      "artista": "Johnny Winter",
+      "titulo": "The Progressive Blues Experiment",
+      "fonte": "https://en.wikipedia.org/wiki/Texas_blues",
+      "album": "johnny-winter-the-progressive-blues-experiment"
+    },
+    {
+      "pos": "bluegrass-1",
+      "generos": [
+        "bluegrass"
+      ],
+      "artista": "Bill Monroe",
+      "titulo": "Knee Deep in Blue Grass",
+      "fonte": "https://en.wikipedia.org/wiki/Bluegrass_music",
+      "album": "bill-monroe-knee-deep-in-blue-grass"
+    },
+    {
+      "pos": "bluegrass-2",
+      "generos": [
+        "bluegrass"
+      ],
+      "artista": "Flatt & Scruggs",
+      "titulo": "Foggy Mountain Jamboree",
+      "fonte": "https://en.wikipedia.org/wiki/Bluegrass_music",
+      "album": "flatt-and-scruggs-foggy-mountain-jamboree"
+    },
+    {
+      "pos": "bluegrass-3",
+      "generos": [
+        "bluegrass"
+      ],
+      "artista": "The Country Gentlemen",
+      "titulo": "Country Songs, Old and New",
+      "fonte": "https://en.wikipedia.org/wiki/Bluegrass_music",
+      "album": "the-country-gentlemen-country-songs-old-and-new"
+    },
+    {
+      "pos": "bluegrass-4",
+      "generos": [
+        "bluegrass"
+      ],
+      "artista": "The Seldom Scene",
+      "titulo": "Act 1",
+      "fonte": "https://en.wikipedia.org/wiki/Bluegrass_music",
+      "album": "the-seldom-scene-act-1"
+    },
+    {
+      "pos": "bluegrass-5",
+      "generos": [
+        "bluegrass"
+      ],
+      "artista": "Old & In the Way",
+      "titulo": "Old & In the Way",
+      "fonte": "https://en.wikipedia.org/wiki/Bluegrass_music",
+      "album": "old-and-in-the-way-old-and-in-the-way"
+    },
+    {
+      "pos": "bluegrass-6",
+      "generos": [
+        "bluegrass"
+      ],
+      "artista": "Béla Fleck",
+      "titulo": "Drive",
+      "fonte": "https://en.wikipedia.org/wiki/Bluegrass_music",
+      "album": "bela-fleck-drive"
+    },
+    {
+      "pos": "bluegrass-7",
+      "generos": [
+        "bluegrass"
+      ],
+      "artista": "Alison Krauss & Union Station",
+      "titulo": "So Long So Wrong",
+      "fonte": "https://en.wikipedia.org/wiki/Bluegrass_music",
+      "album": "alison-krauss-and-union-station-so-long-so-wrong"
+    },
+    {
+      "pos": "bluegrass-8",
+      "generos": [
+        "bluegrass"
+      ],
+      "artista": "Nickel Creek",
+      "titulo": "Nickel Creek",
+      "fonte": "https://en.wikipedia.org/wiki/Bluegrass_music",
+      "album": "nickel-creek-nickel-creek"
+    },
+    {
+      "pos": "bluegrass-9",
+      "generos": [
+        "bluegrass"
+      ],
+      "artista": "Billy Strings",
+      "titulo": "Home",
+      "fonte": "https://en.wikipedia.org/wiki/Bluegrass_music",
+      "album": "billy-strings-home"
+    },
+    {
+      "pos": "bluegrass-10",
+      "generos": [
+        "bluegrass"
+      ],
+      "artista": "The Stanley Brothers",
+      "titulo": "The Complete Columbia Recordings",
+      "fonte": "https://en.wikipedia.org/wiki/Bluegrass_music",
+      "album": "the-stanley-brothers-the-complete-columbia-recordings"
+    },
+    {
+      "pos": "outlaw-country-1",
+      "generos": [
+        "outlaw-country"
+      ],
+      "artista": "Waylon Jennings",
+      "titulo": "Honky Tonk Heroes",
+      "fonte": "https://en.wikipedia.org/wiki/Outlaw_country",
+      "album": "waylon-jennings-honky-tonk-heroes"
+    },
+    {
+      "pos": "outlaw-country-2",
+      "generos": [
+        "outlaw-country"
+      ],
+      "artista": "Waylon Jennings",
+      "titulo": "Dreaming My Dreams",
+      "fonte": "https://en.wikipedia.org/wiki/Outlaw_country",
+      "album": "waylon-jennings-dreaming-my-dreams"
+    },
+    {
+      "pos": "outlaw-country-3",
+      "generos": [
+        "outlaw-country"
+      ],
+      "artista": "Willie Nelson",
+      "titulo": "Red Headed Stranger",
+      "fonte": "https://en.wikipedia.org/wiki/Outlaw_country",
+      "album": "willie-nelson-red-headed-stranger"
+    },
+    {
+      "pos": "outlaw-country-4",
+      "generos": [
+        "outlaw-country"
+      ],
+      "artista": "Willie Nelson",
+      "titulo": "Shotgun Willie",
+      "fonte": "https://en.wikipedia.org/wiki/Outlaw_country",
+      "album": "willie-nelson-shotgun-willie"
+    },
+    {
+      "pos": "outlaw-country-5",
+      "generos": [
+        "outlaw-country"
+      ],
+      "artista": "Waylon Jennings",
+      "titulo": "Wanted! The Outlaws",
+      "fonte": "https://en.wikipedia.org/wiki/Outlaw_country",
+      "album": "waylon-jennings-wanted-the-outlaws"
+    },
+    {
+      "pos": "outlaw-country-6",
+      "generos": [
+        "outlaw-country"
+      ],
+      "artista": "Johnny Cash",
+      "titulo": "At Folsom Prison",
+      "fonte": "https://en.wikipedia.org/wiki/Outlaw_country",
+      "album": "johnny-cash-at-folsom-prison"
+    },
+    {
+      "pos": "outlaw-country-7",
+      "generos": [
+        "outlaw-country"
+      ],
+      "artista": "Billy Joe Shaver",
+      "titulo": "Old Five and Dimers Like Me",
+      "fonte": "https://en.wikipedia.org/wiki/Outlaw_country",
+      "album": "billy-joe-shaver-old-five-and-dimers-like-me"
+    },
+    {
+      "pos": "outlaw-country-8",
+      "generos": [
+        "outlaw-country"
+      ],
+      "artista": "Kris Kristofferson",
+      "titulo": "Kristofferson",
+      "fonte": "https://en.wikipedia.org/wiki/Outlaw_country",
+      "album": "kris-kristofferson-kristofferson"
+    },
+    {
+      "pos": "outlaw-country-9",
+      "generos": [
+        "outlaw-country"
+      ],
+      "artista": "David Allan Coe",
+      "titulo": "The Mysterious Rhinestone Cowboy",
+      "fonte": "https://en.wikipedia.org/wiki/Outlaw_country",
+      "album": "david-allan-coe-the-mysterious-rhinestone-cowboy"
+    },
+    {
+      "pos": "outlaw-country-10",
+      "generos": [
+        "outlaw-country"
+      ],
+      "artista": "Jerry Jeff Walker",
+      "titulo": "¡Viva Terlingua!",
+      "fonte": "https://en.wikipedia.org/wiki/Outlaw_country",
+      "album": "jerry-jeff-walker-viva-terlingua"
+    },
+    {
+      "pos": "spiritual-jazz-1",
+      "generos": [
+        "spiritual-jazz"
+      ],
+      "artista": "John Coltrane",
+      "titulo": "A Love Supreme",
+      "fonte": "https://en.wikipedia.org/wiki/Spiritual_jazz",
+      "album": "john-coltrane-a-love-supreme"
+    },
+    {
+      "pos": "spiritual-jazz-2",
+      "generos": [
+        "spiritual-jazz"
+      ],
+      "artista": "Pharoah Sanders",
+      "titulo": "Karma",
+      "fonte": "https://en.wikipedia.org/wiki/Spiritual_jazz",
+      "album": "pharoah-sanders-karma"
+    },
+    {
+      "pos": "spiritual-jazz-3",
+      "generos": [
+        "spiritual-jazz"
+      ],
+      "artista": "Alice Coltrane featuring Pharoah Sanders",
+      "titulo": "Journey in Satchidananda",
+      "fonte": "https://en.wikipedia.org/wiki/Spiritual_jazz",
+      "album": "alice-coltrane-journey-in-satchidananda"
+    },
+    {
+      "pos": "spiritual-jazz-4",
+      "generos": [
+        "spiritual-jazz"
+      ],
+      "artista": "Pharoah Sanders",
+      "titulo": "Tauhid",
+      "fonte": "https://en.wikipedia.org/wiki/Spiritual_jazz",
+      "album": "pharoah-sanders-tauhid"
+    },
+    {
+      "pos": "spiritual-jazz-5",
+      "generos": [
+        "spiritual-jazz"
+      ],
+      "artista": "Lonnie Liston Smith",
+      "titulo": "Astral Traveling",
+      "fonte": "https://en.wikipedia.org/wiki/Spiritual_jazz",
+      "album": "lonnie-liston-smith-astral-traveling"
+    },
+    {
+      "pos": "spiritual-jazz-6",
+      "generos": [
+        "spiritual-jazz"
+      ],
+      "artista": "Albert Ayler",
+      "titulo": "Music Is the Healing Force of the Universe",
+      "fonte": "https://en.wikipedia.org/wiki/Spiritual_jazz",
+      "album": "albert-ayler-music-is-the-healing-force-of-the-universe"
+    },
+    {
+      "pos": "spiritual-jazz-7",
+      "generos": [
+        "spiritual-jazz"
+      ],
+      "artista": "Sun Ra",
+      "titulo": "Space Is the Place",
+      "fonte": "https://en.wikipedia.org/wiki/Spiritual_jazz",
+      "album": "sun-ra-space-is-the-place"
+    },
+    {
+      "pos": "spiritual-jazz-8",
+      "generos": [
+        "spiritual-jazz"
+      ],
+      "artista": "Azar Lawrence",
+      "titulo": "Bridge into the New Age",
+      "fonte": "https://en.wikipedia.org/wiki/Spiritual_jazz",
+      "album": "azar-lawrence-bridge-into-the-new-age"
+    },
+    {
+      "pos": "spiritual-jazz-9",
+      "generos": [
+        "spiritual-jazz"
+      ],
+      "artista": "Kamasi Washington",
+      "titulo": "The Epic",
+      "fonte": "https://en.wikipedia.org/wiki/Spiritual_jazz",
+      "album": "kamasi-washington-the-epic"
+    },
+    {
+      "pos": "spiritual-jazz-10",
+      "generos": [
+        "spiritual-jazz"
+      ],
+      "artista": "Shabaka and the Ancestors",
+      "titulo": "Wisdom of Elders",
+      "fonte": "https://en.wikipedia.org/wiki/Spiritual_jazz",
+      "album": "shabaka-and-the-ancestors-wisdom-of-elders"
+    },
+    {
+      "pos": "latin-jazz-1",
+      "generos": [
+        "latin-jazz"
+      ],
+      "artista": "Machito",
+      "titulo": "Kenya",
+      "fonte": "https://en.wikipedia.org/wiki/Latin_jazz",
+      "album": "machito-kenya"
+    },
+    {
+      "pos": "latin-jazz-2",
+      "generos": [
+        "latin-jazz"
+      ],
+      "artista": "Dizzy Gillespie",
+      "titulo": "Afro",
+      "fonte": "https://en.wikipedia.org/wiki/Latin_jazz",
+      "album": "dizzy-gillespie-afro"
+    },
+    {
+      "pos": "latin-jazz-3",
+      "generos": [
+        "latin-jazz"
+      ],
+      "artista": "Mongo Santamaría",
+      "titulo": "Watermelon Man!",
+      "fonte": "https://en.wikipedia.org/wiki/Latin_jazz",
+      "album": "mongo-santamaria-watermelon-man"
+    },
+    {
+      "pos": "latin-jazz-4",
+      "generos": [
+        "latin-jazz"
+      ],
+      "artista": "Kenny Dorham",
+      "titulo": "Afro-Cuban",
+      "fonte": "https://en.wikipedia.org/wiki/Latin_jazz",
+      "album": "kenny-dorham-afro-cuban"
+    },
+    {
+      "pos": "latin-jazz-5",
+      "generos": [
+        "latin-jazz"
+      ],
+      "artista": "Stan Getz / Charlie Byrd",
+      "titulo": "Jazz Samba",
+      "fonte": "https://en.wikipedia.org/wiki/Latin_jazz",
+      "album": "stan-getz-and-charlie-byrd-jazz-samba"
+    },
+    {
+      "pos": "latin-jazz-6",
+      "generos": [
+        "latin-jazz"
+      ],
+      "artista": "Stan Getz / João Gilberto featuring Antônio Carlos Jobim",
+      "titulo": "Getz / Gilberto",
+      "fonte": "https://en.wikipedia.org/wiki/Latin_jazz",
+      "album": "stan-getz-and-joao-gilberto-getz-gilberto"
+    },
+    {
+      "pos": "latin-jazz-7",
+      "generos": [
+        "latin-jazz"
+      ],
+      "artista": "Tito Puente",
+      "titulo": "Dance Mania",
+      "fonte": "https://en.wikipedia.org/wiki/Latin_jazz",
+      "album": "tito-puente-dance-mania"
+    },
+    {
+      "pos": "latin-jazz-8",
+      "generos": [
+        "latin-jazz"
+      ],
+      "artista": "Arturo O'Farrill",
+      "titulo": "Song for Chico",
+      "fonte": "https://en.wikipedia.org/wiki/Latin_jazz",
+      "album": "arturo-ofarrill-song-for-chico"
+    },
+    {
+      "pos": "latin-jazz-9",
+      "generos": [
+        "latin-jazz"
+      ],
+      "artista": "Ray Barretto",
+      "titulo": "Acid",
+      "fonte": "https://en.wikipedia.org/wiki/Latin_jazz",
+      "album": "ray-barretto-acid"
+    },
+    {
+      "pos": "latin-jazz-10",
+      "generos": [
+        "latin-jazz"
+      ],
+      "artista": "Airto Moreira",
+      "titulo": "Free",
+      "fonte": "https://en.wikipedia.org/wiki/Latin_jazz",
+      "album": "airto-moreira-free"
     }
   ]
 }

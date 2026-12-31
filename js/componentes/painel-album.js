@@ -49,7 +49,9 @@ function criar() {
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && !painel.hidden) fechar();
   });
-  window.addEventListener("hashchange", () => fechar(false));
+  window.addEventListener("hashchange", () => fechar(false, false));
+  // "Voltar" do celular fecha a ficha em vez de sair da página (a ficha abre com uma entrada no histórico).
+  window.addEventListener("popstate", () => fechar(true, false));
   document.body.append(painel);
 }
 
@@ -140,6 +142,7 @@ export function abrirPainel(ficha, botao) {
   const caixa = painel.firstElementChild;
   caixa.innerHTML = conteudo(ficha);
   caixa.scrollTop = 0;
+  if (painel.hidden && !history.state?.painel) history.pushState({ painel: true }, "");
   painel.hidden = false;
   document.body.classList.add("com-painel");
   void painel.offsetWidth; // aplica o estado inicial antes da transição
@@ -147,8 +150,9 @@ export function abrirPainel(ficha, botao) {
   caixa.focus();
 }
 
-export function fechar(devolverFoco = true) {
+export function fechar(devolverFoco = true, desfazerHistorico = true) {
   if (!painel || painel.hidden) return;
+  if (desfazerHistorico && history.state?.painel) history.back();
   painel.classList.remove("aberto");
   painel.hidden = true;
   document.body.classList.remove("com-painel");

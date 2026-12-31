@@ -1,0 +1,67 @@
+{
+  "id": "brazil-nordeste",
+  "titulo": "Brazil Nordeste",
+  "indice": "brazil-nordeste",
+  "generos": [
+    "forro"
+  ],
+  "fonte": "https://4chanmusic.miraheze.org/wiki/Essential_Charts",
+  "imagem": "fontes/mu-charts/brazil-nordeste.jpg",
+  "transcricao": {
+    "data": "2026-12-31",
+    "metodo": "seleção dos discos do chart por gênero; \"pos\" é a posição no chart",
+    "status": "revisar",
+    "parcial": true
+  },
+  "albuns": [
+    {
+      "pos": "12-1",
+      "artista": "Luiz Gonzaga",
+      "titulo": "50 Anos de Chão",
+      "ano": 1988,
+      "album": "luiz-gonzaga-50-anos-de-chao"
+    },
+    {
+      "pos": "11-4",
+      "artista": "Jackson do Pandeiro",
+      "titulo": "Sua Majestade, o Rei do Ritmo",
+      "ano": 1960,
+      "album": "jackson-do-pandeiro-sua-majestade-o-rei-do-ritmo"
+    },
+    {
+      "pos": "6-3",
+      "artista": "Falamansa",
+      "titulo": "Deixa Entrar",
+      "ano": 2000,
+      "album": "falamansa-deixa-entrar"
+    },
+    {
+      "pos": "9-4",
+      "artista": "Banda de Pífanos de Caruaru",
+      "titulo": "Banda de Pífanos de Caruaru",
+      "ano": 1976,
+      "album": "banda-de-pifanos-de-caruaru-banda-de-pifanos-de-caruaru"
+    },
+    {
+      "pos": "10-1",
+      "artista": "João do Vale",
+      "titulo": "João do Vale",
+      "ano": 1981,
+      "album": "joao-do-vale-joao-do-vale"
+    },
+    {
+      "pos": "12-2",
+      "artista": "Sivuca",
+      "titulo": "Sivuca",
+      "ano": 1978,
+      "album": "sivuca-sivuca"
+    },
+    {
+      "pos": "4-2",
+      "artista": "Quinteto Violado",
+      "titulo": "Quinteto Violado",
+      "ano": 1972,
+      "album": "quinteto-violado-quinteto-violado"
+    }
+  ]
+}

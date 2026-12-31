@@ -7,7 +7,7 @@ async function carregar(caminho) {
     cache.set(caminho, fetch(caminho).then((r) => {
       if (!r.ok) throw new Error(`${caminho}: ${r.status}`);
       return r.json();
-    }));
+    }).catch((e) => { cache.delete(caminho); throw e; })); // falha de rede não fica guardada
   }
   return cache.get(caminho);
 }
@@ -63,7 +63,7 @@ let citacoes;
 export function citacoesEditoriais() {
   citacoes ??= curadorias().then((edicoes) => {
     const mapa = new Map();
-    const hoje = new Date().toISOString().slice(0, 10);
+    const hoje = new Date().toLocaleDateString("sv-SE"); // data local (Brasil), não UTC
     for (const e of edicoes.filter((x) => x.publicacao <= hoje)) {
       const ids = new Set([...(e.faixas || []).map((t) => t.album), ...(e.citados || []).map((c) => c.album)].filter(Boolean));
       for (const id of ids) (mapa.get(id) || mapa.set(id, []).get(id)).push({ id: e.id, titulo: e.titulo, numero: e.numero });

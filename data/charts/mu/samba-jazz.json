@@ -1,0 +1,144 @@
+{
+  "id": "samba-jazz",
+  "titulo": "Samba-Jazz",
+  "indice": "samba-jazz",
+  "generos": [
+    "samba-jazz"
+  ],
+  "fonte": "https://4chanmusic.miraheze.org/wiki/Essential_Charts",
+  "imagem": "fontes/mu-charts/samba-jazz.jpg",
+  "transcricao": {
+    "data": "2026-12-31",
+    "metodo": "seleção dos discos do chart por gênero; \"pos\" é a posição no chart",
+    "status": "revisar",
+    "parcial": true
+  },
+  "albuns": [
+    {
+      "pos": "1-1",
+      "artista": "Rio 65 Trio",
+      "titulo": "Rio 65 Trio",
+      "ano": 1965,
+      "album": "rio-65-trio-rio-65-trio"
+    },
+    {
+      "pos": "1-2",
+      "artista": "Sambalanço Trio",
+      "titulo": "Sambalanço Trio",
+      "ano": 1965,
+      "album": "sambalanco-trio-sambalanco-trio"
+    },
+    {
+      "pos": "1-3",
+      "artista": "Sambrasa Trio",
+      "titulo": "Em Som Maior",
+      "ano": 1965,
+      "album": "sambrasa-trio-em-som-maior"
+    },
+    {
+      "pos": "1-4",
+      "artista": "Zimbo Trio",
+      "titulo": "Zimbo Trio",
+      "ano": 1964,
+      "album": "zimbo-trio-zimbo-trio"
+    },
+    {
+      "pos": "1-5",
+      "artista": "Milton Banana Trio",
+      "titulo": "Milton Banana Trio",
+      "ano": 1965,
+      "album": "milton-banana-trio-milton-banana-trio"
+    },
+    {
+      "pos": "1-6",
+      "artista": "Meirelles e os Copa 5",
+      "titulo": "O Som",
+      "ano": 1964,
+      "album": "meirelles-e-os-copa-5-o-som"
+    },
+    {
+      "pos": "2-1",
+      "artista": "João Donato",
+      "titulo": "Muito à Vontade",
+      "ano": 1962,
+      "album": "joao-donato-muito-a-vontade"
+    },
+    {
+      "pos": "2-2",
+      "artista": "Bossa Três",
+      "titulo": "Em Forma",
+      "ano": 1965,
+      "album": "bossa-tres-em-forma"
+    },
+    {
+      "pos": "2-3",
+      "artista": "Tamba Trio",
+      "titulo": "Tamba Trio",
+      "ano": 1962,
+      "album": "tamba-trio-tamba-trio"
+    },
+    {
+      "pos": "2-4",
+      "artista": "Dom Um Romão",
+      "titulo": "Dom Um",
+      "ano": 1965,
+      "album": "dom-um-romao-dom-um"
+    },
+    {
+      "pos": "2-5",
+      "artista": "Sérgio Mendes & Bossa Rio",
+      "titulo": "Você Ainda Não Ouviu Nada!",
+      "ano": 1964,
+      "album": "sergio-mendes-and-bossa-rio-voce-ainda-nao-ouviu-nada"
+    },
+    {
+      "pos": "2-6",
+      "artista": "Os Cobras",
+      "titulo": "O LP",
+      "ano": 1964,
+      "album": "os-cobras-o-lp"
+    },
+    {
+      "pos": "3-1",
+      "artista": "Luiz Carlos Vinhas",
+      "titulo": "Novas Estruturas",
+      "ano": 1964,
+      "album": "luiz-carlos-vinhas-novas-estruturas"
+    },
+    {
+      "pos": "3-2",
+      "artista": "Sansa Trio",
+      "titulo": "Vol. 2",
+      "ano": null,
+      "album": "sansa-trio-vol-2"
+    },
+    {
+      "pos": "3-3",
+      "artista": "Conjunto Sete de Ouros",
+      "titulo": "Impacto",
+      "ano": null,
+      "album": "conjunto-sete-de-ouros-impacto"
+    },
+    {
+      "pos": "3-4",
+      "artista": "Tempo Trio",
+      "titulo": "Tempo Trio",
+      "ano": 1966,
+      "album": "tempo-trio-tempo-trio"
+    },
+    {
+      "pos": "3-5",
+      "artista": "Octeto de César Camargo Mariano",
+      "titulo": "Octeto de César Camargo Mariano",
+      "ano": 1966,
+      "album": "octeto-de-cesar-camargo-mariano-octeto-de-cesar-camargo-mariano"
+    },
+    {
+      "pos": "3-6",
+      "artista": "Primo Trio",
+      "titulo": "Primo Trio",
+      "ano": 1965,
+      "album": "primo-trio-primo-trio"
+    }
+  ]
+}

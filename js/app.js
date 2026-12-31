@@ -26,14 +26,20 @@ async function navegar() {
     else a.removeAttribute("aria-current");
   }
 
-  conteudo.replaceChildren();
+  // Cada navegação desenha num nó próprio: se a pessoa trocar de rota antes de a anterior terminar
+  // de carregar, a antiga escreve num nó solto em vez de sobrescrever a nova.
+  const minha = ++navegacao;
+  const alvo = document.createElement("div");
+  alvo.innerHTML = `<p class="aviso" role="status">Carregando…</p>`;
+  conteudo.replaceChildren(alvo);
   try {
     const vista = await ROTAS[rota]();
-    await vista.render(conteudo, parametros.map(decodeURIComponent));
+    await vista.render(alvo, parametros.map(decodeURIComponent)); // as vistas trocam o innerHTML, e o aviso some
   } catch (e) {
-    conteudo.innerHTML = `<p class="aviso">Não foi possível carregar esta área.</p>`;
+    alvo.innerHTML = `<p class="aviso">Não foi possível carregar esta área. <button type="button" onclick="location.reload()">Tentar de novo</button></p>`;
     console.error(e);
   }
+  if (minha !== navegacao) return;
   conteudo.focus({ preventScroll: true });
   // Voltar a uma página já vista (ex.: da página de um gênero para a lista do Guia de Gêneros)
   // devolve a rolagem de onde a pessoa saiu; pelo menu da barra, a página abre do começo.
@@ -46,6 +52,7 @@ async function navegar() {
 history.scrollRestoration = "manual";
 const rolagem = new Map();
 let viaMenu = false;
+let navegacao = 0;
 document.addEventListener("click", (e) => { if (e.target.closest("[data-rota], .marca, .marca-linha")) viaMenu = true; }, true);
 
 // Regra do site: todo link para fora (streaming, YouTube, Discogs, Wikipédia…) abre em outra aba,

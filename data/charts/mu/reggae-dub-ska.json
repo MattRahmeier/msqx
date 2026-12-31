@@ -1,0 +1,84 @@
+{
+  "id": "reggae-dub-ska",
+  "titulo": "Reggae/Dub/Ska",
+  "indice": "reggae-dub-ska",
+  "generos": [
+    "dub"
+  ],
+  "fonte": "https://4chanmusic.miraheze.org/wiki/Essential_Charts",
+  "imagem": "fontes/mu-charts/reggae-dub-ska.jpg",
+  "transcricao": {
+    "data": "2026-12-31",
+    "metodo": "seleção dos discos do chart por gênero; \"pos\" é a posição no chart",
+    "status": "revisar",
+    "parcial": true
+  },
+  "albuns": [
+    {
+      "pos": "1-3",
+      "artista": "Bim Sherman",
+      "titulo": "Ghetto Dub",
+      "ano": 1988,
+      "album": "bim-sherman-ghetto-dub"
+    },
+    {
+      "pos": "2-1",
+      "artista": "Burning Spear",
+      "titulo": "Garvey's Ghost",
+      "ano": 1976,
+      "album": "burning-spear-garveys-ghost"
+    },
+    {
+      "pos": "2-2",
+      "artista": "Bush Chemists",
+      "titulo": "Dub Outernational",
+      "ano": 1996,
+      "album": "bush-chemists-dub-outernational"
+    },
+    {
+      "pos": "4-4",
+      "artista": "King Tubby",
+      "titulo": "The Roots of Dub",
+      "ano": 1975,
+      "album": "king-tubby-the-roots-of-dub"
+    },
+    {
+      "pos": "4-5",
+      "artista": "Massive Attack v Mad Professor",
+      "titulo": "No Protection",
+      "ano": 1995,
+      "album": "massive-attack-v-mad-professor-no-protection"
+    },
+    {
+      "pos": "4-6",
+      "artista": "The Upsetters",
+      "titulo": "Cloak & Dagger",
+      "ano": 1973,
+      "album": "the-upsetters-cloak-and-dagger"
+    },
+    {
+      "pos": "5-4",
+      "artista": "Salmonella Dub",
+      "titulo": "Inside the Dub Plates",
+      "ano": 2001,
+      "album": "salmonella-dub-inside-the-dub-plates"
+    },
+    {
+      "pos": "5-5",
+      "artista": "Scientist",
+      "titulo": "In the Kingdom of Dub",
+      "ano": 1981,
+      "album": "scientist-in-the-kingdom-of-dub"
+    },
+    {
+      "pos": "6-2",
+      "artista": "The Skatalites",
+      "titulo": "Ball of Fire",
+      "ano": 1998,
+      "album": "the-skatalites-ball-of-fire",
+      "generos": [
+        "ska"
+      ]
+    }
+  ]
+}

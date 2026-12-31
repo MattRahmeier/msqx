@@ -155,8 +155,8 @@
       "electric-blues"
     ],
     "musicmap": "blu04",
-    "somPendente": "artigo sem trecho sobre o som",
-    "pais": "US"
+    "pais": "US",
+    "somPendente": "artigo sem trecho sobre o som"
   },
   {
     "id": "boogie-woogie",
@@ -1855,6 +1855,11 @@
     },
     "somLinks": [
       {
+        "de": 115,
+        "ate": 120,
+        "genero": "disco"
+      },
+      {
         "de": 227,
         "ate": 236,
         "genero": "punk-rock"
@@ -2760,6 +2765,11 @@
         "de": 42,
         "ate": 53,
         "genero": "smooth-jazz"
+      },
+      {
+        "de": 61,
+        "ate": 66,
+        "genero": "disco"
       }
     ],
     "musicmap": "pop05"
@@ -4209,6 +4219,11 @@
         "genero": "progressive-rock"
       },
       {
+        "de": 137,
+        "ate": 147,
+        "genero": "industrial"
+      },
+      {
         "de": 150,
         "ate": 156,
         "genero": "sludge-metal"
@@ -4670,6 +4685,11 @@
     },
     "resumoLinks": [
       {
+        "de": 58,
+        "ate": 68,
+        "genero": "industrial"
+      },
+      {
         "de": 96,
         "ate": 107,
         "genero": "metal"
@@ -4694,6 +4714,11 @@
         "de": 32,
         "ate": 43,
         "genero": "metal"
+      },
+      {
+        "de": 57,
+        "ate": 67,
+        "genero": "industrial"
       }
     ],
     "musicmap": "inl08"
@@ -4957,6 +4982,11 @@
         "de": 43,
         "ate": 50,
         "genero": "ambient"
+      },
+      {
+        "de": 51,
+        "ate": 61,
+        "genero": "industrial"
       }
     ],
     "resumoArtigo": "en:Dark ambient",
@@ -5571,6 +5601,11 @@
     },
     "somLinks": [
       {
+        "de": 77,
+        "ate": 80,
+        "genero": "dub"
+      },
+      {
         "de": 81,
         "ate": 87,
         "genero": "reggae"
@@ -6158,8 +6193,8 @@
       "conscious-hip-hop",
       "jazz-rap"
     ],
-    "somPendente": "artigo sem trecho sobre o som",
-    "pais": "US"
+    "pais": "US",
+    "somPendente": "artigo sem trecho sobre o som"
   },
   {
     "id": "gangsta-rap",
@@ -6925,8 +6960,8 @@
     "influencias": [
       "delta-blues"
     ],
-    "somPendente": "artigo sem trecho sobre o som",
-    "pais": "US"
+    "pais": "US",
+    "somPendente": "artigo sem trecho sobre o som"
   },
   {
     "id": "chicago-jazz",
@@ -6951,8 +6986,8 @@
     "influencias": [
       "electric-blues"
     ],
-    "somPendente": "artigo sem trecho sobre o som",
-    "pais": "US"
+    "pais": "US",
+    "somPendente": "artigo sem trecho sobre o som"
   },
   {
     "id": "swing",
@@ -7267,6 +7302,11 @@
         "de": 105,
         "ate": 110,
         "genero": "blues"
+      },
+      {
+        "de": 112,
+        "ate": 118,
+        "genero": "gospel"
       }
     ],
     "fontes": [
@@ -7312,6 +7352,11 @@
         "de": 86,
         "ate": 91,
         "genero": "blues"
+      },
+      {
+        "de": 93,
+        "ate": 99,
+        "genero": "gospel"
       }
     ],
     "nomesAlternativos": [
@@ -7538,6 +7583,11 @@
         "de": 107,
         "ate": 111,
         "genero": "funk"
+      },
+      {
+        "de": 121,
+        "ate": 126,
+        "genero": "disco"
       }
     ],
     "nomesAlternativos": [
@@ -8401,6 +8451,13 @@
       "idioma": "pt",
       "licenca": "CC BY-SA 4.0"
     },
+    "resumoLinks": [
+      {
+        "de": 77,
+        "ate": 82,
+        "genero": "samba"
+      }
+    ],
     "fontes": [
       "https://en.wikipedia.org/wiki/Bossa_nova"
     ],
@@ -8411,6 +8468,13 @@
       "idioma": "pt",
       "licenca": "CC BY-SA 4.0"
     },
+    "somLinks": [
+      {
+        "de": 100,
+        "ate": 105,
+        "genero": "samba"
+      }
+    ],
     "pais": "BR"
   },
   {
@@ -8663,6 +8727,16 @@
         "de": 142,
         "ate": 146,
         "genero": "jazz"
+      },
+      {
+        "de": 148,
+        "ate": 153,
+        "genero": "samba"
+      },
+      {
+        "de": 156,
+        "ate": 161,
+        "genero": "forro"
       }
     ],
     "pais": "BR"
@@ -9286,6 +9360,844 @@
     "influencias": [
       "ambient",
       "techno"
+    ]
+  },
+  {
+    "id": "samba",
+    "nome": "Samba",
+    "pai": "world-music",
+    "mestre": false,
+    "decada": 1910,
+    "origens": [],
+    "resumo": "Samba é um gênero musical brasileiro originado a partir de tradições afro-brasileiras da Bahia no final do século XIX e desenvolvido no Rio de Janeiro no início do século XX. A palavra também é usada como prefixo para suas derivações, como o samba urbano carioca ou o samba de roda.",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Samba",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "pais": "BR",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Samba"
+    ],
+    "similares": [],
+    "som": "Foi sobretudo no bairro do Estácio que o samba começou a se estruturar rítmica e musicalmente, com inovações importantes no ritmo, na melodia e nos temas abordados. O samba do Estácio, que se espalhou rapidamente impulsionado pelos ramais ferroviários para outros bairros cariocas como Oswaldo Cruz, trouxe uma mudança rítmica significativa baseada em um novo padrão instrumental percussivo, que resultou em um estilo mais batucado e sincopado, em contraste ao samba amaxixado dos primórdios.",
+    "somFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Samba",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "forro",
+    "nome": "Forró",
+    "pai": "world-music",
+    "mestre": false,
+    "decada": 1940,
+    "origens": [],
+    "resumo": "Forró é uma festa e um gênero musical originário da Região Nordeste do Brasil, bastante popular e comum, especialmente, nas festas juninas.",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Forr%C3%B3",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "pais": "BR",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Forr%C3%B3"
+    ],
+    "similares": [],
+    "som": "O forró conserva assim o formato de um pequeno conjunto com vários (neste caso, dois) percussionistas, algo que também era comum na Europa e nos Estados Unidos antes da era da bateria. Essa combinação de instrumentos serve mais como base e não é fixa, incorporando às vezes outros instrumentos, como rabeca, flauta, pandeiro, baixo, cavaquinho e violão.",
+    "somFonte": {
+      "url": "https://en.wikipedia.org/wiki/Forr%C3%B3#Music",
+      "idioma": "en",
+      "secao": "Music",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    }
+  },
+  {
+    "id": "samba-jazz",
+    "nome": "Samba-Jazz",
+    "pai": "jazz",
+    "mestre": false,
+    "decada": 1950,
+    "origens": [
+      "bossa-nova",
+      "hard-bop"
+    ],
+    "resumo": "Samba jazz (ou samba-jazz), também conhecido como Jazz samba (especialmente, nos Estados Unidos) ou Hard bossa nova, é um subgênero musical sobremodo instrumental do samba amplamante consolidado no âmbito da bossa nova entre o final da década de 1950 e início da década de 1960.",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Samba_jazz",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "resumoLinks": [
+      {
+        "de": 50,
+        "ate": 54,
+        "genero": "jazz"
+      },
+      {
+        "de": 55,
+        "ate": 60,
+        "genero": "samba"
+      },
+      {
+        "de": 105,
+        "ate": 115,
+        "genero": "bossa-nova"
+      }
+    ],
+    "pais": "BR",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Samba-jazz"
+    ],
+    "similares": [],
+    "som": "Tendo sua formação inicial baseada em piano, contrabaixo e bateria, o samba-jazz passou a incorporar gradualmente conjuntos instrumentais mais amplos. Ao contrário da bossa nova, que é um estilo de samba caracterizado pelo espírito intimista, pela sonoridade suave e pela contenção dos elementos sonoros, o samba-jazz apresenta muitos componentes presentes na improvisação e na estridência.",
+    "somFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Samba_jazz#Caracter%C3%ADsticas",
+      "idioma": "pt",
+      "secao": "Características",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "somLinks": [
+      {
+        "de": 167,
+        "ate": 177,
+        "genero": "bossa-nova"
+      },
+      {
+        "de": 198,
+        "ate": 203,
+        "genero": "samba"
+      }
+    ]
+  },
+  {
+    "id": "funk-carioca",
+    "nome": "Funk Carioca",
+    "pai": "hip-hop",
+    "mestre": false,
+    "decada": 1980,
+    "origens": [
+      "electro",
+      "hip-hop"
+    ],
+    "resumo": "O funk carioca ou simplesmente funk — também chamado de baile funk ou favela funk no mundo anglófono — é um gênero musical oriundo das favelas do estado do Rio de Janeiro, no Brasil.",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Funk_carioca",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "resumoLinks": [
+      {
+        "de": 31,
+        "ate": 35,
+        "genero": "funk"
+      }
+    ],
+    "pais": "BR",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Funk_carioca"
+    ],
+    "similares": [],
+    "somArtigo": false
+  },
+  {
+    "id": "manguebeat",
+    "nome": "Manguebeat",
+    "pai": "world-music",
+    "mestre": false,
+    "decada": 1990,
+    "origens": [
+      "alternative-rock",
+      "hip-hop",
+      "funk"
+    ],
+    "resumo": "Manguebeat (também grafado como manguebit ou mangue beat) é um movimento de contracultura brasileiro.",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Manguebeat",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "pais": "BR",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Manguebeat"
+    ],
+    "similares": [],
+    "som": "Surgiu a partir de 1991, na cidade de Recife, e se destaca pela combinação original de diversos gêneros musicais, unindo ritmos regionais, como o maracatu, o rock, o hip hop, o funk e a música eletrônica.",
+    "somFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Manguebeat",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "somLinks": [
+      {
+        "de": 158,
+        "ate": 162,
+        "genero": "rock"
+      },
+      {
+        "de": 166,
+        "ate": 173,
+        "genero": "hip-hop"
+      },
+      {
+        "de": 177,
+        "ate": 181,
+        "genero": "funk"
+      },
+      {
+        "de": 186,
+        "ate": 203,
+        "genero": "eletronica"
+      }
+    ]
+  },
+  {
+    "id": "salsa",
+    "nome": "Salsa",
+    "pai": "world-music",
+    "mestre": false,
+    "decada": 1960,
+    "origens": [
+      "jazz"
+    ],
+    "resumo": "A salsa é uma mescla de ritmos musicais tais como o son montuno, o mambo, cha-cha-chá e a rumba cubana.",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Salsa_(m%C3%BAsica)",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Salsa_music"
+    ],
+    "similares": [],
+    "som": "A instrumentação das bandas de salsa se baseia sobretudo no conjunto de son montuno desenvolvido por Arsenio Rodríguez, que acrescentou uma seção de metais, além de tumbadoras (congas), ao conjunto tradicional de son cubano, que normalmente tinha bongôs, baixo, tres, um trompete, pequenos instrumentos de percussão de mão (como claves, güiro ou maracas), geralmente tocados pelos cantores, e às vezes um piano. Esses três tambores (bongôs, congas e timbales) se tornaram os instrumentos de percussão padrão na maioria das bandas de salsa e funcionam de modo semelhante a um conjunto tradicional de tambores.",
+    "somFonte": {
+      "url": "https://en.wikipedia.org/wiki/Salsa_music#Instrumentation",
+      "idioma": "en",
+      "secao": "Instrumentation",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    }
+  },
+  {
+    "id": "cumbia",
+    "nome": "Cumbia",
+    "pai": "world-music",
+    "mestre": false,
+    "decada": 1940,
+    "origens": [],
+    "resumo": "Cumbia designa uma série de ritmos musicais e tradições de dança folclórica da América Latina, que geralmente envolvem elementos musicais e culturais de povos indígenas americanos, europeus e africanos dos tempos coloniais.",
+    "resumoFonte": {
+      "url": "https://en.wikipedia.org/wiki/Cumbia",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "pais": "CO",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Cumbia"
+    ],
+    "similares": [],
+    "som": "O som da cumbia pode ser caracterizado por um ritmo simples, \"chu-chucu-chu\", criado pela guacharaca. O gênero frequentemente incorpora instrumentos de metal e piano.",
+    "somFonte": {
+      "url": "https://en.wikipedia.org/wiki/Cumbia",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "somLinks": [
+      {
+        "de": 152,
+        "ate": 157,
+        "genero": "metal"
+      }
+    ]
+  },
+  {
+    "id": "tango",
+    "nome": "Tango",
+    "pai": "world-music",
+    "mestre": false,
+    "decada": 1880,
+    "origens": [],
+    "resumo": "Tango é um estilo de música vez que se originou entre as populações de imigrantes europeus e africanos da Argentina e do Uruguai (coletivamente, os \" Rioplatenses \").",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/M%C3%BAsica_de_tango",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Tango_music"
+    ],
+    "similares": [],
+    "som": "É tradicionalmente tocada em um violão solo, duo de violões ou um conjunto, conhecido como orquesta típica, que inclui pelo menos dois violinos, flauta, piano, contrabaixo e pelo menos dois bandoneóns. O tango pode ser puramente instrumental ou incluir um vocalista.",
+    "somFonte": {
+      "url": "https://pt.wikipedia.org/wiki/M%C3%BAsica_de_tango",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "dub",
+    "nome": "Dub",
+    "pai": "reggae",
+    "mestre": false,
+    "decada": 1970,
+    "origens": [
+      "reggae"
+    ],
+    "resumo": "Dub é um gênero de música eletrônica que surgiu do reggae no final da década de 1960 e no início da década de 1970 e é comumente considerado um subgênero, embora tenha se desenvolvido para se estender além do escopo do reggae.",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Dub",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "resumoLinks": [
+      {
+        "de": 19,
+        "ate": 36,
+        "genero": "eletronica"
+      },
+      {
+        "de": 51,
+        "ate": 57,
+        "genero": "reggae"
+      }
+    ],
+    "pais": "JM",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Dub_music"
+    ],
+    "similares": [],
+    "som": "O dub se caracteriza por uma \"versão\" ou \"duplo\" de uma canção existente, muitas vezes instrumental, inicialmente prensada quase sempre no lado B dos compactos jamaicanos de 45 rpm e que normalmente enfatiza a bateria e o baixo, num som popular nos sound systems locais. As faixas instrumentais costumam ser tratadas com efeitos sonoros como eco e reverberação, com instrumentos e vozes entrando e saindo da mixagem.",
+    "somFonte": {
+      "url": "https://en.wikipedia.org/wiki/Dub_music#Characteristics",
+      "idioma": "en",
+      "secao": "Characteristics",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    }
+  },
+  {
+    "id": "dancehall",
+    "nome": "Dancehall",
+    "pai": "reggae",
+    "mestre": false,
+    "decada": 1970,
+    "origens": [
+      "reggae"
+    ],
+    "resumo": "Dancehall é um gênero musical e uma dança popular jamaicana criado no fim da década de 1970.",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Dancehall",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "pais": "JM",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Dancehall"
+    ],
+    "similares": [],
+    "som": "Três elementos principais do dancehall jamaicano são o uso de instrumentos digitais, em especial o teclado eletrônico Casio Casiotone MT-40 e a bateria eletrônica Oberheim DX, e o uso de riddims, instrumentais aos quais se acrescentam letras, o que resulta num processo incomum de criar canções a partir de componentes separados.",
+    "somFonte": {
+      "url": "https://en.wikipedia.org/wiki/Dancehall#Musical_characteristics",
+      "idioma": "en",
+      "secao": "Musical characteristics",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    }
+  },
+  {
+    "id": "disco",
+    "nome": "Disco",
+    "pai": "soul",
+    "mestre": false,
+    "decada": 1970,
+    "origens": [
+      "soul",
+      "funk"
+    ],
+    "resumo": "A música disco (também conhecida em inglês disco music ou, em francês, discothèque) é um gênero de música de dança cuja popularidade atingiu o pico em meados da década de 1970.",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/M%C3%BAsica_disco",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Disco"
+    ],
+    "similares": [],
+    "som": "A música normalmente sobrepunha vozes altas, muitas vezes com reverberação e frequentemente dobradas por metais, a um \"pad\" de fundo de pianos elétricos e guitarras rítmicas \"chicken-scratch\" tocadas numa guitarra elétrica. \"O som de 'rooster scratch' é obtido pressionando levemente as cordas da guitarra contra o braço e soltando-as rapidamente, só o bastante para conseguir um [som] seco e levemente abafado, enquanto se palheta sem parar bem perto da ponte.\"",
+    "somFonte": {
+      "url": "https://en.wikipedia.org/wiki/Disco#Musical_characteristics",
+      "idioma": "en",
+      "secao": "Musical characteristics",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    }
+  },
+  {
+    "id": "neo-soul",
+    "nome": "Neo-Soul",
+    "pai": "soul",
+    "mestre": false,
+    "decada": 1990,
+    "origens": [
+      "soul",
+      "contemporary-r-and-b",
+      "hip-hop",
+      "funk",
+      "jazz"
+    ],
+    "resumo": "Neo soul é um gênero de música popular. O termo foi criado pelo empresário da indústria da música, Kedar Massenburg, no final dos anos 90, para comercializar e descrever um estilo de música que surgiu do soul e do R&B contemporâneo. Altamente baseado na soul music, o neo soul se distingue por um som menos convencional do que o R&B contemporâneo com elementos incorporados que variam de jazz, funk, hip hop e eletrônica a pop, fusão e música africana.",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Neo_soul",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "resumoLinks": [
+      {
+        "de": 204,
+        "ate": 208,
+        "genero": "soul"
+      },
+      {
+        "de": 388,
+        "ate": 392,
+        "genero": "jazz"
+      },
+      {
+        "de": 394,
+        "ate": 398,
+        "genero": "funk"
+      },
+      {
+        "de": 400,
+        "ate": 407,
+        "genero": "hip-hop"
+      },
+      {
+        "de": 423,
+        "ate": 426,
+        "genero": "pop"
+      }
+    ],
+    "resumoArtigo": "pt:Neo soul",
+    "resumoFrases": 3,
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Neo_soul"
+    ],
+    "similares": [],
+    "som": "Segundo críticos musicais, as obras do gênero são orientadas sobretudo para o álbum e se distinguem pela musicalidade e pela produção, incorporando elementos \"orgânicos\" do soul clássico com o uso de instrumentos tocados ao vivo, em contraste com a abordagem do R&B contemporâneo, mais voltada a singles, baseada no hip hop, conduzida pelo produtor e feita de samples. O neo soul também incorpora elementos de música eletrônica, jazz fusion, funk, rap, gospel, rock, reggae e música africana.",
+    "somFonte": {
+      "url": "https://en.wikipedia.org/wiki/Neo_soul#Characteristics",
+      "idioma": "en",
+      "secao": "Characteristics",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "somLinks": [
+      {
+        "de": 173,
+        "ate": 177,
+        "genero": "soul"
+      },
+      {
+        "de": 316,
+        "ate": 323,
+        "genero": "hip-hop"
+      },
+      {
+        "de": 410,
+        "ate": 427,
+        "genero": "eletronica"
+      },
+      {
+        "de": 429,
+        "ate": 440,
+        "genero": "jazz-fusion"
+      },
+      {
+        "de": 442,
+        "ate": 446,
+        "genero": "funk"
+      },
+      {
+        "de": 453,
+        "ate": 459,
+        "genero": "gospel"
+      },
+      {
+        "de": 461,
+        "ate": 465,
+        "genero": "rock"
+      },
+      {
+        "de": 467,
+        "ate": 473,
+        "genero": "reggae"
+      }
+    ]
+  },
+  {
+    "id": "contemporary-r-and-b",
+    "nome": "Contemporary R&B",
+    "pai": "soul",
+    "mestre": false,
+    "decada": 1980,
+    "origens": [
+      "soul",
+      "funk",
+      "disco",
+      "hip-hop"
+    ],
+    "resumo": "O R&B contemporâneo (do inglês contemporary R&B) é um gênero musical que combina elementos do rhythm and blues, soul, funk, pop, hip-hop e dance music; apresenta um estilo distintivo de produção musical, caracterizado pelo uso da caixa de ritmos, uma batida ocasional de saxofone para dar uma sensação de jazz (principalmente nas canções R&B contemporâneas anteriores ao ano de 1995) e um estilo de arranjo vocal suave e exuberante.",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/R%26B_contempor%C3%A2neo",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "resumoLinks": [
+      {
+        "de": 105,
+        "ate": 110,
+        "genero": "blues"
+      },
+      {
+        "de": 112,
+        "ate": 116,
+        "genero": "soul"
+      },
+      {
+        "de": 118,
+        "ate": 122,
+        "genero": "funk"
+      },
+      {
+        "de": 124,
+        "ate": 127,
+        "genero": "pop"
+      },
+      {
+        "de": 129,
+        "ate": 136,
+        "genero": "hip-hop"
+      },
+      {
+        "de": 305,
+        "ate": 309,
+        "genero": "jazz"
+      }
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Contemporary_R%26B"
+    ],
+    "similares": [],
+    "som": "As influências eletrônicas estão se tornando uma tendência crescente e o uso de batidas do hip-hop e elementos da dance music são típicos, embora as batidas mais pesadas do hip hop sejam suavizadas. Vocalistas de R&B são muitas vezes conhecidos pelo uso de melisma, que foi popularizado por artistas como Stevie Wonder, Michael Jackson, Whitney Houston e Mariah Carey.",
+    "somFonte": {
+      "url": "https://pt.wikipedia.org/wiki/R%26B_contempor%C3%A2neo",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "somLinks": [
+      {
+        "de": 91,
+        "ate": 98,
+        "genero": "hip-hop"
+      }
+    ]
+  },
+  {
+    "id": "gospel",
+    "nome": "Gospel",
+    "pai": "soul",
+    "mestre": false,
+    "decada": 1930,
+    "origens": [
+      "blues"
+    ],
+    "resumo": "Música gospel (do inglês gospel; em português, \"Boas Novas\", o evangelho) ou música cristã ou evangélica, é um tipo de música composto para expressar a crença, individual ou comunitária, predominantemente cristã, e é considerada também oposição à música profana.",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/M%C3%BAsica_gospel",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "pais": "US",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Gospel_music"
+    ],
+    "similares": [],
+    "som": "A música gospel é um gênero tradicional de música cristã e um pilar da mídia cristã, caracterizado por vozes dominantes (muitas vezes com harmonias fortes) e letras que refletem os ensinamentos e valores cristãos.",
+    "somFonte": {
+      "url": "https://en.wikipedia.org/wiki/Gospel_music",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    }
+  },
+  {
+    "id": "industrial",
+    "nome": "Industrial",
+    "pai": "eletronica",
+    "mestre": false,
+    "decada": 1970,
+    "origens": [],
+    "resumo": "Música industrial é um gênero de música que se baseia em sons e temas ásperos, mecânicos, transgressivos ou provocativos.",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/M%C3%BAsica_industrial",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Industrial_music"
+    ],
+    "similares": [],
+    "som": "A música industrial inicial, feita por grupos como Cabaret Voltaire e Throbbing Gristle, trazia edição de fitas, percussão crua, efeitos vocais e loops distorcidos. Os artistas muitas vezes tocavam de maneiras não tradicionais, usando instrumentos caseiros, como Chris Carter, do Throbbing Gristle, que inventou um aparelho chamado \"Gristle-izer\", tocado por Peter Christopherson, que consistia num teclado de uma oitava e em vários gravadores de fita cassete que disparavam diversos sons pré-gravados.",
+    "somFonte": {
+      "url": "https://en.wikipedia.org/wiki/Industrial_music#Characteristics",
+      "idioma": "en",
+      "secao": "Characteristics",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    }
+  },
+  {
+    "id": "darkwave",
+    "nome": "Darkwave",
+    "pai": "post-punk",
+    "mestre": false,
+    "decada": 1980,
+    "origens": [
+      "post-punk",
+      "new-wave"
+    ],
+    "resumo": "Dark wave (também escrito como darkwave) é um gênero musical surgido na Europa e no Reino Unido em meados da década de 1980 entre a new wave, rock gótico e a música eletrônica.",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Dark_wave",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "resumoLinks": [
+      {
+        "de": 132,
+        "ate": 140,
+        "genero": "new-wave"
+      },
+      {
+        "de": 142,
+        "ate": 153,
+        "genero": "gothic-rock"
+      },
+      {
+        "de": 158,
+        "ate": 175,
+        "genero": "eletronica"
+      }
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Dark_wave"
+    ],
+    "similares": [],
+    "som": "Composições de dark wave são amplamente baseadas em tonalidades-chave menores e instrumentação eletrônica, construindo uma atmosfera dançante, porém sombria. Construída sobre princípios básicos, a música dark wave inclui uma atmosfera melancólica mais letras introspectivas e a sonoridade sombria aliadas ao uso de sintetizadores do synth-pop e batidas dançantes da new wave.",
+    "somFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Dark_wave",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "somLinks": [
+      {
+        "de": 333,
+        "ate": 342,
+        "genero": "synth-pop"
+      },
+      {
+        "de": 366,
+        "ate": 374,
+        "genero": "new-wave"
+      }
+    ]
+  },
+  {
+    "id": "bluegrass",
+    "nome": "Bluegrass",
+    "pai": "country",
+    "mestre": false,
+    "decada": 1940,
+    "origens": [
+      "country",
+      "folk",
+      "blues"
+    ],
+    "resumo": "O bluegrass é um gênero de música popular e tradicional norte-americano que se desenvolveu na década de 1940 na região dos Apalaches.",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Bluegrass",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "pais": "US",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Bluegrass_music"
+    ],
+    "similares": [],
+    "som": "O violino ou fiddle, o banjo de cinco cordas, a guitarra acústica, o bandolim, e o contrabaixo são, muitas vezes, combinados com a guitarra ressonadora ou Dobro e, ocasionalmente, com a harmônica ou o berimbau de boca. Os artistas tradicionais de bluegrass acreditam que a instrumentação \"correta\" é a usada pelos Blue Grass Boys (guitarra, bandolim, fiddle, banjo e baixo).",
+    "somFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Bluegrass#Caracter%C3%ADsticas",
+      "idioma": "pt",
+      "secao": "Características",
+      "licenca": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "outlaw-country",
+    "nome": "Outlaw Country",
+    "pai": "country",
+    "mestre": false,
+    "decada": 1970,
+    "origens": [
+      "country",
+      "rock"
+    ],
+    "resumo": "Outlaw country é um subgênero musical da música country dos anos 1960 e 1970 (com alguns retardatários em 1980).",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Outlaw_country",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "resumoLinks": [
+      {
+        "de": 48,
+        "ate": 55,
+        "genero": "country"
+      }
+    ],
+    "pais": "US",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Outlaw_country"
+    ],
+    "similares": [],
+    "som": "A música tem suas raízes em subgêneros anteriores como Western, honky-tonk, rockabilly e country progressivo, e é caracterizada por uma mistura de ritmos de rock e folk, instrumentação country e letras introspectivas.",
+    "somFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Outlaw_country",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "somLinks": [
+      {
+        "de": 76,
+        "ate": 86,
+        "genero": "rockabilly"
+      },
+      {
+        "de": 89,
+        "ate": 96,
+        "genero": "country"
+      },
+      {
+        "de": 157,
+        "ate": 161,
+        "genero": "rock"
+      },
+      {
+        "de": 164,
+        "ate": 168,
+        "genero": "folk"
+      }
+    ]
+  },
+  {
+    "id": "spiritual-jazz",
+    "nome": "Spiritual Jazz",
+    "pai": "jazz",
+    "mestre": false,
+    "decada": 1960,
+    "origens": [
+      "free-jazz",
+      "modal-jazz"
+    ],
+    "resumo": "Spiritual jazz é um subgênero do jazz que surgiu nos Estados Unidos durante a década de 1960.",
+    "resumoFonte": {
+      "url": "https://en.wikipedia.org/wiki/Spiritual_jazz",
+      "idioma": "en",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "resumoLinks": [
+      {
+        "de": 33,
+        "ate": 37,
+        "genero": "jazz"
+      }
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Spiritual_jazz"
+    ],
+    "similares": [],
+    "som": "Harmonias quartais, o modo dórico e sons meditativos, assim como a linguagem musical do blues e do bebop, são empregados com frequência no spiritual jazz. Os músicos frequentemente tocam instrumentos que não são usados tradicionalmente no jazz ou na música ocidental, teclados elétricos, e usam o estúdio de gravação como instrumento.",
+    "somFonte": {
+      "url": "https://en.wikipedia.org/wiki/Spiritual_jazz#Characteristics",
+      "idioma": "en",
+      "secao": "Characteristics",
+      "licenca": "CC BY-SA 4.0",
+      "traduzido": true
+    },
+    "somLinks": [
+      {
+        "de": 88,
+        "ate": 93,
+        "genero": "blues"
+      },
+      {
+        "de": 99,
+        "ate": 104,
+        "genero": "bebop"
+      },
+      {
+        "de": 239,
+        "ate": 243,
+        "genero": "jazz"
+      }
+    ]
+  },
+  {
+    "id": "latin-jazz",
+    "nome": "Latin Jazz",
+    "pai": "jazz",
+    "mestre": false,
+    "decada": 1940,
+    "origens": [
+      "jazz"
+    ],
+    "resumo": "O Latin jazz (Jazz latino) é um género de jazz com ritmos latino-americanos.",
+    "resumoFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Latin_jazz",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "resumoLinks": [
+      {
+        "de": 14,
+        "ate": 18,
+        "genero": "jazz"
+      }
+    ],
+    "fontes": [
+      "https://en.wikipedia.org/wiki/Latin_jazz"
+    ],
+    "similares": [],
+    "som": "Afro-Cuban jazz—jazz ritmicamente baseado na música popular cubana, muitas vezes com uma seção rítmica empregando padrões ostinato e / ou claves.",
+    "somFonte": {
+      "url": "https://pt.wikipedia.org/wiki/Latin_jazz",
+      "idioma": "pt",
+      "licenca": "CC BY-SA 4.0"
+    },
+    "somLinks": [
+      {
+        "de": 11,
+        "ate": 15,
+        "genero": "jazz"
+      }
     ]
   }
 ]
