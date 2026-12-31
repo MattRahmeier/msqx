@@ -13,6 +13,8 @@ const ROTAS = {
 const PADRAO = "inicio";
 
 const conteudo = document.getElementById("conteudo");
+// Esqueleto exibido enquanto a vista carrega: título, subtítulo e uma grade de capas. As vistas trocam o innerHTML e ele some.
+const ESQUELETO = `<div class="esqueleto" role="status"><span class="visualmente-oculto">Carregando…</span><div class="esq esq-titulo"></div><div class="esq esq-linha"></div><div class="esq esq-linha curta"></div><div class="grade-albuns">${"<div><div class=\"esq esq-capa\"></div><div class=\"esq esq-linha\"></div><div class=\"esq esq-linha curta\"></div></div>".repeat(8)}</div></div>`;
 
 async function navegar() {
   // #/trackmap/heavy-metal → rota "trackmap", parâmetros ["heavy-metal"]
@@ -30,7 +32,7 @@ async function navegar() {
   // de carregar, a antiga escreve num nó solto em vez de sobrescrever a nova.
   const minha = ++navegacao;
   const alvo = document.createElement("div");
-  alvo.innerHTML = `<p class="aviso" role="status">Carregando…</p>`;
+  alvo.innerHTML = ESQUELETO;
   conteudo.replaceChildren(alvo);
   try {
     const vista = await ROTAS[rota]();

@@ -17,7 +17,7 @@ Nordic Jazz (antes vazio), Third Stream, Bebop, Cool Jazz, Modal Jazz, Soul Jazz
 No total, 185 fichas de disco novas, com capa, faixas, links para ouvir e descrição. Os discos sem link nos streamings comuns ganharam um link não oficial do YouTube.
 
 ### Melhorias no site
-- Mostra "Carregando…" enquanto os dados chegam, em vez de uma tela vazia.
+- Enquanto os dados chegam, aparece um esqueleto animado da página (como nos sites modernos), em vez de uma tela vazia.
 - Trocar de página antes de a anterior terminar de carregar não mostra mais o conteúdo errado.
 - No celular, o botão "voltar" fecha a ficha do disco em vez de sair da página.
 - O TrackMap não deixa mais animações rodando em segundo plano ao navegar dentro dele.

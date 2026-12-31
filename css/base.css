@@ -807,3 +807,15 @@ body.com-painel { overflow: hidden; }
 
 /* Tag de gênero (ex.: "brasileiro") */
 .bandeira { display: inline-block; width: 1.35em; height: 0.9em; margin-left: 0.4em; vertical-align: -0.05em; border-radius: 2px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18); }
+
+/* Esqueleto de carregamento (js/app.js): blocos cinza com um brilho que passa da esquerda para a direita. */
+.esqueleto { display: flex; flex-direction: column; gap: var(--esp-3); }
+.esqueleto .grade-albuns { margin-top: var(--esp-6); }
+.esqueleto .grade-albuns > div { display: flex; flex-direction: column; gap: var(--esp-2); }
+.esq { border-radius: var(--raio); background: linear-gradient(90deg, var(--superficie) 0%, var(--borda) 40%, var(--superficie) 80%) 0 0 / 300% 100%; animation: esq-brilho 1.4s ease-in-out infinite; }
+.esq-titulo { width: min(320px, 70%); height: 40px; }
+.esq-linha { width: min(560px, 90%); height: 14px; }
+.esq-linha.curta { width: min(260px, 50%); }
+.esq-capa { aspect-ratio: 1; width: 100%; }
+@keyframes esq-brilho { from { background-position: 100% 0; } to { background-position: 0 0; } }
+@media (prefers-reduced-motion: reduce) { .esq { animation: none; background: var(--superficie); } }
