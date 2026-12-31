@@ -321,5 +321,10 @@
     "lancamento": "1965"
   },
   "merle-haggard-swinging-doors": "bb8517f4-b54f-3a58-8ef7-e1f9cbe119c5",
-  "spencer-nilsen-ecco-the-dolphin": null
+  "spencer-nilsen-ecco-the-dolphin": null,
+  "waylon-jennings-wanted-the-outlaws": {
+    "releaseGroup": "0025dfaa-e5d8-31b7-83ab-e702897f1fbe",
+    "titulo": "Wanted! The Outlaws",
+    "artista": "Waylon Jennings, Willie Nelson, Jessi Colter & Tompall Glaser"
+  }
 }

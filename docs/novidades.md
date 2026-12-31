@@ -14,7 +14,7 @@ Cada um tem resumo e descrição do som tirados da Wikipédia (os textos que só
 ### Mais discos em gêneros que já existiam
 Nordic Jazz (antes vazio), Third Stream, Bebop, Cool Jazz, Modal Jazz, Soul Jazz, Smooth Jazz, New Orleans Jazz, Piedmont Blues, Jump Blues, British Blues, Texas Blues, Sunshine Pop, Bubblegum Pop, Shibuya-kei, Teen Pop, Hyperpop, Old School Hip Hop, Phonk, Drill, Ska, Afrobeat, Rockabilly e Electro Swing.
 
-No total, 185 fichas de disco novas, com capa, faixas, links para ouvir e descrição. Os discos sem link nos streamings comuns ganharam um link não oficial do YouTube.
+No total, 285 fichas de disco novas, com capa, faixas, links para ouvir e descrição. Os discos sem link nos streamings comuns ganharam um link não oficial do YouTube.
 
 ### Melhorias no site
 - Enquanto os dados chegam, aparece um esqueleto animado da página (como nos sites modernos), em vez de uma tela vazia.
@@ -32,4 +32,4 @@ No total, 185 fichas de disco novas, com capa, faixas, links para ouvir e descri
 - Removida uma marca de nota de rodapé ("[1]") que tinha ficado num texto da Wikipédia.
 
 ### Ainda falta
-- Cerca de 119 discos novos ainda sem ficha: o MusicBrainz estava sobrecarregado. Eles entram na próxima rodada de `criar-fichas.js`.
+- 16 discos novos ainda sem ficha: o MusicBrainz estava sobrecarregado. Eles entram na próxima rodada de `criar-fichas.js`.
